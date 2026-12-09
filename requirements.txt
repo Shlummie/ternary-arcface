@@ -1,0 +1,9 @@
+# Install CUDA PyTorch first from the official cu128 wheel index; see README.
+torch==2.8.0
+numpy==1.26.4
+Pillow==11.3.0
+opencv-python-headless==4.11.0.86
+requests==2.32.5
+gdown==5.2.0
+safetensors==0.6.2
+pytest==8.4.2

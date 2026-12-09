@@ -1,0 +1,33 @@
+{
+  "artifact": "releases/huggingface/arcface-r100-ternary-v0.1.1",
+  "artifact_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "activation_precision": "mixed-fp16",
+  "batch_size": 32,
+  "flip_test": true,
+  "warmup_iterations": 5,
+  "timing_iterations": 20,
+  "datasets": [
+    "lfw",
+    "cfp_fp",
+    "agedb_30",
+    "calfw",
+    "cplfw"
+  ],
+  "note": "Fixed unchanged model with one-layer temporary FP16 decoding, channels-last cuDNN convolutions, FP32 BatchNorm parameters/statistics and FC accumulation, and one cached CUDA graph shape. Precision/layout chosen before benchmark accuracy using execution profiles and CASIA numerical QA. No training or benchmark accuracy selection. Graph pool reservations and capture peaks must be counted.",
+  "unpacked_reference_sha256": {
+    "lfw": "449a4bf94547ee4a273bf05e85c71390e003ab1c551be5fa06137fdcaa078e01",
+    "cfp_fp": "f74a774aac5288aedee3fb807e2d3d72973fdc938e2630fbf7b38f06a74b8302",
+    "agedb_30": "9da5455e92afc840825046c1145d16d749dd094fbc57bfd6adf1fc1c6428d66c",
+    "calfw": "2c6b63265196956b06e9888714d5726b7062098c266123a5212402c5b32cfe1b",
+    "cplfw": "766f38f1918704ae72cd5b3a3e03869a15e10a5cb0419c3564d6abaa729aa454"
+  },
+  "backend": "packed-cuda-fast",
+  "cuda_graph": true,
+  "maximum_runtime_accuracy_drop_percentage_points": 0.1,
+  "numerical_qa_minimum_embedding_cosine": 0.99999,
+  "numerical_qa_sources": {
+    "large_heldout_manifest_sha256": "7bd84c65d95d63183e5890101ce02e1c4f91c2bc2265b08266df5a4c694a5af8",
+    "prior_heldout_manifest_sha256": "78a734ff2f624c09ac6fb0306978a9bc58aef21215c7b323bcadf04f2c0c9030",
+    "total_faces": 192
+  }
+}

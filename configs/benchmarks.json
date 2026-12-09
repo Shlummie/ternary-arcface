@@ -1,0 +1,11 @@
+{
+  "selected_version": "InsightFace faces_emore.zip evaluation bins (MS1MV2 container)",
+  "source_url": "https://drive.google.com/file/d/1SXS4-Am3bsKSK615qbYdbA_FMVh3sAvR/view",
+  "observed_file_sha256": {
+    "lfw.bin": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+    "cfp_fp.bin": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+    "agedb_30.bin": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+  },
+  "older_casia_cfp_fp_sha256": "76306c783c2ef59c8569ebdcdd2f529f450bcc3fad57c94a5fc2b91df0f10370",
+  "note": "These are locally observed first-party download hashes, not publisher-provided checksums. The older CASIA CFP-FP bin measured materially lower accuracy and is retained only for diagnosis. Later comparisons must use the selected locked bin version."
+}

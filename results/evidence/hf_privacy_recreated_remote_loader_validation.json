@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "hub_commit": "70a64299e8ef49b5e4dc97dfef707595d2eb1353",
+  "anonymous_remote_loader": true,
+  "raw_original_plus_flip_embedding_bitwise_equal": true,
+  "max_absolute_error": 0.0,
+  "shape": [
+    4,
+    512
+  ],
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c"
+}

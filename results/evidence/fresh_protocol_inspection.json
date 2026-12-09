@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "datasets": [
+    "calfw",
+    "cplfw"
+  ],
+  "images_each": 12000,
+  "pairs_each": 6000,
+  "labels": "Official integer 0/1 targets, 3000 positive and 3000 negative; exactly 300 positive per contiguous 600-pair fold",
+  "normalization": "Accept only integer 0/1 or bool for these two datasets; original three protocols keep their boolean contract",
+  "initial_preflight": "Rejected integer labels before any evaluation. Explicit binary support added after inspecting the exact official files. No images, labels, pairs or thresholds changed."
+}

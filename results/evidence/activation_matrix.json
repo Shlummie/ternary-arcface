@@ -1,0 +1,94 @@
+{
+  "kind": "experiment_matrix",
+  "run_id": "matrix_20261001T014946_a69ff728",
+  "status": "evaluated",
+  "results": [],
+  "config": {
+    "description": "Fixed strategy-C batch declared before any strategy-C benchmark: 128 separate CASIA training faces, four reconstruction iterations, 256 sampled convolution inputs per layer. Heldout 64 distinct CASIA identities are diagnostics only.",
+    "defaults": {
+      "method": "activation-aware",
+      "scale": "grouped",
+      "group_size": 128,
+      "packing": "base3",
+      "keep_first_fp16": true,
+      "keep_last_fp16": true,
+      "calibration": "data/casia_activations_train128_s256",
+      "activation_iterations": 4
+    },
+    "experiments": [
+      {
+        "label": "activation_g128_edges"
+      },
+      {
+        "label": "activation_g64_edges",
+        "group_size": 64
+      },
+      {
+        "label": "activation_only_stage3_g128",
+        "keep_stages": [
+          1,
+          2,
+          4
+        ]
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "label": "activation_g128_edges",
+      "settings": {
+        "method": "activation-aware",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train128_s256",
+        "activation_iterations": 4,
+        "label": "activation_g128_edges"
+      },
+      "artifact": "checkpoints\\matrix_20261001T014946_a69ff728_activation_g128_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "activation_g64_edges",
+      "settings": {
+        "method": "activation-aware",
+        "scale": "grouped",
+        "group_size": 64,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train128_s256",
+        "activation_iterations": 4,
+        "label": "activation_g64_edges"
+      },
+      "artifact": "checkpoints\\matrix_20261001T014946_a69ff728_activation_g64_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "activation_only_stage3_g128",
+      "settings": {
+        "method": "activation-aware",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train128_s256",
+        "activation_iterations": 4,
+        "label": "activation_only_stage3_g128",
+        "keep_stages": [
+          1,
+          2,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20261001T014946_a69ff728_activation_only_stage3_g128",
+      "status": "evaluated"
+    }
+  ],
+  "config_sha256": "9ac74163500fb8b158f283ee052b3a966aaf789a9d200cf9f4dc89245b02cdc8",
+  "fixed_before_first_strategy_c_verification": true,
+  "config_created_at_utc": "2026-10-01T01:46:25.025959+00:00"
+}

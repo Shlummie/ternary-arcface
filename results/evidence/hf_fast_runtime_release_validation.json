@@ -1,0 +1,79 @@
+{
+  "installed_module": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-smoke-82490137\\installed\\ternary_arcface\\hub.py",
+  "max_absolute_errors": {
+    "raw": 0.0,
+    "flip": 0.0,
+    "single": 0.0
+  },
+  "example_bitwise_equal": true,
+  "shape": [
+    4,
+    512
+  ],
+  "packed_cuda": {
+    "installed_module": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-smoke-82490137\\installed\\ternary_arcface\\hub.py",
+    "resident_model_storage": {
+      "total_bytes": 38376236,
+      "by_dtype_bytes": {
+        "torch.float32": 603648,
+        "torch.float16": 27325696,
+        "torch.int64": 1232,
+        "torch.uint8": 10445660
+      }
+    },
+    "embedding_cosine_min": 0.9999999999178002,
+    "full_weight_shadows": false,
+    "backend": "packed-cuda",
+    "minimum_acceptable_cosine": 0.99999999,
+    "graph_memory": null,
+    "example_cosine_min": 0.9999999999345766,
+    "cuda_example_verified": true,
+    "shape": [
+      4,
+      512
+    ]
+  },
+  "fast_cuda": {
+    "installed_module": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-smoke-82490137\\installed\\ternary_arcface\\hub.py",
+    "resident_model_storage": {
+      "total_bytes": 38376236,
+      "by_dtype_bytes": {
+        "torch.float32": 603648,
+        "torch.float16": 27325696,
+        "torch.int64": 1232,
+        "torch.uint8": 10445660
+      }
+    },
+    "embedding_cosine_min": 0.9999997578338811,
+    "full_weight_shadows": false,
+    "backend": "packed-cuda-fast",
+    "minimum_acceptable_cosine": 0.99999,
+    "graph_memory": {
+      "cached_shapes": 1,
+      "cached_batch_size": 4,
+      "pool_reserved_bytes": 25165824,
+      "pool_active_bytes": 8192,
+      "auxiliary_blas_workspace_bytes": 4194304
+    },
+    "example_cosine_min": 0.9999997442333297,
+    "cuda_example_verified": true,
+    "shape": [
+      4,
+      512
+    ]
+  },
+  "status": "verified",
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "evaluated_research_model_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 312,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "release_manifest_sha256": "39f3546e68196bdc7eb75d54d9f9e4b47dca11ede0d2e067300825809ef28afd",
+  "fresh_wheel_install": true,
+  "reused_runtime_dependencies": true,
+  "public_inputs_included": false,
+  "release_file_count": 33
+}

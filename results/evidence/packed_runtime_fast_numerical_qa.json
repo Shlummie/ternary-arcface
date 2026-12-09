@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "faces": 192,
+  "source": "Two retained CASIA diagnostic subsets; same decoded pixels for both backends; no verification labels or benchmark accuracy",
+  "cosine_min": 0.9999988364506175,
+  "cosine_mean": 0.9999996590708445,
+  "normalized_absolute_error_max": 0.00022655637107921178,
+  "minimum_acceptable_cosine": 0.99999,
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "config_sha256": "cbc3c7f023d34266ac3bc33a3e21f926c0829458ae80a9419c2a7b898e7fa52d",
+  "source_manifests": {
+    "large_heldout_manifest_sha256": "7bd84c65d95d63183e5890101ce02e1c4f91c2bc2265b08266df5a4c694a5af8",
+    "prior_heldout_manifest_sha256": "78a734ff2f624c09ac6fb0306978a9bc58aef21215c7b323bcadf04f2c0c9030",
+    "total_faces": 192
+  }
+}

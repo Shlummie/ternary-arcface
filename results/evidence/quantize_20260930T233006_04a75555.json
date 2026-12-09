@@ -1,0 +1,1889 @@
+{
+  "kind": "quantize",
+  "run_id": "quantize_20260930T233006_04a75555",
+  "settings": {
+    "group_size": 128,
+    "scale": "grouped",
+    "method": "threshold",
+    "packing": "base3",
+    "keep_first_fp16": false,
+    "keep_last_fp16": false,
+    "keep_stages": [],
+    "exclude": [],
+    "min_elements": 32,
+    "seed": 20260930,
+    "scale_storage_precision": "fp16"
+  },
+  "environment": {
+    "timestamp_utc": "2026-09-30T23:30:06.479405+00:00",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pytorch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_total_vram_bytes": 17094344704,
+    "bf16_supported": true,
+    "seed": 20260930,
+    "git_commit": "9024fa4cd5247380193eed246596b964a5d5021e",
+    "tf32": false,
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "exceptiongroup": "1.3.1",
+      "filelock": "3.32.3",
+      "fsspec": "2026.7.0",
+      "gdown": "5.2.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "packaging": "26.3",
+      "pillow": "11.3.0",
+      "pip": "26.2.1",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0",
+      "PySocks": "1.7.1",
+      "pytest": "8.4.2",
+      "requests": "2.32.5",
+      "safetensors": "0.6.2",
+      "setuptools": "65.5.0",
+      "soupsieve": "2.10",
+      "sympy": "1.14.0",
+      "tomli": "2.4.1",
+      "torch": "2.8.0+cu128",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    }
+  },
+  "status": "packed",
+  "results": [],
+  "output": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\checkpoints\\matrix_20260930T232539_5d1d6e09_threshold_g128_all",
+  "artifact": {
+    "format_version": 1,
+    "architecture": "insightface_legacy_iresnet100_ms1mv2",
+    "source": {
+      "fp32_weights_sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+      "baseline_run": "results\\baseline_20260930T230715_969beac9",
+      "baseline_metrics_sha256": "03be8ed1c20320b55903db13b323c24591bc7a5460f0803cebe809dc3fab6051",
+      "baseline_stage_git_commit": "9024fa4cd5247380193eed246596b964a5d5021e",
+      "dataset_sha256": {
+        "lfw": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+        "cfp_fp": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+        "agedb_30": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+      }
+    },
+    "settings": {
+      "group_size": 128,
+      "scale": "grouped",
+      "method": "threshold",
+      "packing": "base3",
+      "keep_first_fp16": false,
+      "keep_last_fp16": false,
+      "keep_stages": [],
+      "exclude": [],
+      "min_elements": 32,
+      "seed": 20260930,
+      "scale_storage_precision": "fp16"
+    },
+    "file_sha256": "2d0e70f5539dd0bd89a4a0ef64ee524dfd504785304ed598e7e5520132c047a0",
+    "storage": {
+      "codes_bytes": 13015018,
+      "scales_bytes": 1017600,
+      "untouched_tensor_bytes": 303056,
+      "metadata_bytes_in_model_file": 118596,
+      "alignment_bytes": 0,
+      "padding_ternary_digits": 210,
+      "high_precision_float_elements_including_buffers": 150912,
+      "integer_buffer_elements": 154
+    },
+    "statistics": {
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 65074880,
+      "ternarized_parameter_percent": 99.87525354471472,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.7251041262004632,
+      "actual_model_file_size_bytes": 14454270,
+      "actual_model_file_bits_per_parameter": 1.774723372279766
+    },
+    "layers": [
+      {
+        "tensor": "conv1.weight",
+        "parameters": 1728,
+        "scale_count": 64,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.0012058732099831104,
+        "mse_after_scale_rounding": 0.001205873442813754,
+        "relative_weight_l2_error": 0.420384019613266,
+        "zero_codes": 715,
+        "positive_codes": 545,
+        "negative_codes": 468
+      },
+      {
+        "tensor": "layer1.0.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.371970761800185e-05,
+        "mse_after_scale_rounding": 8.371972216991708e-05,
+        "relative_weight_l2_error": 0.5048364400863647,
+        "zero_codes": 30889,
+        "positive_codes": 2943,
+        "negative_codes": 3032
+      },
+      {
+        "tensor": "layer1.0.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.0001176528530777432,
+        "mse_after_scale_rounding": 0.00011765286762965843,
+        "relative_weight_l2_error": 0.4877360165119171,
+        "zero_codes": 22824,
+        "positive_codes": 7163,
+        "negative_codes": 6877
+      },
+      {
+        "tensor": "layer1.0.downsample.0.weight",
+        "parameters": 4096,
+        "scale_count": 64,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.0003554577997419983,
+        "mse_after_scale_rounding": 0.00035545785794965923,
+        "relative_weight_l2_error": 0.6114843487739563,
+        "zero_codes": 3530,
+        "positive_codes": 308,
+        "negative_codes": 258
+      },
+      {
+        "tensor": "layer1.1.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.00011102730786660686,
+        "mse_after_scale_rounding": 0.00011102732241852209,
+        "relative_weight_l2_error": 0.47488510608673096,
+        "zero_codes": 26928,
+        "positive_codes": 4689,
+        "negative_codes": 5247
+      },
+      {
+        "tensor": "layer1.1.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.395720215048641e-05,
+        "mse_after_scale_rounding": 8.395721670240164e-05,
+        "relative_weight_l2_error": 0.46888694167137146,
+        "zero_codes": 20570,
+        "positive_codes": 8160,
+        "negative_codes": 8134
+      },
+      {
+        "tensor": "layer1.2.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.0001686582254478708,
+        "mse_after_scale_rounding": 0.00016865825455170125,
+        "relative_weight_l2_error": 0.4993201196193695,
+        "zero_codes": 25722,
+        "positive_codes": 5301,
+        "negative_codes": 5841
+      },
+      {
+        "tensor": "layer1.2.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 9.819999831961468e-05,
+        "mse_after_scale_rounding": 9.820001287152991e-05,
+        "relative_weight_l2_error": 0.4914548695087433,
+        "zero_codes": 20643,
+        "positive_codes": 8083,
+        "negative_codes": 8138
+      },
+      {
+        "tensor": "layer2.0.conv1.weight",
+        "parameters": 73728,
+        "scale_count": 640,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.00011920752876903862,
+        "mse_after_scale_rounding": 0.00011920755787286907,
+        "relative_weight_l2_error": 0.48248225450515747,
+        "zero_codes": 48403,
+        "positive_codes": 12449,
+        "negative_codes": 12876
+      },
+      {
+        "tensor": "layer2.0.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.617636194685474e-05,
+        "mse_after_scale_rounding": 8.617636194685474e-05,
+        "relative_weight_l2_error": 0.4804628789424896,
+        "zero_codes": 77305,
+        "positive_codes": 34894,
+        "negative_codes": 35257
+      },
+      {
+        "tensor": "layer2.0.downsample.0.weight",
+        "parameters": 8192,
+        "scale_count": 128,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.00039292441215366125,
+        "mse_after_scale_rounding": 0.00039292447036132216,
+        "relative_weight_l2_error": 0.5360227823257446,
+        "zero_codes": 7483,
+        "positive_codes": 360,
+        "negative_codes": 349
+      },
+      {
+        "tensor": "layer2.1.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.906983667751774e-05,
+        "mse_after_scale_rounding": 4.9069843953475356e-05,
+        "relative_weight_l2_error": 0.4926396608352661,
+        "zero_codes": 99369,
+        "positive_codes": 24692,
+        "negative_codes": 23395
+      },
+      {
+        "tensor": "layer2.1.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.361784158390947e-05,
+        "mse_after_scale_rounding": 4.361784885986708e-05,
+        "relative_weight_l2_error": 0.4615960717201233,
+        "zero_codes": 73161,
+        "positive_codes": 37451,
+        "negative_codes": 36844
+      },
+      {
+        "tensor": "layer2.2.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.512079951586202e-05,
+        "mse_after_scale_rounding": 5.512080679181963e-05,
+        "relative_weight_l2_error": 0.4948856830596924,
+        "zero_codes": 87383,
+        "positive_codes": 30766,
+        "negative_codes": 29307
+      },
+      {
+        "tensor": "layer2.2.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.973644172423519e-05,
+        "mse_after_scale_rounding": 4.973645627615042e-05,
+        "relative_weight_l2_error": 0.4742441177368164,
+        "zero_codes": 74022,
+        "positive_codes": 36550,
+        "negative_codes": 36884
+      },
+      {
+        "tensor": "layer2.3.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.348326521925628e-05,
+        "mse_after_scale_rounding": 5.3483272495213896e-05,
+        "relative_weight_l2_error": 0.4831019639968872,
+        "zero_codes": 84390,
+        "positive_codes": 32161,
+        "negative_codes": 30905
+      },
+      {
+        "tensor": "layer2.3.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.768775761476718e-05,
+        "mse_after_scale_rounding": 4.768776489072479e-05,
+        "relative_weight_l2_error": 0.47002166509628296,
+        "zero_codes": 72961,
+        "positive_codes": 37767,
+        "negative_codes": 36728
+      },
+      {
+        "tensor": "layer2.4.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.171013981453143e-05,
+        "mse_after_scale_rounding": 5.1710147090489045e-05,
+        "relative_weight_l2_error": 0.47064560651779175,
+        "zero_codes": 79951,
+        "positive_codes": 33297,
+        "negative_codes": 34208
+      },
+      {
+        "tensor": "layer2.4.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.605673530022614e-05,
+        "mse_after_scale_rounding": 4.605674257618375e-05,
+        "relative_weight_l2_error": 0.46026313304901123,
+        "zero_codes": 71205,
+        "positive_codes": 38191,
+        "negative_codes": 38060
+      },
+      {
+        "tensor": "layer2.5.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.625528501695953e-05,
+        "mse_after_scale_rounding": 5.625529956887476e-05,
+        "relative_weight_l2_error": 0.47073376178741455,
+        "zero_codes": 78774,
+        "positive_codes": 35085,
+        "negative_codes": 33597
+      },
+      {
+        "tensor": "layer2.5.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.828333840123378e-05,
+        "mse_after_scale_rounding": 4.82833493151702e-05,
+        "relative_weight_l2_error": 0.459561824798584,
+        "zero_codes": 71478,
+        "positive_codes": 38053,
+        "negative_codes": 37925
+      },
+      {
+        "tensor": "layer2.6.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 6.0723887145286426e-05,
+        "mse_after_scale_rounding": 6.0723887145286426e-05,
+        "relative_weight_l2_error": 0.47035911679267883,
+        "zero_codes": 78653,
+        "positive_codes": 34214,
+        "negative_codes": 34589
+      },
+      {
+        "tensor": "layer2.6.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.672656723414548e-05,
+        "mse_after_scale_rounding": 4.672657451010309e-05,
+        "relative_weight_l2_error": 0.4489156901836395,
+        "zero_codes": 70514,
+        "positive_codes": 38007,
+        "negative_codes": 38935
+      },
+      {
+        "tensor": "layer2.7.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.072621130850166e-05,
+        "mse_after_scale_rounding": 8.072622586041689e-05,
+        "relative_weight_l2_error": 0.5079097747802734,
+        "zero_codes": 79837,
+        "positive_codes": 34682,
+        "negative_codes": 32937
+      },
+      {
+        "tensor": "layer2.7.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.6914042943390086e-05,
+        "mse_after_scale_rounding": 5.6914042943390086e-05,
+        "relative_weight_l2_error": 0.48364463448524475,
+        "zero_codes": 74883,
+        "positive_codes": 36264,
+        "negative_codes": 36309
+      },
+      {
+        "tensor": "layer2.8.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.29089040053077e-05,
+        "mse_after_scale_rounding": 8.290891855722293e-05,
+        "relative_weight_l2_error": 0.5062453150749207,
+        "zero_codes": 79340,
+        "positive_codes": 34666,
+        "negative_codes": 33450
+      },
+      {
+        "tensor": "layer2.8.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.528912151930854e-05,
+        "mse_after_scale_rounding": 5.528912879526615e-05,
+        "relative_weight_l2_error": 0.48393064737319946,
+        "zero_codes": 74118,
+        "positive_codes": 36731,
+        "negative_codes": 36607
+      },
+      {
+        "tensor": "layer2.9.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 7.524067041231319e-05,
+        "mse_after_scale_rounding": 7.524068496422842e-05,
+        "relative_weight_l2_error": 0.48236140608787537,
+        "zero_codes": 77338,
+        "positive_codes": 34819,
+        "negative_codes": 35299
+      },
+      {
+        "tensor": "layer2.9.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.8878620873438194e-05,
+        "mse_after_scale_rounding": 4.887862814939581e-05,
+        "relative_weight_l2_error": 0.4634140431880951,
+        "zero_codes": 71929,
+        "positive_codes": 37494,
+        "negative_codes": 38033
+      },
+      {
+        "tensor": "layer2.10.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 7.725568138994277e-05,
+        "mse_after_scale_rounding": 7.725568866590038e-05,
+        "relative_weight_l2_error": 0.4812779724597931,
+        "zero_codes": 76563,
+        "positive_codes": 36064,
+        "negative_codes": 34829
+      },
+      {
+        "tensor": "layer2.10.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.8654696001904085e-05,
+        "mse_after_scale_rounding": 4.8654706915840507e-05,
+        "relative_weight_l2_error": 0.46665945649147034,
+        "zero_codes": 72327,
+        "positive_codes": 38277,
+        "negative_codes": 36852
+      },
+      {
+        "tensor": "layer2.11.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.636483835289255e-05,
+        "mse_after_scale_rounding": 8.636483835289255e-05,
+        "relative_weight_l2_error": 0.4914632737636566,
+        "zero_codes": 77092,
+        "positive_codes": 35078,
+        "negative_codes": 35286
+      },
+      {
+        "tensor": "layer2.11.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.958974750479683e-05,
+        "mse_after_scale_rounding": 4.9589758418733254e-05,
+        "relative_weight_l2_error": 0.47289085388183594,
+        "zero_codes": 72599,
+        "positive_codes": 37404,
+        "negative_codes": 37453
+      },
+      {
+        "tensor": "layer2.12.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.188956417143345e-05,
+        "mse_after_scale_rounding": 8.188957872334868e-05,
+        "relative_weight_l2_error": 0.48541259765625,
+        "zero_codes": 77257,
+        "positive_codes": 35609,
+        "negative_codes": 34590
+      },
+      {
+        "tensor": "layer2.12.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 4.714335227617994e-05,
+        "mse_after_scale_rounding": 4.7143359552137554e-05,
+        "relative_weight_l2_error": 0.4741760790348053,
+        "zero_codes": 72591,
+        "positive_codes": 37653,
+        "negative_codes": 37212
+      },
+      {
+        "tensor": "layer3.0.conv1.weight",
+        "parameters": 294912,
+        "scale_count": 2304,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.00011255563731538132,
+        "mse_after_scale_rounding": 0.00011255566641921178,
+        "relative_weight_l2_error": 0.4925004243850708,
+        "zero_codes": 155399,
+        "positive_codes": 68791,
+        "negative_codes": 70722
+      },
+      {
+        "tensor": "layer3.0.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 5.872208930668421e-05,
+        "mse_after_scale_rounding": 5.872209294466302e-05,
+        "relative_weight_l2_error": 0.48520800471305847,
+        "zero_codes": 302124,
+        "positive_codes": 143716,
+        "negative_codes": 143984
+      },
+      {
+        "tensor": "layer3.0.downsample.0.weight",
+        "parameters": 32768,
+        "scale_count": 256,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 0.00017172728257719427,
+        "mse_after_scale_rounding": 0.0001717272971291095,
+        "relative_weight_l2_error": 0.5557138919830322,
+        "zero_codes": 18787,
+        "positive_codes": 7020,
+        "negative_codes": 6961
+      },
+      {
+        "tensor": "layer3.1.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.139543903467711e-05,
+        "mse_after_scale_rounding": 2.1395440853666514e-05,
+        "relative_weight_l2_error": 0.4738401770591736,
+        "zero_codes": 356145,
+        "positive_codes": 118090,
+        "negative_codes": 115589
+      },
+      {
+        "tensor": "layer3.1.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.8382297639618628e-05,
+        "mse_after_scale_rounding": 1.838229945860803e-05,
+        "relative_weight_l2_error": 0.44862642884254456,
+        "zero_codes": 276509,
+        "positive_codes": 157002,
+        "negative_codes": 156313
+      },
+      {
+        "tensor": "layer3.2.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.8319853552384302e-05,
+        "mse_after_scale_rounding": 1.8319855371373706e-05,
+        "relative_weight_l2_error": 0.4827558100223541,
+        "zero_codes": 341097,
+        "positive_codes": 124127,
+        "negative_codes": 124600
+      },
+      {
+        "tensor": "layer3.2.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3725185453949962e-05,
+        "mse_after_scale_rounding": 1.3725189091928769e-05,
+        "relative_weight_l2_error": 0.46709802746772766,
+        "zero_codes": 289129,
+        "positive_codes": 150706,
+        "negative_codes": 149989
+      },
+      {
+        "tensor": "layer3.3.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.5346942745964043e-05,
+        "mse_after_scale_rounding": 1.5346944564953446e-05,
+        "relative_weight_l2_error": 0.5056082010269165,
+        "zero_codes": 361935,
+        "positive_codes": 112221,
+        "negative_codes": 115668
+      },
+      {
+        "tensor": "layer3.3.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.1077508133894298e-05,
+        "mse_after_scale_rounding": 1.1077510862378404e-05,
+        "relative_weight_l2_error": 0.48276466131210327,
+        "zero_codes": 297602,
+        "positive_codes": 146415,
+        "negative_codes": 145807
+      },
+      {
+        "tensor": "layer3.4.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.7444102923036553e-05,
+        "mse_after_scale_rounding": 1.7444104742025957e-05,
+        "relative_weight_l2_error": 0.5073257684707642,
+        "zero_codes": 373839,
+        "positive_codes": 107357,
+        "negative_codes": 108628
+      },
+      {
+        "tensor": "layer3.4.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.2749233974318486e-05,
+        "mse_after_scale_rounding": 1.274923579330789e-05,
+        "relative_weight_l2_error": 0.47377917170524597,
+        "zero_codes": 294343,
+        "positive_codes": 147279,
+        "negative_codes": 148202
+      },
+      {
+        "tensor": "layer3.5.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.9498507754178718e-05,
+        "mse_after_scale_rounding": 1.9498511392157525e-05,
+        "relative_weight_l2_error": 0.49194222688674927,
+        "zero_codes": 341174,
+        "positive_codes": 123738,
+        "negative_codes": 124912
+      },
+      {
+        "tensor": "layer3.5.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.5258323401212692e-05,
+        "mse_after_scale_rounding": 1.52583270391915e-05,
+        "relative_weight_l2_error": 0.46723318099975586,
+        "zero_codes": 282819,
+        "positive_codes": 153849,
+        "negative_codes": 153156
+      },
+      {
+        "tensor": "layer3.6.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.1084611944388598e-05,
+        "mse_after_scale_rounding": 2.1084613763378002e-05,
+        "relative_weight_l2_error": 0.48419222235679626,
+        "zero_codes": 331143,
+        "positive_codes": 128027,
+        "negative_codes": 130654
+      },
+      {
+        "tensor": "layer3.6.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.7185177057399414e-05,
+        "mse_after_scale_rounding": 1.718518069537822e-05,
+        "relative_weight_l2_error": 0.46685513854026794,
+        "zero_codes": 284887,
+        "positive_codes": 153146,
+        "negative_codes": 151791
+      },
+      {
+        "tensor": "layer3.7.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.2122978407423943e-05,
+        "mse_after_scale_rounding": 2.2122980226413347e-05,
+        "relative_weight_l2_error": 0.47802048921585083,
+        "zero_codes": 322096,
+        "positive_codes": 132467,
+        "negative_codes": 135261
+      },
+      {
+        "tensor": "layer3.7.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.8264652680954896e-05,
+        "mse_after_scale_rounding": 1.82646544999443e-05,
+        "relative_weight_l2_error": 0.4645933210849762,
+        "zero_codes": 282810,
+        "positive_codes": 154098,
+        "negative_codes": 152916
+      },
+      {
+        "tensor": "layer3.8.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.5931660275091417e-05,
+        "mse_after_scale_rounding": 2.5931663913070224e-05,
+        "relative_weight_l2_error": 0.48319560289382935,
+        "zero_codes": 326525,
+        "positive_codes": 131555,
+        "negative_codes": 131744
+      },
+      {
+        "tensor": "layer3.8.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.9547880583559163e-05,
+        "mse_after_scale_rounding": 1.9547882402548566e-05,
+        "relative_weight_l2_error": 0.4727599620819092,
+        "zero_codes": 285463,
+        "positive_codes": 153371,
+        "negative_codes": 150990
+      },
+      {
+        "tensor": "layer3.9.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.163016688427888e-05,
+        "mse_after_scale_rounding": 2.1630170522257686e-05,
+        "relative_weight_l2_error": 0.5056422352790833,
+        "zero_codes": 322021,
+        "positive_codes": 133690,
+        "negative_codes": 134113
+      },
+      {
+        "tensor": "layer3.9.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.2906046322314069e-05,
+        "mse_after_scale_rounding": 1.290604723180877e-05,
+        "relative_weight_l2_error": 0.48403650522232056,
+        "zero_codes": 289799,
+        "positive_codes": 149812,
+        "negative_codes": 150213
+      },
+      {
+        "tensor": "layer3.10.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.135588692908641e-05,
+        "mse_after_scale_rounding": 2.1355888748075813e-05,
+        "relative_weight_l2_error": 0.5474041700363159,
+        "zero_codes": 384070,
+        "positive_codes": 103391,
+        "negative_codes": 102363
+      },
+      {
+        "tensor": "layer3.10.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.1320867997710593e-05,
+        "mse_after_scale_rounding": 1.1320868907205295e-05,
+        "relative_weight_l2_error": 0.5223402976989746,
+        "zero_codes": 333837,
+        "positive_codes": 126869,
+        "negative_codes": 129118
+      },
+      {
+        "tensor": "layer3.11.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.844885446189437e-05,
+        "mse_after_scale_rounding": 1.844885446189437e-05,
+        "relative_weight_l2_error": 0.5502821207046509,
+        "zero_codes": 422406,
+        "positive_codes": 83944,
+        "negative_codes": 83474
+      },
+      {
+        "tensor": "layer3.11.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 9.811482414079364e-06,
+        "mse_after_scale_rounding": 9.811483323574066e-06,
+        "relative_weight_l2_error": 0.5198804140090942,
+        "zero_codes": 326068,
+        "positive_codes": 131955,
+        "negative_codes": 131801
+      },
+      {
+        "tensor": "layer3.12.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.19718294829363e-05,
+        "mse_after_scale_rounding": 2.1971833120915107e-05,
+        "relative_weight_l2_error": 0.5295435190200806,
+        "zero_codes": 390761,
+        "positive_codes": 99795,
+        "negative_codes": 99268
+      },
+      {
+        "tensor": "layer3.12.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.2017940207442734e-05,
+        "mse_after_scale_rounding": 1.2017942026432138e-05,
+        "relative_weight_l2_error": 0.48525989055633545,
+        "zero_codes": 283804,
+        "positive_codes": 153247,
+        "negative_codes": 152773
+      },
+      {
+        "tensor": "layer3.13.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.5413604817003943e-05,
+        "mse_after_scale_rounding": 2.5413606635993347e-05,
+        "relative_weight_l2_error": 0.4800048768520355,
+        "zero_codes": 301590,
+        "positive_codes": 144743,
+        "negative_codes": 143491
+      },
+      {
+        "tensor": "layer3.13.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.6783696992206387e-05,
+        "mse_after_scale_rounding": 1.678369881119579e-05,
+        "relative_weight_l2_error": 0.46168553829193115,
+        "zero_codes": 280797,
+        "positive_codes": 153243,
+        "negative_codes": 155784
+      },
+      {
+        "tensor": "layer3.14.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.8440466849133372e-05,
+        "mse_after_scale_rounding": 2.844047048711218e-05,
+        "relative_weight_l2_error": 0.48373422026634216,
+        "zero_codes": 312648,
+        "positive_codes": 139735,
+        "negative_codes": 137441
+      },
+      {
+        "tensor": "layer3.14.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.8395576262264512e-05,
+        "mse_after_scale_rounding": 1.839557990024332e-05,
+        "relative_weight_l2_error": 0.4519288241863251,
+        "zero_codes": 277229,
+        "positive_codes": 157967,
+        "negative_codes": 154628
+      },
+      {
+        "tensor": "layer3.15.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.8257691155886278e-05,
+        "mse_after_scale_rounding": 2.8257698431843892e-05,
+        "relative_weight_l2_error": 0.48074567317962646,
+        "zero_codes": 304006,
+        "positive_codes": 143144,
+        "negative_codes": 142674
+      },
+      {
+        "tensor": "layer3.15.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.7516696971142665e-05,
+        "mse_after_scale_rounding": 1.751670060912147e-05,
+        "relative_weight_l2_error": 0.45205095410346985,
+        "zero_codes": 278579,
+        "positive_codes": 154987,
+        "negative_codes": 156258
+      },
+      {
+        "tensor": "layer3.16.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.7897605832549743e-05,
+        "mse_after_scale_rounding": 2.7897605832549743e-05,
+        "relative_weight_l2_error": 0.4980558454990387,
+        "zero_codes": 311878,
+        "positive_codes": 140646,
+        "negative_codes": 137300
+      },
+      {
+        "tensor": "layer3.16.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.6144309483934194e-05,
+        "mse_after_scale_rounding": 1.6144311302923597e-05,
+        "relative_weight_l2_error": 0.47811785340309143,
+        "zero_codes": 287933,
+        "positive_codes": 150760,
+        "negative_codes": 151131
+      },
+      {
+        "tensor": "layer3.17.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.926628803834319e-05,
+        "mse_after_scale_rounding": 2.926628803834319e-05,
+        "relative_weight_l2_error": 0.4851897358894348,
+        "zero_codes": 306433,
+        "positive_codes": 141191,
+        "negative_codes": 142200
+      },
+      {
+        "tensor": "layer3.17.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.692938712949399e-05,
+        "mse_after_scale_rounding": 1.69293925864622e-05,
+        "relative_weight_l2_error": 0.4556936025619507,
+        "zero_codes": 281155,
+        "positive_codes": 153937,
+        "negative_codes": 154732
+      },
+      {
+        "tensor": "layer3.18.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.3922091713757254e-05,
+        "mse_after_scale_rounding": 2.3922093532746658e-05,
+        "relative_weight_l2_error": 0.49204257130622864,
+        "zero_codes": 303283,
+        "positive_codes": 143932,
+        "negative_codes": 142609
+      },
+      {
+        "tensor": "layer3.18.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3476716048899107e-05,
+        "mse_after_scale_rounding": 1.347671786788851e-05,
+        "relative_weight_l2_error": 0.4889205992221832,
+        "zero_codes": 288454,
+        "positive_codes": 150593,
+        "negative_codes": 150777
+      },
+      {
+        "tensor": "layer3.19.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.3943237465573475e-05,
+        "mse_after_scale_rounding": 2.3943241103552282e-05,
+        "relative_weight_l2_error": 0.4613220989704132,
+        "zero_codes": 287992,
+        "positive_codes": 150091,
+        "negative_codes": 151741
+      },
+      {
+        "tensor": "layer3.19.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.5867373804212548e-05,
+        "mse_after_scale_rounding": 1.586737562320195e-05,
+        "relative_weight_l2_error": 0.4482477307319641,
+        "zero_codes": 277858,
+        "positive_codes": 156487,
+        "negative_codes": 155479
+      },
+      {
+        "tensor": "layer3.20.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.323679655091837e-05,
+        "mse_after_scale_rounding": 2.3236798369907774e-05,
+        "relative_weight_l2_error": 0.4608919620513916,
+        "zero_codes": 290607,
+        "positive_codes": 149074,
+        "negative_codes": 150143
+      },
+      {
+        "tensor": "layer3.20.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.5986135622370057e-05,
+        "mse_after_scale_rounding": 1.5986139260348864e-05,
+        "relative_weight_l2_error": 0.4500390589237213,
+        "zero_codes": 279722,
+        "positive_codes": 155613,
+        "negative_codes": 154489
+      },
+      {
+        "tensor": "layer3.21.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.198882430093363e-05,
+        "mse_after_scale_rounding": 2.1988826119923033e-05,
+        "relative_weight_l2_error": 0.4628315567970276,
+        "zero_codes": 292566,
+        "positive_codes": 148183,
+        "negative_codes": 149075
+      },
+      {
+        "tensor": "layer3.21.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.49728994074394e-05,
+        "mse_after_scale_rounding": 1.49728994074394e-05,
+        "relative_weight_l2_error": 0.45059657096862793,
+        "zero_codes": 283927,
+        "positive_codes": 152263,
+        "negative_codes": 153634
+      },
+      {
+        "tensor": "layer3.22.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.0221597878844477e-05,
+        "mse_after_scale_rounding": 2.0221597878844477e-05,
+        "relative_weight_l2_error": 0.4569758474826813,
+        "zero_codes": 289240,
+        "positive_codes": 150853,
+        "negative_codes": 149731
+      },
+      {
+        "tensor": "layer3.22.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.2844681805290747e-05,
+        "mse_after_scale_rounding": 1.284468271478545e-05,
+        "relative_weight_l2_error": 0.45729953050613403,
+        "zero_codes": 295481,
+        "positive_codes": 147288,
+        "negative_codes": 147055
+      },
+      {
+        "tensor": "layer3.23.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.1925843611825258e-05,
+        "mse_after_scale_rounding": 2.1925843611825258e-05,
+        "relative_weight_l2_error": 0.45607247948646545,
+        "zero_codes": 290225,
+        "positive_codes": 149784,
+        "negative_codes": 149815
+      },
+      {
+        "tensor": "layer3.23.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.552412868477404e-05,
+        "mse_after_scale_rounding": 1.5524130503763445e-05,
+        "relative_weight_l2_error": 0.4533647894859314,
+        "zero_codes": 282653,
+        "positive_codes": 152822,
+        "negative_codes": 154349
+      },
+      {
+        "tensor": "layer3.24.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.1098763681948185e-05,
+        "mse_after_scale_rounding": 2.1098767319926992e-05,
+        "relative_weight_l2_error": 0.46431517601013184,
+        "zero_codes": 296785,
+        "positive_codes": 147053,
+        "negative_codes": 145986
+      },
+      {
+        "tensor": "layer3.24.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3619833225675393e-05,
+        "mse_after_scale_rounding": 1.3619834135170095e-05,
+        "relative_weight_l2_error": 0.4482642114162445,
+        "zero_codes": 292392,
+        "positive_codes": 147806,
+        "negative_codes": 149626
+      },
+      {
+        "tensor": "layer3.25.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.112591391778551e-05,
+        "mse_after_scale_rounding": 2.112591391778551e-05,
+        "relative_weight_l2_error": 0.4563383460044861,
+        "zero_codes": 292684,
+        "positive_codes": 148899,
+        "negative_codes": 148241
+      },
+      {
+        "tensor": "layer3.25.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3824988855049014e-05,
+        "mse_after_scale_rounding": 1.3824992493027821e-05,
+        "relative_weight_l2_error": 0.4483011066913605,
+        "zero_codes": 287115,
+        "positive_codes": 152212,
+        "negative_codes": 150497
+      },
+      {
+        "tensor": "layer3.26.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.2365171389537863e-05,
+        "mse_after_scale_rounding": 2.236517502751667e-05,
+        "relative_weight_l2_error": 0.4581131637096405,
+        "zero_codes": 289284,
+        "positive_codes": 150574,
+        "negative_codes": 149966
+      },
+      {
+        "tensor": "layer3.26.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3772113561572041e-05,
+        "mse_after_scale_rounding": 1.3772115380561445e-05,
+        "relative_weight_l2_error": 0.45270010828971863,
+        "zero_codes": 292749,
+        "positive_codes": 148673,
+        "negative_codes": 148402
+      },
+      {
+        "tensor": "layer3.27.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.214462983829435e-05,
+        "mse_after_scale_rounding": 2.2144631657283753e-05,
+        "relative_weight_l2_error": 0.4625048041343689,
+        "zero_codes": 294569,
+        "positive_codes": 147493,
+        "negative_codes": 147762
+      },
+      {
+        "tensor": "layer3.27.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.2752768270729575e-05,
+        "mse_after_scale_rounding": 1.2752770089718979e-05,
+        "relative_weight_l2_error": 0.4509401023387909,
+        "zero_codes": 287693,
+        "positive_codes": 150087,
+        "negative_codes": 152044
+      },
+      {
+        "tensor": "layer3.28.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.0181152649456635e-05,
+        "mse_after_scale_rounding": 2.0181156287435442e-05,
+        "relative_weight_l2_error": 0.4563038945198059,
+        "zero_codes": 289036,
+        "positive_codes": 150246,
+        "negative_codes": 150542
+      },
+      {
+        "tensor": "layer3.28.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.241284826392075e-05,
+        "mse_after_scale_rounding": 1.2412850992404856e-05,
+        "relative_weight_l2_error": 0.4495794177055359,
+        "zero_codes": 301968,
+        "positive_codes": 143757,
+        "negative_codes": 144099
+      },
+      {
+        "tensor": "layer3.29.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 2.8512855351436883e-05,
+        "mse_after_scale_rounding": 2.8512860808405094e-05,
+        "relative_weight_l2_error": 0.4612131416797638,
+        "zero_codes": 292054,
+        "positive_codes": 148157,
+        "negative_codes": 149613
+      },
+      {
+        "tensor": "layer3.29.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.3813048099109437e-05,
+        "mse_after_scale_rounding": 1.3813049918098841e-05,
+        "relative_weight_l2_error": 0.45800724625587463,
+        "zero_codes": 283617,
+        "positive_codes": 153479,
+        "negative_codes": 152728
+      },
+      {
+        "tensor": "layer4.0.conv1.weight",
+        "parameters": 1179648,
+        "scale_count": 9216,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 3.9625141653232276e-05,
+        "mse_after_scale_rounding": 3.9625145291211084e-05,
+        "relative_weight_l2_error": 0.4824349284172058,
+        "zero_codes": 602542,
+        "positive_codes": 289407,
+        "negative_codes": 287699
+      },
+      {
+        "tensor": "layer4.0.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.6353316823369823e-05,
+        "mse_after_scale_rounding": 1.6353318642359227e-05,
+        "relative_weight_l2_error": 0.4508742392063141,
+        "zero_codes": 1123976,
+        "positive_codes": 617485,
+        "negative_codes": 617835
+      },
+      {
+        "tensor": "layer4.0.downsample.0.weight",
+        "parameters": 131072,
+        "scale_count": 1024,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 6.445415783673525e-05,
+        "mse_after_scale_rounding": 6.445416511269286e-05,
+        "relative_weight_l2_error": 0.5158175826072693,
+        "zero_codes": 71079,
+        "positive_codes": 30217,
+        "negative_codes": 29776
+      },
+      {
+        "tensor": "layer4.1.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.4830002328380942e-05,
+        "mse_after_scale_rounding": 1.483000596635975e-05,
+        "relative_weight_l2_error": 0.5102043747901917,
+        "zero_codes": 1547484,
+        "positive_codes": 403898,
+        "negative_codes": 407914
+      },
+      {
+        "tensor": "layer4.1.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 9.797212442208547e-06,
+        "mse_after_scale_rounding": 9.79721426119795e-06,
+        "relative_weight_l2_error": 0.45035940408706665,
+        "zero_codes": 1157011,
+        "positive_codes": 602327,
+        "negative_codes": 599958
+      },
+      {
+        "tensor": "layer4.2.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.6788610082585365e-05,
+        "mse_after_scale_rounding": 1.6788611901574768e-05,
+        "relative_weight_l2_error": 0.5183596014976501,
+        "zero_codes": 1519869,
+        "positive_codes": 416727,
+        "negative_codes": 422700
+      },
+      {
+        "tensor": "layer4.2.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 1.1295169315417297e-05,
+        "mse_after_scale_rounding": 1.12951711344067e-05,
+        "relative_weight_l2_error": 0.4410315155982971,
+        "zero_codes": 1194422,
+        "positive_codes": 582279,
+        "negative_codes": 582595
+      },
+      {
+        "tensor": "fc.weight",
+        "parameters": 12845056,
+        "scale_count": 100352,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "method": "threshold",
+        "mse_before_scale_rounding": 8.895986866264138e-06,
+        "mse_after_scale_rounding": 8.895989594748244e-06,
+        "relative_weight_l2_error": 0.45212969183921814,
+        "zero_codes": 6364025,
+        "positive_codes": 3240626,
+        "negative_codes": 3240405
+      }
+    ],
+    "inference": "Unpack to FP32; ordinary PyTorch Conv2d/Linear. No native ternary arithmetic or speedup claim."
+  }
+}

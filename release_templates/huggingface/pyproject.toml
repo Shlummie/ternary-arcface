@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ternary-arcface-inference"
+version = "0.3.0"
+description = "Packed ternary InsightFace ArcFace R100 research inference"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Inference code: MIT; pretrained model: upstream non-commercial research restrictions"}
+dependencies = ["torch>=2.8", "numpy>=1.26,<2", "Pillow>=11", "huggingface_hub>=0.34", "safetensors>=0.6"]
+
+[project.urls]
+Model = "https://huggingface.co/shlummi/arcface-r100-ternary"
+
+[tool.setuptools]
+license-files = ["LICENSE", "LICENSE-CODE", "THIRD_PARTY_NOTICES.md"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ternary_arcface = ["runtime/*.cu"]

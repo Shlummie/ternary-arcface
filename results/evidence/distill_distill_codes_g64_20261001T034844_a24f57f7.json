@@ -1,0 +1,2605 @@
+{
+  "kind": "embedding_distillation",
+  "run_id": "distill_distill_codes_g64_20261001T034844_a24f57f7",
+  "status": "packed",
+  "results": [],
+  "environment": {
+    "timestamp_utc": "2026-10-01T03:48:44.084161+00:00",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pytorch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_total_vram_bytes": 17094344704,
+    "bf16_supported": true,
+    "seed": 20261001,
+    "git_commit": "b832c0fe33a450c2ce73cdbbaa3830abd0350e87",
+    "tf32": false,
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "exceptiongroup": "1.3.1",
+      "filelock": "3.32.3",
+      "fsspec": "2026.7.0",
+      "gdown": "5.2.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "packaging": "26.3",
+      "pillow": "11.3.0",
+      "pip": "26.2.1",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0",
+      "PySocks": "1.7.1",
+      "pytest": "8.4.2",
+      "requests": "2.32.5",
+      "safetensors": "0.6.2",
+      "setuptools": "65.5.0",
+      "soupsieve": "2.10",
+      "sympy": "1.14.0",
+      "tomli": "2.4.1",
+      "torch": "2.8.0+cu128",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "implementation": {
+      "git_commit": "b832c0fe33a450c2ce73cdbbaa3830abd0350e87",
+      "working_tree_has_changes": true,
+      "source_file_sha256": {
+        "scripts/_bootstrap.py": "87679431d04f112f8ff9b449b18bf22eb97379576cb5b8635e98166e570466ed",
+        "scripts/benchmark_baseline.py": "ad606b4546f4654ee577a1001b6a278cb4197d67da1ab4e4adb1d26d199f79a1",
+        "scripts/benchmark_fresh.py": "8369973fa0c7c448c41459e3a9fb704dc1d19d9ebf518b0ad85220e05c3f351c",
+        "scripts/benchmark_ternary.py": "6787a767899d6a1e0ebea9fd08138094e56e36f748de557c50fbb7aeb683607d",
+        "scripts/calibrate.py": "0995398be6f070576fd5e05ce87482459571d47fffb25cb34e7adf80fa1f4cdd",
+        "scripts/compare_embeddings.py": "ed8238948ef257b12378ca17338712ea67f4ba6bf5a6cfcb6473ea4429922eae",
+        "scripts/convert_mxnet.py": "c41b29b6ea05a138b269c28e09d40e8a608bf8ecf193001e7958059d5579d024",
+        "scripts/decode_benchmarks.py": "a5ccee89f7831a94e3faed41a40e8dbdba4595266d99bf960901931df376a02c",
+        "scripts/diagnose_activation.py": "d170b56fd87c01dcb6f77239ae8dd5786821cbbfbb38e111bfe2b3c27f6a656a",
+        "scripts/diagnose_blocks.py": "1116621011b6b037878229e1d6977e53d23aa144c2ab858c47820eaf926e86cd",
+        "scripts/diagnose_distillation.py": "3e91961406b4e495f2b35cbe2f2b9017250eb1ee151e293af29c9f3844b65ec8",
+        "scripts/diagnose_reconstruction.py": "eee548ec254c6fdda201e7a06e534f6a048928bf497a0304e01768682e4bd340",
+        "scripts/distill_ternary.py": "f318fb427fb35b62e8bf14b7731c99a2959db61cc4ed9e48320162378f856c3a",
+        "scripts/download_benchmarks.py": "d21c49c0b69a621621daae4bcbe867269769e413d7297259eee354a4a8c6be1d",
+        "scripts/download_calibration.py": "d10e553a5201f9d9760e97ef155964a077d311dfd580a748b06999f7febac911",
+        "scripts/download_fresh_benchmarks.py": "a4e2deb9e45b62da1abb62ddf7c2005210a96912b4cafcf71ea25219cc107ca1",
+        "scripts/download_model.py": "cfe185a5508e73f504a28704126e6129283f263fb8f7ca1ac8b15ad25c5188cf",
+        "scripts/export_mxnet.py": "020e7c24c9e358af12a998ace3ec051c7d37b7cca7605940fc6eb15d7655951c",
+        "scripts/fetch_sources.py": "25ad06a70ac3447cd93e13e5123805e30248114fdeb681d46743b10cff723e3c",
+        "scripts/plot_results.py": "1366c7e03a7e3b4aeda4c26dec8df9b0a2fba99edd2becf9972f5eaa21111000",
+        "scripts/prepare_validation_inputs.py": "d5f6f8516db252535da5fa4cd01e683682c45fbaa5213e9ec3c6074427a1cacf",
+        "scripts/reconstruct_blocks.py": "03edae61e0769ed1b1144335864403e61fe9bbaa2b57a3a8ca4b6ab1c0c2a0e4",
+        "scripts/reference_mxnet.py": "abdc36bef151fd55770d8f030480ff0b73bf63ef1b48ba066b65c96a5cd5c3a6",
+        "scripts/report.py": "4b5956e2434735302956799dce158e8cd1839d0be8401e3c5b3f51beb0f7a370",
+        "scripts/report_activation.py": "3f03a96b9c5c3c0775744032f9c4af22343e819996396bfb31839b492759a5ce",
+        "scripts/report_blocks.py": "8dff7773dadb839e95ee12efbba57645fc62bf4e62b5e0faefb6170334a24e6e",
+        "scripts/resumable_archive.py": "665faec7f41796eb0d30ef32db95d7e837dc40e367ad0da910223fa65e0bcad6",
+        "scripts/run_experiments.py": "28c8fe128b2ac974c5e9e897d0a274846c5fb31d205b5d9a6bcff6af23875024",
+        "scripts/smoke_test.py": "bf5b1bbb4c710da06f440ce51cbd2db97bd967361d7b6ccef3a7496bd7a05220",
+        "scripts/ternarize.py": "827c275dc1c64e9a53e5437416b977e98afe1a0657a51b9cc09dad5b75e06874",
+        "scripts/validate_calibration_records.py": "44a301dd231e39a7a456eb669bb73b8be52deb8229e0691fb8042ceee52b3b8a",
+        "src/ternary_arcface/__init__.py": "7e8cb26ac6bf1f8985fb55a6df715801973d2c356d2d5ea69e05735ec39c0f08",
+        "src/ternary_arcface/data/__init__.py": "0c75cde196e126c9e177608360d670bc3703f66f56aada560c9683e0274b0561",
+        "src/ternary_arcface/data/recordio.py": "5de3b912d7581007b5904efc4fbb964132cccd20efd5a8df375fad1fe0f9f8f4",
+        "src/ternary_arcface/data/verification.py": "8893e986f623b7305ad9002693934f77111c24cf1423450dd5ba3fb6575df95a",
+        "src/ternary_arcface/eval/__init__.py": "1ab286de8fc8c70fc762dfca36bb8a0db7001dee2dd32baa79de99c6bd3a223e",
+        "src/ternary_arcface/eval/runner.py": "ad81cb57e60a0ffeece85c0d4f982aec4bf4e47a62f44fd3929df42b90c49910",
+        "src/ternary_arcface/eval/verification.py": "6a3bec51868672e1c939a4b8bc63cb46597fe61e9e5aba94d315da4e2406a803",
+        "src/ternary_arcface/model/__init__.py": "248f11b1d8371db8dfc2118974a24dd240b1673432c0bbbd90095f8dfba23241",
+        "src/ternary_arcface/model/checkpoint.py": "a881afc164bd2d518a4911532ac880012e2cec057e3017afb47277472b1df053",
+        "src/ternary_arcface/model/iresnet.py": "fb57d145c4c26d8e55680c24fa164541a7222ccdefa3a1716c054ff4c5859753",
+        "src/ternary_arcface/model/legacy.py": "f10c1446ae4c2a2a91736c32d99922817ce4a4bb788a280ff5696a87921f65de",
+        "src/ternary_arcface/packing/__init__.py": "6b9d438b9be26e514e51954c6741e7a50ad665e1e504e29b09b16fe606b260c0",
+        "src/ternary_arcface/packing/artifact.py": "c2cd60a59da48e60bb7349f2bfc69cf2d147c385f33af1ae8ecac3d27293024c",
+        "src/ternary_arcface/packing/codes.py": "a629d18939f710b9628195a5c8a8b343138bd63f92023dfb542a600b14e3863e",
+        "src/ternary_arcface/quant/__init__.py": "630b01cbf92325ab06ef6428e5a8f430c1f8ff781e7f63580c03112cac7d4ebf",
+        "src/ternary_arcface/quant/activation.py": "33eea49e6553986b0501649ef04804eff1858c39b4ad0b6fd11ce515d73e86ea",
+        "src/ternary_arcface/quant/blocks.py": "6a32f99e7c4d7724fbaa8d5d283b03ea3b281881e69b7ab5c1a71596fc611fb7",
+        "src/ternary_arcface/quant/calibration.py": "ec342b5b4ab56b36d1abc1079f21e365c42cdc77fa15125de3fb7941d76ef81d",
+        "src/ternary_arcface/quant/distillation.py": "4f723ef0897b641e88ac8cf5a268f74208e7ae0929c6e3bda85d685cd24f32da",
+        "src/ternary_arcface/quant/gate.py": "a234a7641f55173039e4a24c5ff7f1f00ee7b40a2c65ce5277bad4cd93f13a6d",
+        "src/ternary_arcface/quant/methods.py": "d9be0e483d5ff186680baef27408185696df4ef1f2c0beeb96bbebe30099967f",
+        "src/ternary_arcface/utils.py": "9f71970826857e49527de1c7282f8c58b083a6f4cf3f51e0671f7d7b1c0e865c"
+      }
+    }
+  },
+  "settings": {
+    "steps": 600,
+    "batch_size": 8,
+    "learning_rate": 0.0003,
+    "audit_every": 50,
+    "selection_faces": 64,
+    "seed": 20261001,
+    "raw_mse_coefficient": 0.1,
+    "label": "distill_codes_g64",
+    "train_codes": true
+  },
+  "config_sha256": "c2053736de19f90a9a7a8911d0b250a624537034dc73bb0e62f1caba6fa3cd67",
+  "output": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\checkpoints\\distill_codes_g64_20261001",
+  "initialization_artifact_sha256": "c804e4841b9a2348a86210b0fd15428a9eda53ed5ed0e4329d0590effb2e6d63",
+  "selection_rule": "Mean original+flip normalized-embedding cosine loss on fixed 64 calibration faces; these are excluded from distillation minibatches but were used in earlier block fitting. No independent validation claim.",
+  "calibration_images": 1024,
+  "calibration_provenance": {
+    "dataset_name": "CASIA-WebFace training-image subset",
+    "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+    "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+    "license": "Non-commercial research use; InsightFace distribution restrictions and original dataset/image rights apply. No commercial permission inferred.",
+    "split": "CASIA training records reserved for train; distinct CASIA labels across calibration and heldout",
+    "alignment": "Original official faces_webface_112x112 prealigned training images, decoded as strict 112x112 RGB with no resize",
+    "aligned_112_rgb": true,
+    "no_benchmark_images": true,
+    "no_benchmark_pairs": true,
+    "selection": {
+      "seed": 20261001,
+      "method": "Seeded uniform image-record candidate sample from the complete training index, with deterministic unique-identity/content filtering and fixed rank split",
+      "image_record_candidates": 490623,
+      "candidate_pool": 3456,
+      "no_benchmark_accuracy_selection": true,
+      "prior_heldout_exclusions": [
+        {
+          "manifest_sha256": "d50cf11a203eae66197506d8f263af0c3147122ceb5e5b2f5115edd7f6ce3a12",
+          "heldout_labels_excluded": 64
+        }
+      ]
+    },
+    "subset_manifest_sha256": "7d4cb9d875163f620247b82c38843131f0810673fbd842c9e16ce9a82522dd26",
+    "benchmark_content_exclusion": "Encoded and decoded-pixel hashes checked against every locally retained benchmark bin version; transformed-image/benchmark-identity disjointness not proven."
+  },
+  "benchmark_content_exclusion_passed": true,
+  "benchmark_fingerprints": [
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+      "file": "lfw.bin",
+      "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+      "file": "cfp_fp.bin",
+      "sha256": "76306c783c2ef59c8569ebdcdd2f529f450bcc3fad57c94a5fc2b91df0f10370"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+      "file": "agedb_30.bin",
+      "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_casia_fresh",
+      "file": "calfw.bin",
+      "sha256": "f643466e875865670a91d6d836dcd0af7ac41730f279ba13de1ed5ae6546c4db"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_casia_fresh",
+      "file": "cplfw.bin",
+      "sha256": "2d18b80537ef3dce1ba163d8829c5994d1408d4c2a84eee499bba5563d8da2fc"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+      "file": "lfw.bin",
+      "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+      "file": "cfp_fp.bin",
+      "sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43"
+    },
+    {
+      "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+      "file": "agedb_30.bin",
+      "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+    }
+  ],
+  "artifact": {
+    "format_version": 1,
+    "architecture": "insightface_legacy_iresnet100_ms1mv2",
+    "source": {
+      "fp32_weights_sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+      "baseline_run": "results\\baseline_20260930T230715_969beac9",
+      "baseline_metrics_sha256": "03be8ed1c20320b55903db13b323c24591bc7a5460f0803cebe809dc3fab6051",
+      "baseline_stage_git_commit": "9024fa4cd5247380193eed246596b964a5d5021e",
+      "dataset_sha256": {
+        "lfw": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+        "cfp_fp": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+        "agedb_30": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+      },
+      "implementation": {
+        "git_commit": "b832c0fe33a450c2ce73cdbbaa3830abd0350e87",
+        "working_tree_has_changes": true,
+        "source_file_sha256": {
+          "scripts/_bootstrap.py": "87679431d04f112f8ff9b449b18bf22eb97379576cb5b8635e98166e570466ed",
+          "scripts/benchmark_baseline.py": "ad606b4546f4654ee577a1001b6a278cb4197d67da1ab4e4adb1d26d199f79a1",
+          "scripts/benchmark_fresh.py": "8369973fa0c7c448c41459e3a9fb704dc1d19d9ebf518b0ad85220e05c3f351c",
+          "scripts/benchmark_ternary.py": "6787a767899d6a1e0ebea9fd08138094e56e36f748de557c50fbb7aeb683607d",
+          "scripts/calibrate.py": "0995398be6f070576fd5e05ce87482459571d47fffb25cb34e7adf80fa1f4cdd",
+          "scripts/compare_embeddings.py": "ed8238948ef257b12378ca17338712ea67f4ba6bf5a6cfcb6473ea4429922eae",
+          "scripts/convert_mxnet.py": "c41b29b6ea05a138b269c28e09d40e8a608bf8ecf193001e7958059d5579d024",
+          "scripts/decode_benchmarks.py": "a5ccee89f7831a94e3faed41a40e8dbdba4595266d99bf960901931df376a02c",
+          "scripts/diagnose_activation.py": "d170b56fd87c01dcb6f77239ae8dd5786821cbbfbb38e111bfe2b3c27f6a656a",
+          "scripts/diagnose_blocks.py": "1116621011b6b037878229e1d6977e53d23aa144c2ab858c47820eaf926e86cd",
+          "scripts/diagnose_distillation.py": "3e91961406b4e495f2b35cbe2f2b9017250eb1ee151e293af29c9f3844b65ec8",
+          "scripts/diagnose_reconstruction.py": "eee548ec254c6fdda201e7a06e534f6a048928bf497a0304e01768682e4bd340",
+          "scripts/distill_ternary.py": "f318fb427fb35b62e8bf14b7731c99a2959db61cc4ed9e48320162378f856c3a",
+          "scripts/download_benchmarks.py": "d21c49c0b69a621621daae4bcbe867269769e413d7297259eee354a4a8c6be1d",
+          "scripts/download_calibration.py": "d10e553a5201f9d9760e97ef155964a077d311dfd580a748b06999f7febac911",
+          "scripts/download_fresh_benchmarks.py": "a4e2deb9e45b62da1abb62ddf7c2005210a96912b4cafcf71ea25219cc107ca1",
+          "scripts/download_model.py": "cfe185a5508e73f504a28704126e6129283f263fb8f7ca1ac8b15ad25c5188cf",
+          "scripts/export_mxnet.py": "020e7c24c9e358af12a998ace3ec051c7d37b7cca7605940fc6eb15d7655951c",
+          "scripts/fetch_sources.py": "25ad06a70ac3447cd93e13e5123805e30248114fdeb681d46743b10cff723e3c",
+          "scripts/plot_results.py": "1366c7e03a7e3b4aeda4c26dec8df9b0a2fba99edd2becf9972f5eaa21111000",
+          "scripts/prepare_validation_inputs.py": "d5f6f8516db252535da5fa4cd01e683682c45fbaa5213e9ec3c6074427a1cacf",
+          "scripts/reconstruct_blocks.py": "03edae61e0769ed1b1144335864403e61fe9bbaa2b57a3a8ca4b6ab1c0c2a0e4",
+          "scripts/reference_mxnet.py": "abdc36bef151fd55770d8f030480ff0b73bf63ef1b48ba066b65c96a5cd5c3a6",
+          "scripts/report.py": "4b5956e2434735302956799dce158e8cd1839d0be8401e3c5b3f51beb0f7a370",
+          "scripts/report_activation.py": "3f03a96b9c5c3c0775744032f9c4af22343e819996396bfb31839b492759a5ce",
+          "scripts/report_blocks.py": "8dff7773dadb839e95ee12efbba57645fc62bf4e62b5e0faefb6170334a24e6e",
+          "scripts/resumable_archive.py": "665faec7f41796eb0d30ef32db95d7e837dc40e367ad0da910223fa65e0bcad6",
+          "scripts/run_experiments.py": "28c8fe128b2ac974c5e9e897d0a274846c5fb31d205b5d9a6bcff6af23875024",
+          "scripts/smoke_test.py": "bf5b1bbb4c710da06f440ce51cbd2db97bd967361d7b6ccef3a7496bd7a05220",
+          "scripts/ternarize.py": "827c275dc1c64e9a53e5437416b977e98afe1a0657a51b9cc09dad5b75e06874",
+          "scripts/validate_calibration_records.py": "44a301dd231e39a7a456eb669bb73b8be52deb8229e0691fb8042ceee52b3b8a",
+          "src/ternary_arcface/__init__.py": "7e8cb26ac6bf1f8985fb55a6df715801973d2c356d2d5ea69e05735ec39c0f08",
+          "src/ternary_arcface/data/__init__.py": "0c75cde196e126c9e177608360d670bc3703f66f56aada560c9683e0274b0561",
+          "src/ternary_arcface/data/recordio.py": "5de3b912d7581007b5904efc4fbb964132cccd20efd5a8df375fad1fe0f9f8f4",
+          "src/ternary_arcface/data/verification.py": "8893e986f623b7305ad9002693934f77111c24cf1423450dd5ba3fb6575df95a",
+          "src/ternary_arcface/eval/__init__.py": "1ab286de8fc8c70fc762dfca36bb8a0db7001dee2dd32baa79de99c6bd3a223e",
+          "src/ternary_arcface/eval/runner.py": "ad81cb57e60a0ffeece85c0d4f982aec4bf4e47a62f44fd3929df42b90c49910",
+          "src/ternary_arcface/eval/verification.py": "6a3bec51868672e1c939a4b8bc63cb46597fe61e9e5aba94d315da4e2406a803",
+          "src/ternary_arcface/model/__init__.py": "248f11b1d8371db8dfc2118974a24dd240b1673432c0bbbd90095f8dfba23241",
+          "src/ternary_arcface/model/checkpoint.py": "a881afc164bd2d518a4911532ac880012e2cec057e3017afb47277472b1df053",
+          "src/ternary_arcface/model/iresnet.py": "fb57d145c4c26d8e55680c24fa164541a7222ccdefa3a1716c054ff4c5859753",
+          "src/ternary_arcface/model/legacy.py": "f10c1446ae4c2a2a91736c32d99922817ce4a4bb788a280ff5696a87921f65de",
+          "src/ternary_arcface/packing/__init__.py": "6b9d438b9be26e514e51954c6741e7a50ad665e1e504e29b09b16fe606b260c0",
+          "src/ternary_arcface/packing/artifact.py": "c2cd60a59da48e60bb7349f2bfc69cf2d147c385f33af1ae8ecac3d27293024c",
+          "src/ternary_arcface/packing/codes.py": "a629d18939f710b9628195a5c8a8b343138bd63f92023dfb542a600b14e3863e",
+          "src/ternary_arcface/quant/__init__.py": "630b01cbf92325ab06ef6428e5a8f430c1f8ff781e7f63580c03112cac7d4ebf",
+          "src/ternary_arcface/quant/activation.py": "33eea49e6553986b0501649ef04804eff1858c39b4ad0b6fd11ce515d73e86ea",
+          "src/ternary_arcface/quant/blocks.py": "6a32f99e7c4d7724fbaa8d5d283b03ea3b281881e69b7ab5c1a71596fc611fb7",
+          "src/ternary_arcface/quant/calibration.py": "ec342b5b4ab56b36d1abc1079f21e365c42cdc77fa15125de3fb7941d76ef81d",
+          "src/ternary_arcface/quant/distillation.py": "4f723ef0897b641e88ac8cf5a268f74208e7ae0929c6e3bda85d685cd24f32da",
+          "src/ternary_arcface/quant/gate.py": "a234a7641f55173039e4a24c5ff7f1f00ee7b40a2c65ce5277bad4cd93f13a6d",
+          "src/ternary_arcface/quant/methods.py": "d9be0e483d5ff186680baef27408185696df4ef1f2c0beeb96bbebe30099967f",
+          "src/ternary_arcface/utils.py": "9f71970826857e49527de1c7282f8c58b083a6f4cf3f51e0671f7d7b1c0e865c"
+        }
+      }
+    },
+    "settings": {
+      "group_size": 64,
+      "scale": "grouped",
+      "method": "embedding-distilled",
+      "packing": "base3",
+      "keep_first_fp16": true,
+      "keep_last_fp16": true,
+      "keep_stages": [],
+      "exclude": [],
+      "min_elements": 32,
+      "seed": 20261001,
+      "scale_storage_precision": "fp16",
+      "activation_iterations": 4,
+      "calibration": {
+        "artifact_manifest_sha256": "5c07a46700a85cb34ad0e4264d48b47345dfc8c14e2107584435f6cdcacbe008",
+        "activations_sha256": "84f9dec07bf177fa05574dfe1056536500a3f710db029acd8432733f01a09c9a",
+        "fp32_weights_sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+        "provenance": {
+          "dataset_name": "CASIA-WebFace training-image subset",
+          "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+          "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+          "license": "Non-commercial research use; InsightFace distribution restrictions and original dataset/image rights apply. No commercial permission inferred.",
+          "split": "CASIA training records reserved for train; distinct CASIA labels across calibration and heldout",
+          "alignment": "Original official faces_webface_112x112 prealigned training images, decoded as strict 112x112 RGB with no resize",
+          "aligned_112_rgb": true,
+          "no_benchmark_images": true,
+          "no_benchmark_pairs": true,
+          "selection": {
+            "seed": 20261001,
+            "method": "Seeded uniform image-record candidate sample from the complete training index, with deterministic unique-identity/content filtering and fixed rank split",
+            "image_record_candidates": 490623,
+            "candidate_pool": 3456,
+            "no_benchmark_accuracy_selection": true,
+            "prior_heldout_exclusions": [
+              {
+                "manifest_sha256": "d50cf11a203eae66197506d8f263af0c3147122ceb5e5b2f5115edd7f6ce3a12",
+                "heldout_labels_excluded": 64
+              }
+            ]
+          },
+          "subset_manifest_sha256": "7d4cb9d875163f620247b82c38843131f0810673fbd842c9e16ce9a82522dd26",
+          "benchmark_content_exclusion": "Encoded and decoded-pixel hashes checked against every locally retained benchmark bin version; transformed-image/benchmark-identity disjointness not proven."
+        },
+        "image_count": 1024,
+        "benchmark_content_exclusion_passed": true,
+        "benchmark_fingerprints": [
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+            "file": "lfw.bin",
+            "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+          },
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+            "file": "cfp_fp.bin",
+            "sha256": "76306c783c2ef59c8569ebdcdd2f529f450bcc3fad57c94a5fc2b91df0f10370"
+          },
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+            "file": "agedb_30.bin",
+            "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+          },
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+            "file": "lfw.bin",
+            "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+          },
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+            "file": "cfp_fp.bin",
+            "sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43"
+          },
+          {
+            "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+            "file": "agedb_30.bin",
+            "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+          }
+        ]
+      },
+      "block_reconstruction": {
+        "max_images": 1024,
+        "steps": 300,
+        "batch_size": 8,
+        "learning_rate": 0.005,
+        "audit_every": 50,
+        "selection_faces": 64,
+        "seed": 20261001
+      },
+      "input_features": "Exact FP32 teacher and propagated compressed-model block features, CPU FP32 cache; GPU minibatches only",
+      "initialization_artifact_sha256": "c804e4841b9a2348a86210b0fd15428a9eda53ed5ed0e4329d0590effb2e6d63",
+      "distillation": {
+        "steps": 600,
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "audit_every": 50,
+        "selection_faces": 64,
+        "seed": 20261001,
+        "raw_mse_coefficient": 0.1,
+        "label": "distill_codes_g64",
+        "train_codes": true
+      },
+      "checkpoint_selection": "Mean original+flip normalized-embedding cosine loss on fixed 64 calibration faces; these are excluded from distillation minibatches but were used in earlier block fitting. No independent validation claim."
+    },
+    "file_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+    "storage": {
+      "codes_bytes": 10445660,
+      "scales_bytes": 1632128,
+      "untouched_tensor_bytes": 25996624,
+      "metadata_bytes_in_model_file": 127732,
+      "alignment_bytes": 0,
+      "padding_ternary_digits": 204,
+      "high_precision_float_elements_including_buffers": 12997696,
+      "integer_buffer_elements": 154
+    },
+    "statistics": {
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 52228096,
+      "ternarized_parameter_percent": 80.15833959521248,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.8500062495098424,
+      "actual_model_file_size_bytes": 38202144,
+      "actual_model_file_bits_per_parameter": 4.690533512103844
+    },
+    "layers": [
+      {
+        "tensor": "layer1.0.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00265812361612916,
+        "relative_weight_l2_error": 2.8446221351623535,
+        "zero_codes": 8886,
+        "positive_codes": 14943,
+        "negative_codes": 13035
+      },
+      {
+        "tensor": "layer1.0.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00018499049474485219,
+        "relative_weight_l2_error": 0.6115869879722595,
+        "zero_codes": 21068,
+        "positive_codes": 7971,
+        "negative_codes": 7825
+      },
+      {
+        "tensor": "layer1.0.downsample.0.weight",
+        "parameters": 4096,
+        "scale_count": 64,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0032860348001122475,
+        "relative_weight_l2_error": 1.8592052459716797,
+        "zero_codes": 3342,
+        "positive_codes": 388,
+        "negative_codes": 366
+      },
+      {
+        "tensor": "layer1.1.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0002703109057620168,
+        "relative_weight_l2_error": 0.740978479385376,
+        "zero_codes": 26090,
+        "positive_codes": 5141,
+        "negative_codes": 5633
+      },
+      {
+        "tensor": "layer1.1.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0006050530937500298,
+        "relative_weight_l2_error": 1.2587395906448364,
+        "zero_codes": 17452,
+        "positive_codes": 9577,
+        "negative_codes": 9835
+      },
+      {
+        "tensor": "layer1.2.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00079858343815431,
+        "relative_weight_l2_error": 1.0865141153335571,
+        "zero_codes": 17318,
+        "positive_codes": 9627,
+        "negative_codes": 9919
+      },
+      {
+        "tensor": "layer1.2.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 576,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0001670678029768169,
+        "relative_weight_l2_error": 0.6410239934921265,
+        "zero_codes": 18672,
+        "positive_codes": 9565,
+        "negative_codes": 8627
+      },
+      {
+        "tensor": "layer2.0.conv1.weight",
+        "parameters": 73728,
+        "scale_count": 1152,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0005281176418066025,
+        "relative_weight_l2_error": 1.0155341625213623,
+        "zero_codes": 35130,
+        "positive_codes": 19470,
+        "negative_codes": 19128
+      },
+      {
+        "tensor": "layer2.0.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00012164252257207409,
+        "relative_weight_l2_error": 0.570832371711731,
+        "zero_codes": 75366,
+        "positive_codes": 35678,
+        "negative_codes": 36412
+      },
+      {
+        "tensor": "layer2.0.downsample.0.weight",
+        "parameters": 8192,
+        "scale_count": 128,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0006528639933094382,
+        "relative_weight_l2_error": 0.6909395456314087,
+        "zero_codes": 7543,
+        "positive_codes": 332,
+        "negative_codes": 317
+      },
+      {
+        "tensor": "layer2.1.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 9.60984907578677e-05,
+        "relative_weight_l2_error": 0.6894145011901855,
+        "zero_codes": 97874,
+        "positive_codes": 25381,
+        "negative_codes": 24201
+      },
+      {
+        "tensor": "layer2.1.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 8.49021234898828e-05,
+        "relative_weight_l2_error": 0.6440051794052124,
+        "zero_codes": 70607,
+        "positive_codes": 38411,
+        "negative_codes": 38438
+      },
+      {
+        "tensor": "layer2.2.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0001557513023726642,
+        "relative_weight_l2_error": 0.831885039806366,
+        "zero_codes": 72525,
+        "positive_codes": 38110,
+        "negative_codes": 36821
+      },
+      {
+        "tensor": "layer2.2.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 9.27602595766075e-05,
+        "relative_weight_l2_error": 0.6476579308509827,
+        "zero_codes": 70869,
+        "positive_codes": 38034,
+        "negative_codes": 38553
+      },
+      {
+        "tensor": "layer2.3.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00010898140317294747,
+        "relative_weight_l2_error": 0.6896145343780518,
+        "zero_codes": 75581,
+        "positive_codes": 36335,
+        "negative_codes": 35540
+      },
+      {
+        "tensor": "layer2.3.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.7136330724461004e-05,
+        "relative_weight_l2_error": 0.5144822001457214,
+        "zero_codes": 71580,
+        "positive_codes": 38481,
+        "negative_codes": 37395
+      },
+      {
+        "tensor": "layer2.4.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 9.763307753019035e-05,
+        "relative_weight_l2_error": 0.6467034816741943,
+        "zero_codes": 74328,
+        "positive_codes": 35908,
+        "negative_codes": 37220
+      },
+      {
+        "tensor": "layer2.4.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.5173917644424364e-05,
+        "relative_weight_l2_error": 0.5037631392478943,
+        "zero_codes": 70132,
+        "positive_codes": 38538,
+        "negative_codes": 38786
+      },
+      {
+        "tensor": "layer2.5.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 9.944844350684434e-05,
+        "relative_weight_l2_error": 0.6258828043937683,
+        "zero_codes": 74822,
+        "positive_codes": 36932,
+        "negative_codes": 35702
+      },
+      {
+        "tensor": "layer2.5.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.7043551350943744e-05,
+        "relative_weight_l2_error": 0.49951475858688354,
+        "zero_codes": 70093,
+        "positive_codes": 38637,
+        "negative_codes": 38726
+      },
+      {
+        "tensor": "layer2.6.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 9.660570503911003e-05,
+        "relative_weight_l2_error": 0.5932687520980835,
+        "zero_codes": 76461,
+        "positive_codes": 35093,
+        "negative_codes": 35902
+      },
+      {
+        "tensor": "layer2.6.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.776789475930855e-05,
+        "relative_weight_l2_error": 0.4991441071033478,
+        "zero_codes": 69300,
+        "positive_codes": 38509,
+        "negative_codes": 39647
+      },
+      {
+        "tensor": "layer2.7.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0001196396115119569,
+        "relative_weight_l2_error": 0.618324875831604,
+        "zero_codes": 78894,
+        "positive_codes": 35031,
+        "negative_codes": 33531
+      },
+      {
+        "tensor": "layer2.7.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.719646626152098e-05,
+        "relative_weight_l2_error": 0.5255210995674133,
+        "zero_codes": 73583,
+        "positive_codes": 36979,
+        "negative_codes": 36894
+      },
+      {
+        "tensor": "layer2.8.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00011641811579465866,
+        "relative_weight_l2_error": 0.599888801574707,
+        "zero_codes": 79018,
+        "positive_codes": 34826,
+        "negative_codes": 33612
+      },
+      {
+        "tensor": "layer2.8.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.46043845335953e-05,
+        "relative_weight_l2_error": 0.5231116414070129,
+        "zero_codes": 72617,
+        "positive_codes": 37583,
+        "negative_codes": 37256
+      },
+      {
+        "tensor": "layer2.9.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00010820273746503517,
+        "relative_weight_l2_error": 0.5784494876861572,
+        "zero_codes": 76770,
+        "positive_codes": 35173,
+        "negative_codes": 35513
+      },
+      {
+        "tensor": "layer2.9.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.707074160454795e-05,
+        "relative_weight_l2_error": 0.5007445216178894,
+        "zero_codes": 70695,
+        "positive_codes": 38178,
+        "negative_codes": 38583
+      },
+      {
+        "tensor": "layer2.10.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00010545316035859287,
+        "relative_weight_l2_error": 0.562290370464325,
+        "zero_codes": 75971,
+        "positive_codes": 36094,
+        "negative_codes": 35391
+      },
+      {
+        "tensor": "layer2.10.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.8191551943309605e-05,
+        "relative_weight_l2_error": 0.5103490352630615,
+        "zero_codes": 71403,
+        "positive_codes": 38778,
+        "negative_codes": 37275
+      },
+      {
+        "tensor": "layer2.11.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.0001400113687850535,
+        "relative_weight_l2_error": 0.6257553696632385,
+        "zero_codes": 76372,
+        "positive_codes": 35403,
+        "negative_codes": 35681
+      },
+      {
+        "tensor": "layer2.11.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.57297350699082e-05,
+        "relative_weight_l2_error": 0.5444347858428955,
+        "zero_codes": 71291,
+        "positive_codes": 38290,
+        "negative_codes": 37875
+      },
+      {
+        "tensor": "layer2.12.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00014143421140033752,
+        "relative_weight_l2_error": 0.6379317045211792,
+        "zero_codes": 74635,
+        "positive_codes": 36650,
+        "negative_codes": 36171
+      },
+      {
+        "tensor": "layer2.12.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 2304,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.979189882054925e-05,
+        "relative_weight_l2_error": 0.5340116620063782,
+        "zero_codes": 71151,
+        "positive_codes": 38233,
+        "negative_codes": 38072
+      },
+      {
+        "tensor": "layer3.0.conv1.weight",
+        "parameters": 294912,
+        "scale_count": 4608,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00016662481357343495,
+        "relative_weight_l2_error": 0.5992293953895569,
+        "zero_codes": 153282,
+        "positive_codes": 69906,
+        "negative_codes": 71724
+      },
+      {
+        "tensor": "layer3.0.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 8.019996312214062e-05,
+        "relative_weight_l2_error": 0.567041277885437,
+        "zero_codes": 292388,
+        "positive_codes": 149028,
+        "negative_codes": 148408
+      },
+      {
+        "tensor": "layer3.0.downsample.0.weight",
+        "parameters": 32768,
+        "scale_count": 512,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00024207678507082164,
+        "relative_weight_l2_error": 0.6597935557365417,
+        "zero_codes": 18878,
+        "positive_codes": 6972,
+        "negative_codes": 6918
+      },
+      {
+        "tensor": "layer3.1.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.536615546792746e-05,
+        "relative_weight_l2_error": 0.828226625919342,
+        "zero_codes": 300290,
+        "positive_codes": 145859,
+        "negative_codes": 143675
+      },
+      {
+        "tensor": "layer3.1.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.007986379088834e-05,
+        "relative_weight_l2_error": 0.573883056640625,
+        "zero_codes": 272848,
+        "positive_codes": 157693,
+        "negative_codes": 159283
+      },
+      {
+        "tensor": "layer3.2.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.943307794746943e-05,
+        "relative_weight_l2_error": 0.7930063009262085,
+        "zero_codes": 293918,
+        "positive_codes": 147316,
+        "negative_codes": 148590
+      },
+      {
+        "tensor": "layer3.2.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.1983496480970643e-05,
+        "relative_weight_l2_error": 0.5911514163017273,
+        "zero_codes": 281860,
+        "positive_codes": 154441,
+        "negative_codes": 153523
+      },
+      {
+        "tensor": "layer3.3.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.392271850723773e-05,
+        "relative_weight_l2_error": 0.9477435350418091,
+        "zero_codes": 296728,
+        "positive_codes": 145121,
+        "negative_codes": 147975
+      },
+      {
+        "tensor": "layer3.3.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.9356572011020035e-05,
+        "relative_weight_l2_error": 0.638159453868866,
+        "zero_codes": 279516,
+        "positive_codes": 154330,
+        "negative_codes": 155978
+      },
+      {
+        "tensor": "layer3.4.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.051171294529922e-05,
+        "relative_weight_l2_error": 0.9448959231376648,
+        "zero_codes": 304714,
+        "positive_codes": 141453,
+        "negative_codes": 143657
+      },
+      {
+        "tensor": "layer3.4.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.8858561816159636e-05,
+        "relative_weight_l2_error": 0.5762200355529785,
+        "zero_codes": 284445,
+        "positive_codes": 152525,
+        "negative_codes": 152854
+      },
+      {
+        "tensor": "layer3.5.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.529673606157303e-05,
+        "relative_weight_l2_error": 0.7498050332069397,
+        "zero_codes": 303844,
+        "positive_codes": 142104,
+        "negative_codes": 143876
+      },
+      {
+        "tensor": "layer3.5.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.0218119971104898e-05,
+        "relative_weight_l2_error": 0.537838876247406,
+        "zero_codes": 279791,
+        "positive_codes": 155069,
+        "negative_codes": 154964
+      },
+      {
+        "tensor": "layer3.6.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.193248969386332e-05,
+        "relative_weight_l2_error": 0.6828276515007019,
+        "zero_codes": 300297,
+        "positive_codes": 143117,
+        "negative_codes": 146410
+      },
+      {
+        "tensor": "layer3.6.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.134051828761585e-05,
+        "relative_weight_l2_error": 0.5202457308769226,
+        "zero_codes": 280679,
+        "positive_codes": 155613,
+        "negative_codes": 153532
+      },
+      {
+        "tensor": "layer3.7.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.165292557445355e-05,
+        "relative_weight_l2_error": 0.6559165120124817,
+        "zero_codes": 302819,
+        "positive_codes": 142487,
+        "negative_codes": 144518
+      },
+      {
+        "tensor": "layer3.7.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.29534362006234e-05,
+        "relative_weight_l2_error": 0.5208255052566528,
+        "zero_codes": 279093,
+        "positive_codes": 155633,
+        "negative_codes": 155098
+      },
+      {
+        "tensor": "layer3.8.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.0709903007373214e-05,
+        "relative_weight_l2_error": 0.6757009625434875,
+        "zero_codes": 303877,
+        "positive_codes": 142874,
+        "negative_codes": 143073
+      },
+      {
+        "tensor": "layer3.8.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.395889168838039e-05,
+        "relative_weight_l2_error": 0.5233883857727051,
+        "zero_codes": 281278,
+        "positive_codes": 155374,
+        "negative_codes": 153172
+      },
+      {
+        "tensor": "layer3.9.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.8662601582473144e-05,
+        "relative_weight_l2_error": 0.6760203838348389,
+        "zero_codes": 312557,
+        "positive_codes": 138415,
+        "negative_codes": 138852
+      },
+      {
+        "tensor": "layer3.9.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.7853040844784118e-05,
+        "relative_weight_l2_error": 0.5692957639694214,
+        "zero_codes": 282462,
+        "positive_codes": 152834,
+        "negative_codes": 154528
+      },
+      {
+        "tensor": "layer3.10.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.36604602530133e-05,
+        "relative_weight_l2_error": 0.8677182793617249,
+        "zero_codes": 320902,
+        "positive_codes": 135232,
+        "negative_codes": 133690
+      },
+      {
+        "tensor": "layer3.10.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.7884245608001947e-05,
+        "relative_weight_l2_error": 0.6565259695053101,
+        "zero_codes": 284309,
+        "positive_codes": 148753,
+        "negative_codes": 156762
+      },
+      {
+        "tensor": "layer3.11.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 8.020365930860862e-05,
+        "relative_weight_l2_error": 1.1473569869995117,
+        "zero_codes": 320680,
+        "positive_codes": 135570,
+        "negative_codes": 133574
+      },
+      {
+        "tensor": "layer3.11.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.329932431166526e-05,
+        "relative_weight_l2_error": 0.8011353015899658,
+        "zero_codes": 255380,
+        "positive_codes": 167692,
+        "negative_codes": 166752
+      },
+      {
+        "tensor": "layer3.12.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.41477236058563e-05,
+        "relative_weight_l2_error": 0.9048161506652832,
+        "zero_codes": 328121,
+        "positive_codes": 132121,
+        "negative_codes": 129582
+      },
+      {
+        "tensor": "layer3.12.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.6443054846604355e-05,
+        "relative_weight_l2_error": 0.5676124691963196,
+        "zero_codes": 267369,
+        "positive_codes": 162845,
+        "negative_codes": 159610
+      },
+      {
+        "tensor": "layer3.13.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.9883292629383504e-05,
+        "relative_weight_l2_error": 0.6013236045837402,
+        "zero_codes": 299791,
+        "positive_codes": 145914,
+        "negative_codes": 144119
+      },
+      {
+        "tensor": "layer3.13.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.1055620891274884e-05,
+        "relative_weight_l2_error": 0.5171147584915161,
+        "zero_codes": 277751,
+        "positive_codes": 154982,
+        "negative_codes": 157091
+      },
+      {
+        "tensor": "layer3.14.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.4512762542581186e-05,
+        "relative_weight_l2_error": 0.6051754355430603,
+        "zero_codes": 306346,
+        "positive_codes": 142299,
+        "negative_codes": 141179
+      },
+      {
+        "tensor": "layer3.14.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.123590456903912e-05,
+        "relative_weight_l2_error": 0.4855667054653168,
+        "zero_codes": 273525,
+        "positive_codes": 160163,
+        "negative_codes": 156136
+      },
+      {
+        "tensor": "layer3.15.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.2354258766863495e-05,
+        "relative_weight_l2_error": 0.5885670185089111,
+        "zero_codes": 304443,
+        "positive_codes": 142216,
+        "negative_codes": 143165
+      },
+      {
+        "tensor": "layer3.15.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.061902887362521e-05,
+        "relative_weight_l2_error": 0.4904516935348511,
+        "zero_codes": 275026,
+        "positive_codes": 156761,
+        "negative_codes": 158037
+      },
+      {
+        "tensor": "layer3.16.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.421834455570206e-05,
+        "relative_weight_l2_error": 0.6270414590835571,
+        "zero_codes": 306252,
+        "positive_codes": 143519,
+        "negative_codes": 140053
+      },
+      {
+        "tensor": "layer3.16.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.9240897017880343e-05,
+        "relative_weight_l2_error": 0.5219608545303345,
+        "zero_codes": 284945,
+        "positive_codes": 152252,
+        "negative_codes": 152627
+      },
+      {
+        "tensor": "layer3.17.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.5298642362467945e-05,
+        "relative_weight_l2_error": 0.6036308407783508,
+        "zero_codes": 302149,
+        "positive_codes": 143727,
+        "negative_codes": 143948
+      },
+      {
+        "tensor": "layer3.17.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.937588967848569e-05,
+        "relative_weight_l2_error": 0.4875096082687378,
+        "zero_codes": 277708,
+        "positive_codes": 156256,
+        "negative_codes": 155860
+      },
+      {
+        "tensor": "layer3.18.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.696852218126878e-05,
+        "relative_weight_l2_error": 0.6116729974746704,
+        "zero_codes": 301150,
+        "positive_codes": 144990,
+        "negative_codes": 143684
+      },
+      {
+        "tensor": "layer3.18.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.70096245710738e-05,
+        "relative_weight_l2_error": 0.5492810010910034,
+        "zero_codes": 281578,
+        "positive_codes": 154242,
+        "negative_codes": 154004
+      },
+      {
+        "tensor": "layer3.19.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.294247653684579e-05,
+        "relative_weight_l2_error": 0.5411161780357361,
+        "zero_codes": 286656,
+        "positive_codes": 151327,
+        "negative_codes": 151841
+      },
+      {
+        "tensor": "layer3.19.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.8137086954084225e-05,
+        "relative_weight_l2_error": 0.4792349338531494,
+        "zero_codes": 274561,
+        "positive_codes": 157819,
+        "negative_codes": 157444
+      },
+      {
+        "tensor": "layer3.20.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.152336284983903e-05,
+        "relative_weight_l2_error": 0.5368180274963379,
+        "zero_codes": 287826,
+        "positive_codes": 150702,
+        "negative_codes": 151296
+      },
+      {
+        "tensor": "layer3.20.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.765944398357533e-05,
+        "relative_weight_l2_error": 0.47300684452056885,
+        "zero_codes": 275823,
+        "positive_codes": 157442,
+        "negative_codes": 156559
+      },
+      {
+        "tensor": "layer3.21.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.222879968234338e-05,
+        "relative_weight_l2_error": 0.5603300333023071,
+        "zero_codes": 285963,
+        "positive_codes": 151587,
+        "negative_codes": 152274
+      },
+      {
+        "tensor": "layer3.21.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.754733057168778e-05,
+        "relative_weight_l2_error": 0.4877995550632477,
+        "zero_codes": 275988,
+        "positive_codes": 156083,
+        "negative_codes": 157753
+      },
+      {
+        "tensor": "layer3.22.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.817247514030896e-05,
+        "relative_weight_l2_error": 0.5393850803375244,
+        "zero_codes": 286001,
+        "positive_codes": 152858,
+        "negative_codes": 150965
+      },
+      {
+        "tensor": "layer3.22.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.5183725736278575e-05,
+        "relative_weight_l2_error": 0.49719730019569397,
+        "zero_codes": 289726,
+        "positive_codes": 150156,
+        "negative_codes": 149942
+      },
+      {
+        "tensor": "layer3.23.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.2484327675774693e-05,
+        "relative_weight_l2_error": 0.5551272034645081,
+        "zero_codes": 284911,
+        "positive_codes": 151979,
+        "negative_codes": 152934
+      },
+      {
+        "tensor": "layer3.23.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.7577049220562913e-05,
+        "relative_weight_l2_error": 0.4824107885360718,
+        "zero_codes": 276231,
+        "positive_codes": 156002,
+        "negative_codes": 157591
+      },
+      {
+        "tensor": "layer3.24.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.195771569153294e-05,
+        "relative_weight_l2_error": 0.5714424848556519,
+        "zero_codes": 297817,
+        "positive_codes": 146723,
+        "negative_codes": 145284
+      },
+      {
+        "tensor": "layer3.24.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.6719541235943325e-05,
+        "relative_weight_l2_error": 0.4966631531715393,
+        "zero_codes": 280845,
+        "positive_codes": 154002,
+        "negative_codes": 154977
+      },
+      {
+        "tensor": "layer3.25.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.2094099879032e-05,
+        "relative_weight_l2_error": 0.5624614357948303,
+        "zero_codes": 288244,
+        "positive_codes": 151899,
+        "negative_codes": 149681
+      },
+      {
+        "tensor": "layer3.25.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.6395799320889637e-05,
+        "relative_weight_l2_error": 0.48820602893829346,
+        "zero_codes": 278886,
+        "positive_codes": 156329,
+        "negative_codes": 154609
+      },
+      {
+        "tensor": "layer3.26.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.264480983489193e-05,
+        "relative_weight_l2_error": 0.5534684658050537,
+        "zero_codes": 294998,
+        "positive_codes": 147605,
+        "negative_codes": 147221
+      },
+      {
+        "tensor": "layer3.26.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.6052530554588884e-05,
+        "relative_weight_l2_error": 0.4887445569038391,
+        "zero_codes": 284690,
+        "positive_codes": 152746,
+        "negative_codes": 152388
+      },
+      {
+        "tensor": "layer3.27.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 3.4639841032912955e-05,
+        "relative_weight_l2_error": 0.5784555673599243,
+        "zero_codes": 286929,
+        "positive_codes": 150545,
+        "negative_codes": 152350
+      },
+      {
+        "tensor": "layer3.27.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.4776802345295437e-05,
+        "relative_weight_l2_error": 0.4854085445404053,
+        "zero_codes": 279315,
+        "positive_codes": 155042,
+        "negative_codes": 155467
+      },
+      {
+        "tensor": "layer3.28.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.823583417921327e-05,
+        "relative_weight_l2_error": 0.5397366881370544,
+        "zero_codes": 303167,
+        "positive_codes": 143319,
+        "negative_codes": 143338
+      },
+      {
+        "tensor": "layer3.28.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.4846142221358605e-05,
+        "relative_weight_l2_error": 0.49167412519454956,
+        "zero_codes": 293511,
+        "positive_codes": 147884,
+        "negative_codes": 148429
+      },
+      {
+        "tensor": "layer3.29.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 4.288826312404126e-05,
+        "relative_weight_l2_error": 0.5656545162200928,
+        "zero_codes": 282829,
+        "positive_codes": 153059,
+        "negative_codes": 153936
+      },
+      {
+        "tensor": "layer3.29.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 9216,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.5408559193019755e-05,
+        "relative_weight_l2_error": 0.4837365448474884,
+        "zero_codes": 280720,
+        "positive_codes": 154735,
+        "negative_codes": 154369
+      },
+      {
+        "tensor": "layer4.0.conv1.weight",
+        "parameters": 1179648,
+        "scale_count": 18432,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 6.676431803498417e-05,
+        "relative_weight_l2_error": 0.6262187361717224,
+        "zero_codes": 581915,
+        "positive_codes": 299395,
+        "negative_codes": 298338
+      },
+      {
+        "tensor": "layer4.0.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 36864,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 2.3348688046098687e-05,
+        "relative_weight_l2_error": 0.538752019405365,
+        "zero_codes": 1125661,
+        "positive_codes": 617903,
+        "negative_codes": 615732
+      },
+      {
+        "tensor": "layer4.0.downsample.0.weight",
+        "parameters": 131072,
+        "scale_count": 2048,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 0.00011228259972995147,
+        "relative_weight_l2_error": 0.6808114647865295,
+        "zero_codes": 68217,
+        "positive_codes": 31615,
+        "negative_codes": 31240
+      },
+      {
+        "tensor": "layer4.1.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 36864,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.654124834109098e-05,
+        "relative_weight_l2_error": 0.9962484240531921,
+        "zero_codes": 1318871,
+        "positive_codes": 517642,
+        "negative_codes": 522783
+      },
+      {
+        "tensor": "layer4.1.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 36864,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.2809960026061162e-05,
+        "relative_weight_l2_error": 0.514974057674408,
+        "zero_codes": 1137906,
+        "positive_codes": 608589,
+        "negative_codes": 612801
+      },
+      {
+        "tensor": "layer4.2.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 36864,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 5.518125544767827e-05,
+        "relative_weight_l2_error": 0.9397950172424316,
+        "zero_codes": 1434612,
+        "positive_codes": 459065,
+        "negative_codes": 465619
+      },
+      {
+        "tensor": "layer4.2.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 36864,
+        "method": "embedding-distilled",
+        "train_codes": true,
+        "initial_calibration_cosine": 0.9645365872020301,
+        "final_calibration_cosine": 0.9695567835133501,
+        "mse_after_scale_rounding": 1.2630197488761041e-05,
+        "relative_weight_l2_error": 0.4663700759410858,
+        "zero_codes": 1182955,
+        "positive_codes": 589039,
+        "negative_codes": 587302
+      }
+    ],
+    "inference": "Unpack to FP32; ordinary PyTorch Conv2d/Linear. No native ternary arithmetic or speedup claim."
+  },
+  "optimization": {
+    "initial_cosine_loss": 0.03546341279796994,
+    "final_cosine_loss": 0.030443216486649938,
+    "trace": [
+      {
+        "step": 0,
+        "actual_cosine_loss": 0.03546341279796994,
+        "accepted_best_cosine_loss": 0.03546341279796994
+      },
+      {
+        "step": 1,
+        "actual_cosine_loss": 0.03532828734303928,
+        "accepted_best_cosine_loss": 0.03532828734303928,
+        "minibatch_loss": 0.07103744894266129
+      },
+      {
+        "step": 50,
+        "actual_cosine_loss": 0.03312293364795871,
+        "accepted_best_cosine_loss": 0.03312293364795871,
+        "minibatch_loss": 0.06679291278123856
+      },
+      {
+        "step": 100,
+        "actual_cosine_loss": 0.03267000723128921,
+        "accepted_best_cosine_loss": 0.03267000723128921,
+        "minibatch_loss": 0.045873090624809265
+      },
+      {
+        "step": 150,
+        "actual_cosine_loss": 0.03224380559368356,
+        "accepted_best_cosine_loss": 0.03224380559368356,
+        "minibatch_loss": 0.043927352875471115
+      },
+      {
+        "step": 200,
+        "actual_cosine_loss": 0.0318270829020858,
+        "accepted_best_cosine_loss": 0.0318270829020858,
+        "minibatch_loss": 0.055965960025787354
+      },
+      {
+        "step": 250,
+        "actual_cosine_loss": 0.03164521371218931,
+        "accepted_best_cosine_loss": 0.03164521371218931,
+        "minibatch_loss": 0.04149004817008972
+      },
+      {
+        "step": 300,
+        "actual_cosine_loss": 0.031537849851817956,
+        "accepted_best_cosine_loss": 0.031537849851817956,
+        "minibatch_loss": 0.04684530571103096
+      },
+      {
+        "step": 350,
+        "actual_cosine_loss": 0.03142627330455261,
+        "accepted_best_cosine_loss": 0.03142627330455261,
+        "minibatch_loss": 0.04628688097000122
+      },
+      {
+        "step": 400,
+        "actual_cosine_loss": 0.0311193527970548,
+        "accepted_best_cosine_loss": 0.0311193527970548,
+        "minibatch_loss": 0.0439310185611248
+      },
+      {
+        "step": 450,
+        "actual_cosine_loss": 0.03087925725957885,
+        "accepted_best_cosine_loss": 0.03087925725957885,
+        "minibatch_loss": 0.04109323397278786
+      },
+      {
+        "step": 500,
+        "actual_cosine_loss": 0.030879307065339368,
+        "accepted_best_cosine_loss": 0.03087925725957885,
+        "minibatch_loss": 0.037280213087797165
+      },
+      {
+        "step": 550,
+        "actual_cosine_loss": 0.03047024042397406,
+        "accepted_best_cosine_loss": 0.03047024042397406,
+        "minibatch_loss": 0.03941540792584419
+      },
+      {
+        "step": 600,
+        "actual_cosine_loss": 0.030443216486649938,
+        "accepted_best_cosine_loss": 0.030443216486649938,
+        "minibatch_loss": 0.044014960527420044
+      }
+    ],
+    "training_faces": 960,
+    "selection_faces": 64,
+    "selection_indexes": [
+      215,
+      290,
+      95,
+      766,
+      74,
+      208,
+      651,
+      24,
+      267,
+      399,
+      487,
+      376,
+      938,
+      244,
+      404,
+      36,
+      838,
+      120,
+      288,
+      80,
+      223,
+      346,
+      787,
+      188,
+      33,
+      81,
+      14,
+      408,
+      228,
+      143,
+      464,
+      353,
+      165,
+      1014,
+      655,
+      1020,
+      459,
+      578,
+      486,
+      48,
+      77,
+      447,
+      118,
+      433,
+      790,
+      709,
+      286,
+      634,
+      273,
+      336,
+      76,
+      566,
+      529,
+      963,
+      656,
+      971,
+      574,
+      181,
+      560,
+      882,
+      689,
+      612,
+      711,
+      236
+    ],
+    "selection_disjoint_from_distillation_minibatches": true,
+    "selection_source": "Calibration faces used in earlier block fitting; not independent heldout faces",
+    "latent_weights_retained_in_artifact": false
+  },
+  "all_real_packed_layer_checks": [
+    {
+      "tensor": "layer1.0.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 55,
+      "scales_changed": 548
+    },
+    {
+      "tensor": "layer1.0.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 6,
+      "scales_changed": 554
+    },
+    {
+      "tensor": "layer1.0.downsample.0.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 64
+    },
+    {
+      "tensor": "layer1.1.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 2,
+      "scales_changed": 563
+    },
+    {
+      "tensor": "layer1.1.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 4,
+      "scales_changed": 565
+    },
+    {
+      "tensor": "layer1.2.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 56,
+      "scales_changed": 558
+    },
+    {
+      "tensor": "layer1.2.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 13,
+      "scales_changed": 562
+    },
+    {
+      "tensor": "layer2.0.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 17,
+      "scales_changed": 1114
+    },
+    {
+      "tensor": "layer2.0.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 57,
+      "scales_changed": 2243
+    },
+    {
+      "tensor": "layer2.0.downsample.0.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 127
+    },
+    {
+      "tensor": "layer2.1.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 4,
+      "scales_changed": 2248
+    },
+    {
+      "tensor": "layer2.1.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 41,
+      "scales_changed": 2244
+    },
+    {
+      "tensor": "layer2.10.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 25,
+      "scales_changed": 2249
+    },
+    {
+      "tensor": "layer2.10.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 19,
+      "scales_changed": 2238
+    },
+    {
+      "tensor": "layer2.11.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 25,
+      "scales_changed": 2247
+    },
+    {
+      "tensor": "layer2.11.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 44,
+      "scales_changed": 2245
+    },
+    {
+      "tensor": "layer2.12.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 11,
+      "scales_changed": 2266
+    },
+    {
+      "tensor": "layer2.12.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 34,
+      "scales_changed": 2256
+    },
+    {
+      "tensor": "layer2.2.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 14,
+      "scales_changed": 2242
+    },
+    {
+      "tensor": "layer2.2.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 16,
+      "scales_changed": 2258
+    },
+    {
+      "tensor": "layer2.3.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 2268
+    },
+    {
+      "tensor": "layer2.3.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 20,
+      "scales_changed": 2248
+    },
+    {
+      "tensor": "layer2.4.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 4,
+      "scales_changed": 2257
+    },
+    {
+      "tensor": "layer2.4.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 15,
+      "scales_changed": 2236
+    },
+    {
+      "tensor": "layer2.5.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 7,
+      "scales_changed": 2247
+    },
+    {
+      "tensor": "layer2.5.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 33,
+      "scales_changed": 2242
+    },
+    {
+      "tensor": "layer2.6.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 2257
+    },
+    {
+      "tensor": "layer2.6.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 24,
+      "scales_changed": 2237
+    },
+    {
+      "tensor": "layer2.7.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 51,
+      "scales_changed": 2264
+    },
+    {
+      "tensor": "layer2.7.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 19,
+      "scales_changed": 2250
+    },
+    {
+      "tensor": "layer2.8.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 25,
+      "scales_changed": 2257
+    },
+    {
+      "tensor": "layer2.8.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 18,
+      "scales_changed": 2232
+    },
+    {
+      "tensor": "layer2.9.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 6,
+      "scales_changed": 2265
+    },
+    {
+      "tensor": "layer2.9.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 7,
+      "scales_changed": 2243
+    },
+    {
+      "tensor": "layer3.0.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 10,
+      "scales_changed": 4516
+    },
+    {
+      "tensor": "layer3.0.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 143,
+      "scales_changed": 8985
+    },
+    {
+      "tensor": "layer3.0.downsample.0.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 498
+    },
+    {
+      "tensor": "layer3.1.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 121,
+      "scales_changed": 8991
+    },
+    {
+      "tensor": "layer3.1.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 39,
+      "scales_changed": 8971
+    },
+    {
+      "tensor": "layer3.10.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 325,
+      "scales_changed": 9035
+    },
+    {
+      "tensor": "layer3.10.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 346,
+      "scales_changed": 8749
+    },
+    {
+      "tensor": "layer3.11.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 73,
+      "scales_changed": 9023
+    },
+    {
+      "tensor": "layer3.11.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 238,
+      "scales_changed": 8474
+    },
+    {
+      "tensor": "layer3.12.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 18,
+      "scales_changed": 9020
+    },
+    {
+      "tensor": "layer3.12.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 132,
+      "scales_changed": 8852
+    },
+    {
+      "tensor": "layer3.13.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 18,
+      "scales_changed": 9001
+    },
+    {
+      "tensor": "layer3.13.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 81,
+      "scales_changed": 9012
+    },
+    {
+      "tensor": "layer3.14.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 11,
+      "scales_changed": 8984
+    },
+    {
+      "tensor": "layer3.14.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 16,
+      "scales_changed": 8967
+    },
+    {
+      "tensor": "layer3.15.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 33,
+      "scales_changed": 9022
+    },
+    {
+      "tensor": "layer3.15.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 41,
+      "scales_changed": 8952
+    },
+    {
+      "tensor": "layer3.16.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 75,
+      "scales_changed": 8974
+    },
+    {
+      "tensor": "layer3.16.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 36,
+      "scales_changed": 8984
+    },
+    {
+      "tensor": "layer3.17.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 92,
+      "scales_changed": 8979
+    },
+    {
+      "tensor": "layer3.17.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 29,
+      "scales_changed": 8976
+    },
+    {
+      "tensor": "layer3.18.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 7,
+      "scales_changed": 9006
+    },
+    {
+      "tensor": "layer3.18.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 133,
+      "scales_changed": 8957
+    },
+    {
+      "tensor": "layer3.19.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 5,
+      "scales_changed": 9012
+    },
+    {
+      "tensor": "layer3.19.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 21,
+      "scales_changed": 8990
+    },
+    {
+      "tensor": "layer3.2.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 25,
+      "scales_changed": 9013
+    },
+    {
+      "tensor": "layer3.2.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 78,
+      "scales_changed": 8938
+    },
+    {
+      "tensor": "layer3.20.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 23,
+      "scales_changed": 8965
+    },
+    {
+      "tensor": "layer3.20.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 30,
+      "scales_changed": 9003
+    },
+    {
+      "tensor": "layer3.21.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 43,
+      "scales_changed": 8868
+    },
+    {
+      "tensor": "layer3.21.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 61,
+      "scales_changed": 8992
+    },
+    {
+      "tensor": "layer3.22.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 9,
+      "scales_changed": 8614
+    },
+    {
+      "tensor": "layer3.22.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 27,
+      "scales_changed": 8996
+    },
+    {
+      "tensor": "layer3.23.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 8927
+    },
+    {
+      "tensor": "layer3.23.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 52,
+      "scales_changed": 8961
+    },
+    {
+      "tensor": "layer3.24.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 1,
+      "scales_changed": 8598
+    },
+    {
+      "tensor": "layer3.24.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 26,
+      "scales_changed": 8994
+    },
+    {
+      "tensor": "layer3.25.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 17,
+      "scales_changed": 8730
+    },
+    {
+      "tensor": "layer3.25.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 29,
+      "scales_changed": 9001
+    },
+    {
+      "tensor": "layer3.26.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 8626
+    },
+    {
+      "tensor": "layer3.26.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 36,
+      "scales_changed": 8998
+    },
+    {
+      "tensor": "layer3.27.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 35,
+      "scales_changed": 8735
+    },
+    {
+      "tensor": "layer3.27.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 35,
+      "scales_changed": 9021
+    },
+    {
+      "tensor": "layer3.28.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 41,
+      "scales_changed": 8319
+    },
+    {
+      "tensor": "layer3.28.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 30,
+      "scales_changed": 8994
+    },
+    {
+      "tensor": "layer3.29.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 64,
+      "scales_changed": 8918
+    },
+    {
+      "tensor": "layer3.29.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 33,
+      "scales_changed": 9001
+    },
+    {
+      "tensor": "layer3.3.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 48,
+      "scales_changed": 9020
+    },
+    {
+      "tensor": "layer3.3.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 90,
+      "scales_changed": 8926
+    },
+    {
+      "tensor": "layer3.4.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 4,
+      "scales_changed": 9046
+    },
+    {
+      "tensor": "layer3.4.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 66,
+      "scales_changed": 8929
+    },
+    {
+      "tensor": "layer3.5.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 46,
+      "scales_changed": 9004
+    },
+    {
+      "tensor": "layer3.5.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 40,
+      "scales_changed": 8964
+    },
+    {
+      "tensor": "layer3.6.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 5,
+      "scales_changed": 9011
+    },
+    {
+      "tensor": "layer3.6.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 67,
+      "scales_changed": 8968
+    },
+    {
+      "tensor": "layer3.7.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 13,
+      "scales_changed": 9009
+    },
+    {
+      "tensor": "layer3.7.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 28,
+      "scales_changed": 8983
+    },
+    {
+      "tensor": "layer3.8.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 98,
+      "scales_changed": 9016
+    },
+    {
+      "tensor": "layer3.8.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 27,
+      "scales_changed": 8959
+    },
+    {
+      "tensor": "layer3.9.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 44,
+      "scales_changed": 9011
+    },
+    {
+      "tensor": "layer3.9.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 54,
+      "scales_changed": 8948
+    },
+    {
+      "tensor": "layer4.0.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 156,
+      "scales_changed": 18072
+    },
+    {
+      "tensor": "layer4.0.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 326,
+      "scales_changed": 36111
+    },
+    {
+      "tensor": "layer4.0.downsample.0.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 0,
+      "scales_changed": 2025
+    },
+    {
+      "tensor": "layer4.1.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 677,
+      "scales_changed": 34497
+    },
+    {
+      "tensor": "layer4.1.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 321,
+      "scales_changed": 36075
+    },
+    {
+      "tensor": "layer4.2.conv1.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 80,
+      "scales_changed": 33288
+    },
+    {
+      "tensor": "layer4.2.conv2.weight",
+      "packed_equals_selected_hard_weight": true,
+      "codes_changed": 183,
+      "scales_changed": 36086
+    }
+  ],
+  "dense_tensors_preserved_bitwise": true,
+  "seconds": 82.23319400008768,
+  "peak_allocated_vram_bytes": 2267296256,
+  "latent_weights_retained_in_artifact": false
+}

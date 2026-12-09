@@ -1,0 +1,29 @@
+{
+  "description": "Fixed continuation before new verification: isolate 1024-face/2048-patch calibration, then joint residual-block reconstruction with propagated compressed inputs. Both retain the original ternary coverage and group-64/base-3 storage. Prior heldout identities are excluded.",
+  "defaults": {
+    "method": "activation-aware",
+    "scale": "grouped",
+    "group_size": 64,
+    "packing": "base3",
+    "keep_first_fp16": true,
+    "keep_last_fp16": true,
+    "calibration": "data/casia_activations_train1024_s2048",
+    "activation_iterations": 4,
+    "seed": 20261001
+  },
+  "experiments": [
+    {"label": "activation_g64_train1024"},
+    {
+      "label": "block_g64_train1024",
+      "method": "block-aware",
+      "initialize_from_label": "activation_g64_train1024",
+      "calibration_images": "data/casia_calibration_1024_128/train",
+      "calibration_provenance": "data/casia_calibration_1024_128/train_source.json",
+      "block_steps": 300,
+      "block_batch_size": 8,
+      "block_learning_rate": 0.005,
+      "block_audit_every": 50,
+      "block_selection_faces": 64
+    }
+  ]
+}

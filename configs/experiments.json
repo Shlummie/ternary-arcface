@@ -1,0 +1,18 @@
+{
+  "description": "First weight-reconstruction ablation batch. No test-data calibration or tuning.",
+  "defaults": {"method": "optimized", "scale": "grouped", "group_size": 128, "packing": "base3"},
+  "experiments": [
+    {"label": "threshold_g128_all", "method": "threshold"},
+    {"label": "optimized_g128_all"},
+    {"label": "optimized_g128_first", "keep_first_fp16": true},
+    {"label": "optimized_g128_last", "keep_last_fp16": true},
+    {"label": "optimized_g128_edges", "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "optimized_g32_edges", "group_size": 32, "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "optimized_g64_edges", "group_size": 64, "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "optimized_g256_edges", "group_size": 256, "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "optimized_g128_edges_stage4", "keep_first_fp16": true, "keep_last_fp16": true, "keep_stages": [4]},
+    {"label": "optimized_channel_edges", "scale": "per-channel", "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "optimized_tensor_edges", "scale": "per-tensor", "keep_first_fp16": true, "keep_last_fp16": true},
+    {"label": "alternating_g128_edges", "method": "alternating", "keep_first_fp16": true, "keep_last_fp16": true}
+  ]
+}

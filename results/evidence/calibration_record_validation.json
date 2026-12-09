@@ -1,0 +1,106 @@
+{
+  "kind": "calibration_record_validation",
+  "run_id": "calibration_record_validation_casia_128_64",
+  "status": "verified",
+  "results": [],
+  "mxnet_version": "1.7.0",
+  "checks": [
+    {
+      "record_key": 20413,
+      "label": 165,
+      "encoded_sha256": "e050c39d04a9b96ad203126d86e85f8432df0b17ec8c272bd08dc13784f359ed",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 20843,
+      "label": 169,
+      "encoded_sha256": "93304fa25e2f4ffdc8e9f74d20e68532c7bdf6571ec7f2710e76c59c6a2ad44b",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 102820,
+      "label": 1247,
+      "encoded_sha256": "686ae3a5bcdf2da284271ad5bf14a6ee7dc949423d8c4e5134e457379359943c",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 121349,
+      "label": 1626,
+      "encoded_sha256": "31a325b77ef59c000024b0bd0f133f3c0682a2ce7a08c6e6976b40ad865f2975",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 189874,
+      "label": 3024,
+      "encoded_sha256": "d2f9d3b9c7294ed1cacfa0a806feb7d4ad02acba698bfa5adf7298f2eecc323f",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 281805,
+      "label": 5031,
+      "encoded_sha256": "56d169fb1257ca987eb4fea282f7aac0a635170c500a350399ac88189ef69d6d",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 339578,
+      "label": 6301,
+      "encoded_sha256": "a50866dc6d298fdac8218c9d7860b75bbd127404b1483052a481eeabdfa6dea8",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    },
+    {
+      "record_key": 460470,
+      "label": 9553,
+      "encoded_sha256": "7bf5fd99ab73461f0289f3206a78597931219d1d2048c6d875aa33a7e24e1ee2",
+      "original_mxnet_and_custom_parser_byte_exact": true,
+      "original_decoded_shape": [
+        112,
+        112,
+        3
+      ],
+      "original_mxnet_pixels_match_opencv": false
+    }
+  ],
+  "purpose": "Image/header parser equivalence; these calibration images are never evaluated as verification pairs."
+}

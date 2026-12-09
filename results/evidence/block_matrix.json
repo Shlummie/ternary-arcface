@@ -1,0 +1,108 @@
+{
+  "kind": "experiment_matrix",
+  "run_id": "matrix_20261001T021605_7201b6a8",
+  "status": "evaluated",
+  "results": [],
+  "config_sha256": "f0890d7f1a8e2944744e96669ba74cf19af794f94a88c91b32342f3ed9f22636",
+  "config": {
+    "description": "Fixed continuation before new verification: isolate 1024-face/2048-patch calibration, then joint residual-block reconstruction with propagated compressed inputs. Both retain the original ternary coverage and group-64/base-3 storage. Prior heldout identities are excluded.",
+    "defaults": {
+      "method": "activation-aware",
+      "scale": "grouped",
+      "group_size": 64,
+      "packing": "base3",
+      "keep_first_fp16": true,
+      "keep_last_fp16": true,
+      "calibration": "data/casia_activations_train1024_s2048",
+      "activation_iterations": 4,
+      "seed": 20261001
+    },
+    "experiments": [
+      {
+        "label": "activation_g64_train1024"
+      },
+      {
+        "label": "block_g64_train1024",
+        "method": "block-aware",
+        "initialize_from_label": "activation_g64_train1024",
+        "calibration_images": "data/casia_calibration_1024_128/train",
+        "calibration_provenance": "data/casia_calibration_1024_128/train_source.json",
+        "block_steps": 300,
+        "block_batch_size": 8,
+        "block_learning_rate": 0.005,
+        "block_audit_every": 50,
+        "block_selection_faces": 64
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "label": "activation_g64_train1024",
+      "settings": {
+        "method": "activation-aware",
+        "scale": "grouped",
+        "group_size": 64,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train1024_s2048",
+        "activation_iterations": 4,
+        "seed": 20261001,
+        "label": "activation_g64_train1024"
+      },
+      "artifact": "checkpoints\\matrix_20261001T021605_7201b6a8_activation_g64_train1024",
+      "status": "evaluated"
+    },
+    {
+      "label": "block_g64_train1024",
+      "settings": {
+        "method": "block-aware",
+        "scale": "grouped",
+        "group_size": 64,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train1024_s2048",
+        "activation_iterations": 4,
+        "seed": 20261001,
+        "label": "block_g64_train1024",
+        "initialize_from_label": "activation_g64_train1024",
+        "calibration_images": "data/casia_calibration_1024_128/train",
+        "calibration_provenance": "data/casia_calibration_1024_128/train_source.json",
+        "block_steps": 300,
+        "block_batch_size": 8,
+        "block_learning_rate": 0.005,
+        "block_audit_every": 50,
+        "block_selection_faces": 64
+      },
+      "artifact": "checkpoints\\matrix_20261001T021605_7201b6a8_block_g64_train1024",
+      "status": "failed",
+      "error": "Command exited 1"
+    },
+    {
+      "label": "block_g64_train1024",
+      "settings": {
+        "method": "block-aware",
+        "scale": "grouped",
+        "group_size": 64,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "calibration": "data/casia_activations_train1024_s2048",
+        "activation_iterations": 4,
+        "seed": 20261001,
+        "label": "block_g64_train1024",
+        "initialize_from_label": "activation_g64_train1024",
+        "calibration_images": "data/casia_calibration_1024_128/train",
+        "calibration_provenance": "data/casia_calibration_1024_128/train_source.json",
+        "block_steps": 300,
+        "block_batch_size": 8,
+        "block_learning_rate": 0.005,
+        "block_audit_every": 50,
+        "block_selection_faces": 64
+      },
+      "artifact": "checkpoints\\matrix_20261001T021605_7201b6a8_block_g64_train1024",
+      "status": "evaluated"
+    }
+  ]
+}

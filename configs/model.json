@@ -1,0 +1,21 @@
+{
+  "id": "insightface-ms1mv2-r100-mxnet-model-r100-ii",
+  "backbone": "R100",
+  "training_dataset_stated_by_source": "MS1MV2 / MS1M-ArcFace",
+  "serialization": "MXNet symbol JSON and NDArray .params",
+  "model_zoo_revision": "1480e705287bc5d59f923b46c260ec6e3e4150f6",
+  "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/model_zoo/README.md",
+  "source_url": "https://drive.google.com/file/d/1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2/view",
+  "google_drive_id": "1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2",
+  "alternative_first_party_link": "https://pan.baidu.com/s/1wuRTf2YIsKt76TxFufsRNA",
+  "archive": "checkpoints/original/model-r100-ii.zip",
+  "original_dir": "checkpoints/original/model-r100-ii",
+  "symbol": "model-symbol.json",
+  "parameters": "model-0000.params",
+  "converted_dir": "checkpoints/arcface_r100_fp32",
+  "license_restrictions": "InsightFace pretrained weights are for non-commercial research only. Source-code license does not license pretrained weights for commercial use.",
+  "published_reference_only_percent": {"lfw": 99.77, "cfp_fp": 98.27, "agedb_30": 98.28, "megaface": 98.47},
+  "sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+  "archive_sha256": "eab0e5bcca81c070f56ffb11a1c32d7b2e574a8bb94f32590e7b48b355c13d1f",
+  "symbol_sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c"
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "fresh_benchmark_download",
+  "run_id": "fresh_benchmark_download_20261001T033516_ea3fe378",
+  "status": "downloaded",
+  "results": [],
+  "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+  "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+  "purpose": "First use of CALFW/CPLFW in this project; evaluation only, never calibration.",
+  "protocol_note": "These benchmarks share LFW identities; no identity-disjoint generalization claim.",
+  "files": {
+    "calfw.bin": {
+      "sha256": "f643466e875865670a91d6d836dcd0af7ac41730f279ba13de1ed5ae6546c4db",
+      "size_bytes": 74157257,
+      "zip_crc32": "0267f79b",
+      "archive_member": "faces_webface_112x112/calfw.bin",
+      "expected_pairs": 6000,
+      "folds": 10
+    },
+    "cplfw.bin": {
+      "sha256": "2d18b80537ef3dce1ba163d8829c5994d1408d4c2a84eee499bba5563d8da2fc",
+      "size_bytes": 62610952,
+      "zip_crc32": "393a252e",
+      "archive_member": "faces_webface_112x112/cplfw.bin",
+      "expected_pairs": 6000,
+      "folds": 10
+    }
+  },
+  "network_bytes_fetched": 109051904,
+  "container_size_bytes": 2787480599,
+  "alignment": "Official prealigned 112x112 RGB pair bins; shape/fold checks required",
+  "container_sha256": null,
+  "note": "Only relevant bounded ranges fetched; publisher checksums unavailable. Observed bin SHA256 and archive CRC lock this exact version."
+}

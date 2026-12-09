@@ -1,0 +1,31 @@
+{
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "url": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "authenticated_user": "shlummi",
+  "model_card_validated": true,
+  "existing_repository": true,
+  "release_files": 26,
+  "upload_bytes": 39653206,
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 263,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "superseded_files_removed": [],
+  "history_cleanup_requested": true,
+  "status": "published_and_download_verified",
+  "hub_commit": "e4d38860b55782d34acafa8a84b297223b83d89e",
+  "public": true,
+  "downloaded_snapshot": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-public-download\\models--shlummi--arcface-r100-ternary\\snapshots\\e4d38860b55782d34acafa8a84b297223b83d89e",
+  "all_file_hashes_verified": true,
+  "history_squashed": true,
+  "public_commit_count": 1,
+  "superseded_hub_commits": [
+    "f86ba8779ef7889c3cd3f0764f098059406e28a9",
+    "28fc32dce805e03ac18960c11f4818b7c178034a",
+    "53cb72336cb6b4bf40015d01c5c08bb19e7e8796"
+  ],
+  "clean_upload_commit_before_squash": "f86ba8779ef7889c3cd3f0764f098059406e28a9"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "runtime_evidence_sha256": "159a2224129efd5f52a9d161de6b3e3bc530b552d2b8d668fa3f5137929311d0",
+  "unchanged_evaluated_source_hashes": true,
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "resident_model_bytes_unpacked": 260904400,
+  "resident_model_bytes_packed": 38376236,
+  "five_benchmark_accuracy_scores_match_unpacked": true,
+  "full_weight_shadows": false,
+  "tests_passed": 121,
+  "independent_cpu_and_packed_cuda_wheel_install_verified": true,
+  "release_version": "0.2.0",
+  "release_manifest_sha256": "748d54ae727be563a63ff7ff666ea653e61906e56d2c5b6cb818732d61d8b532",
+  "release_files": 31,
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 296,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "new_runtime_publication_attempted": false
+}

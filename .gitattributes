@@ -1,0 +1,8 @@
+* text=auto eol=lf
+docs/upstream/** -text -whitespace
+src/ternary_arcface/model/iresnet.py -text -whitespace
+*.bin binary
+*.npy binary
+*.npz binary
+*.safetensors binary
+*.zip binary

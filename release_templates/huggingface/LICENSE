@@ -1,0 +1,26 @@
+PRETRAINED MODEL: UPSTREAM NON-COMMERCIAL RESEARCH RESTRICTIONS
+
+The packed model in this repository is derived from the official InsightFace
+ArcFace R100 trained on MS1MV2 (model-r100-ii). Quantization and distillation
+do not remove the original model's restrictions.
+
+InsightFace's official licensing statement says its training data containing
+annotations, and models trained with those data, are available for
+non-commercial research purposes only. This policy covers both models
+downloaded manually and models downloaded through its Python library.
+
+Source of the upstream statement:
+https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/README.md#license
+
+Upstream model and provenance:
+https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/model_zoo/README.md
+
+This file records the upstream restriction; it does not grant new rights or
+commercial permission. Applicable upstream model and dataset terms continue
+to apply. Obtain any required commercial authorization from InsightFace.
+
+INFERENCE AND RESEARCH CODE
+
+The project's original code is released under the MIT license in LICENSE-CODE.
+Third-party code retains its original licenses and attribution, documented in
+THIRD_PARTY_NOTICES.md. The code license does not cover pretrained weights.

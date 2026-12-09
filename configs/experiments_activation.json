@@ -1,0 +1,18 @@
+{
+  "description": "Fixed strategy-C batch declared before any strategy-C benchmark: 128 separate CASIA training faces, four reconstruction iterations, 256 sampled convolution inputs per layer. Heldout 64 distinct CASIA identities are diagnostics only.",
+  "defaults": {
+    "method": "activation-aware",
+    "scale": "grouped",
+    "group_size": 128,
+    "packing": "base3",
+    "keep_first_fp16": true,
+    "keep_last_fp16": true,
+    "calibration": "data/casia_activations_train128_s256",
+    "activation_iterations": 4
+  },
+  "experiments": [
+    {"label": "activation_g128_edges"},
+    {"label": "activation_g64_edges", "group_size": 64},
+    {"label": "activation_only_stage3_g128", "keep_stages": [1, 2, 4]}
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "kind": "distillation_diagnostics",
+  "run_id": "distillation_diagnostics_20261001T035849_eeb2b1f3",
+  "status": "verified",
+  "results": [],
+  "environment": {
+    "timestamp_utc": "2026-10-01T03:58:50.002632+00:00",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pytorch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_total_vram_bytes": 17094344704,
+    "bf16_supported": true,
+    "seed": 20261001,
+    "git_commit": "b832c0fe33a450c2ce73cdbbaa3830abd0350e87",
+    "tf32": false,
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "exceptiongroup": "1.3.1",
+      "filelock": "3.32.3",
+      "fsspec": "2026.7.0",
+      "gdown": "5.2.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "packaging": "26.3",
+      "pillow": "11.3.0",
+      "pip": "26.2.1",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0",
+      "PySocks": "1.7.1",
+      "pytest": "8.4.2",
+      "requests": "2.32.5",
+      "safetensors": "0.6.2",
+      "setuptools": "65.5.0",
+      "soupsieve": "2.10",
+      "sympy": "1.14.0",
+      "tomli": "2.4.1",
+      "torch": "2.8.0+cu128",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "implementation": {
+      "git_commit": "b832c0fe33a450c2ce73cdbbaa3830abd0350e87",
+      "working_tree_has_changes": true,
+      "source_file_sha256": {
+        "scripts/_bootstrap.py": "87679431d04f112f8ff9b449b18bf22eb97379576cb5b8635e98166e570466ed",
+        "scripts/benchmark_baseline.py": "ad606b4546f4654ee577a1001b6a278cb4197d67da1ab4e4adb1d26d199f79a1",
+        "scripts/benchmark_fresh.py": "8369973fa0c7c448c41459e3a9fb704dc1d19d9ebf518b0ad85220e05c3f351c",
+        "scripts/benchmark_ternary.py": "6787a767899d6a1e0ebea9fd08138094e56e36f748de557c50fbb7aeb683607d",
+        "scripts/calibrate.py": "0995398be6f070576fd5e05ce87482459571d47fffb25cb34e7adf80fa1f4cdd",
+        "scripts/compare_embeddings.py": "ed8238948ef257b12378ca17338712ea67f4ba6bf5a6cfcb6473ea4429922eae",
+        "scripts/convert_mxnet.py": "c41b29b6ea05a138b269c28e09d40e8a608bf8ecf193001e7958059d5579d024",
+        "scripts/decode_benchmarks.py": "a5ccee89f7831a94e3faed41a40e8dbdba4595266d99bf960901931df376a02c",
+        "scripts/diagnose_activation.py": "d170b56fd87c01dcb6f77239ae8dd5786821cbbfbb38e111bfe2b3c27f6a656a",
+        "scripts/diagnose_blocks.py": "1116621011b6b037878229e1d6977e53d23aa144c2ab858c47820eaf926e86cd",
+        "scripts/diagnose_distillation.py": "3e91961406b4e495f2b35cbe2f2b9017250eb1ee151e293af29c9f3844b65ec8",
+        "scripts/diagnose_reconstruction.py": "eee548ec254c6fdda201e7a06e534f6a048928bf497a0304e01768682e4bd340",
+        "scripts/distill_ternary.py": "f318fb427fb35b62e8bf14b7731c99a2959db61cc4ed9e48320162378f856c3a",
+        "scripts/download_benchmarks.py": "d21c49c0b69a621621daae4bcbe867269769e413d7297259eee354a4a8c6be1d",
+        "scripts/download_calibration.py": "d10e553a5201f9d9760e97ef155964a077d311dfd580a748b06999f7febac911",
+        "scripts/download_fresh_benchmarks.py": "a4e2deb9e45b62da1abb62ddf7c2005210a96912b4cafcf71ea25219cc107ca1",
+        "scripts/download_model.py": "cfe185a5508e73f504a28704126e6129283f263fb8f7ca1ac8b15ad25c5188cf",
+        "scripts/export_mxnet.py": "020e7c24c9e358af12a998ace3ec051c7d37b7cca7605940fc6eb15d7655951c",
+        "scripts/fetch_sources.py": "25ad06a70ac3447cd93e13e5123805e30248114fdeb681d46743b10cff723e3c",
+        "scripts/plot_results.py": "53960f4797fe5ffd9cb56da5737dce0b8b175c08a708d39d2e89e1a6e7bfc100",
+        "scripts/prepare_validation_inputs.py": "d5f6f8516db252535da5fa4cd01e683682c45fbaa5213e9ec3c6074427a1cacf",
+        "scripts/reconstruct_blocks.py": "03edae61e0769ed1b1144335864403e61fe9bbaa2b57a3a8ca4b6ab1c0c2a0e4",
+        "scripts/reference_mxnet.py": "abdc36bef151fd55770d8f030480ff0b73bf63ef1b48ba066b65c96a5cd5c3a6",
+        "scripts/report.py": "4b5956e2434735302956799dce158e8cd1839d0be8401e3c5b3f51beb0f7a370",
+        "scripts/report_activation.py": "3f03a96b9c5c3c0775744032f9c4af22343e819996396bfb31839b492759a5ce",
+        "scripts/report_blocks.py": "8dff7773dadb839e95ee12efbba57645fc62bf4e62b5e0faefb6170334a24e6e",
+        "scripts/report_distillation.py": "363130671978a1ebd3577e6f97f9700f1ebf7e536faef2959ddf20b0a7646717",
+        "scripts/resumable_archive.py": "665faec7f41796eb0d30ef32db95d7e837dc40e367ad0da910223fa65e0bcad6",
+        "scripts/run_experiments.py": "28c8fe128b2ac974c5e9e897d0a274846c5fb31d205b5d9a6bcff6af23875024",
+        "scripts/smoke_test.py": "bf5b1bbb4c710da06f440ce51cbd2db97bd967361d7b6ccef3a7496bd7a05220",
+        "scripts/ternarize.py": "827c275dc1c64e9a53e5437416b977e98afe1a0657a51b9cc09dad5b75e06874",
+        "scripts/validate_calibration_records.py": "44a301dd231e39a7a456eb669bb73b8be52deb8229e0691fb8042ceee52b3b8a",
+        "src/ternary_arcface/__init__.py": "7e8cb26ac6bf1f8985fb55a6df715801973d2c356d2d5ea69e05735ec39c0f08",
+        "src/ternary_arcface/data/__init__.py": "0c75cde196e126c9e177608360d670bc3703f66f56aada560c9683e0274b0561",
+        "src/ternary_arcface/data/recordio.py": "5de3b912d7581007b5904efc4fbb964132cccd20efd5a8df375fad1fe0f9f8f4",
+        "src/ternary_arcface/data/verification.py": "8893e986f623b7305ad9002693934f77111c24cf1423450dd5ba3fb6575df95a",
+        "src/ternary_arcface/eval/__init__.py": "1ab286de8fc8c70fc762dfca36bb8a0db7001dee2dd32baa79de99c6bd3a223e",
+        "src/ternary_arcface/eval/runner.py": "ad81cb57e60a0ffeece85c0d4f982aec4bf4e47a62f44fd3929df42b90c49910",
+        "src/ternary_arcface/eval/verification.py": "6a3bec51868672e1c939a4b8bc63cb46597fe61e9e5aba94d315da4e2406a803",
+        "src/ternary_arcface/model/__init__.py": "248f11b1d8371db8dfc2118974a24dd240b1673432c0bbbd90095f8dfba23241",
+        "src/ternary_arcface/model/checkpoint.py": "a881afc164bd2d518a4911532ac880012e2cec057e3017afb47277472b1df053",
+        "src/ternary_arcface/model/iresnet.py": "fb57d145c4c26d8e55680c24fa164541a7222ccdefa3a1716c054ff4c5859753",
+        "src/ternary_arcface/model/legacy.py": "f10c1446ae4c2a2a91736c32d99922817ce4a4bb788a280ff5696a87921f65de",
+        "src/ternary_arcface/packing/__init__.py": "6b9d438b9be26e514e51954c6741e7a50ad665e1e504e29b09b16fe606b260c0",
+        "src/ternary_arcface/packing/artifact.py": "c2cd60a59da48e60bb7349f2bfc69cf2d147c385f33af1ae8ecac3d27293024c",
+        "src/ternary_arcface/packing/codes.py": "a629d18939f710b9628195a5c8a8b343138bd63f92023dfb542a600b14e3863e",
+        "src/ternary_arcface/quant/__init__.py": "630b01cbf92325ab06ef6428e5a8f430c1f8ff781e7f63580c03112cac7d4ebf",
+        "src/ternary_arcface/quant/activation.py": "33eea49e6553986b0501649ef04804eff1858c39b4ad0b6fd11ce515d73e86ea",
+        "src/ternary_arcface/quant/blocks.py": "6a32f99e7c4d7724fbaa8d5d283b03ea3b281881e69b7ab5c1a71596fc611fb7",
+        "src/ternary_arcface/quant/calibration.py": "ec342b5b4ab56b36d1abc1079f21e365c42cdc77fa15125de3fb7941d76ef81d",
+        "src/ternary_arcface/quant/distillation.py": "4f723ef0897b641e88ac8cf5a268f74208e7ae0929c6e3bda85d685cd24f32da",
+        "src/ternary_arcface/quant/gate.py": "a234a7641f55173039e4a24c5ff7f1f00ee7b40a2c65ce5277bad4cd93f13a6d",
+        "src/ternary_arcface/quant/methods.py": "d9be0e483d5ff186680baef27408185696df4ef1f2c0beeb96bbebe30099967f",
+        "src/ternary_arcface/utils.py": "9f71970826857e49527de1c7282f8c58b083a6f4cf3f51e0671f7d7b1c0e865c"
+      }
+    }
+  },
+  "reserved_faces": 192,
+  "calibration_selection_faces": 64,
+  "calibration_reserved_labels_disjoint": true,
+  "candidates": [
+    {
+      "label": "distill_scale_g64",
+      "artifact_sha256": "2406da4f620b16edabb2408232c589a5df9e81e538482249435c29e8673ec11b",
+      "packed_selection_cosine_reproduced": true,
+      "initial_calibration_cosine": 0.96453658720203,
+      "final_calibration_cosine": 0.9695390308308258,
+      "dense_tensors_preserved_bitwise": true,
+      "reserved_embeddings": {
+        "previous_64": {
+          "initial_block_model": {
+            "count": 64,
+            "cosine_min": 0.8066677319050495,
+            "cosine_mean": 0.9470625988891342,
+            "cosine_p01": 0.832045347955844,
+            "cosine_median": 0.9554315604295429,
+            "relative_l2_max": 0.6218235571204274,
+            "raw_absolute_error_max": 0.08095286671990547
+          },
+          "distilled_model": {
+            "count": 64,
+            "cosine_min": 0.838270468514277,
+            "cosine_mean": 0.9549430603209028,
+            "cosine_p01": 0.869453207851213,
+            "cosine_median": 0.9633926020275616,
+            "relative_l2_max": 0.5687346155910029,
+            "raw_absolute_error_max": 0.08778233293776273
+          }
+        },
+        "new_128": {
+          "initial_block_model": {
+            "count": 128,
+            "cosine_min": 0.8285638410971916,
+            "cosine_mean": 0.9509993827131037,
+            "cosine_p01": 0.857910419693206,
+            "cosine_median": 0.9569619163605596,
+            "relative_l2_max": 0.5855530017048982,
+            "raw_absolute_error_max": 0.0813516025421636
+          },
+          "distilled_model": {
+            "count": 128,
+            "cosine_min": 0.8605950473922188,
+            "cosine_mean": 0.9582278802215116,
+            "cosine_p01": 0.874756566059735,
+            "cosine_median": 0.9627653586781564,
+            "relative_l2_max": 0.5280245308842788,
+            "raw_absolute_error_max": 0.07367067743588411
+          }
+        },
+        "all_192": {
+          "initial_block_model": {
+            "count": 192,
+            "cosine_min": 0.8066677319050495,
+            "cosine_mean": 0.9496871214384472,
+            "cosine_p01": 0.8449479009300533,
+            "cosine_median": 0.9561046197107919,
+            "relative_l2_max": 0.6218235571204274,
+            "raw_absolute_error_max": 0.0813516025421636
+          },
+          "distilled_model": {
+            "count": 192,
+            "cosine_min": 0.838270468514277,
+            "cosine_mean": 0.9571329402546421,
+            "cosine_p01": 0.8621086271756493,
+            "cosine_median": 0.9629860053486865,
+            "relative_l2_max": 0.5687346155910029,
+            "raw_absolute_error_max": 0.08778233293776273
+          }
+        }
+      }
+    },
+    {
+      "label": "distill_codes_g64",
+      "artifact_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+      "packed_selection_cosine_reproduced": true,
+      "initial_calibration_cosine": 0.96453658720203,
+      "final_calibration_cosine": 0.9695567835133501,
+      "dense_tensors_preserved_bitwise": true,
+      "reserved_embeddings": {
+        "previous_64": {
+          "initial_block_model": {
+            "count": 64,
+            "cosine_min": 0.8066677319050495,
+            "cosine_mean": 0.9470625988891342,
+            "cosine_p01": 0.832045347955844,
+            "cosine_median": 0.9554315604295429,
+            "relative_l2_max": 0.6218235571204274,
+            "raw_absolute_error_max": 0.08095286671990547
+          },
+          "distilled_model": {
+            "count": 64,
+            "cosine_min": 0.8391905812622713,
+            "cosine_mean": 0.9550143246655667,
+            "cosine_p01": 0.8700568497801192,
+            "cosine_median": 0.9634120801460744,
+            "relative_l2_max": 0.5671144835705199,
+            "raw_absolute_error_max": 0.08772219862084657
+          }
+        },
+        "new_128": {
+          "initial_block_model": {
+            "count": 128,
+            "cosine_min": 0.8285638410971916,
+            "cosine_mean": 0.9509993827131037,
+            "cosine_p01": 0.857910419693206,
+            "cosine_median": 0.9569619163605596,
+            "relative_l2_max": 0.5855530017048982,
+            "raw_absolute_error_max": 0.0813516025421636
+          },
+          "distilled_model": {
+            "count": 128,
+            "cosine_min": 0.8606670328655308,
+            "cosine_mean": 0.9582589262329871,
+            "cosine_p01": 0.8745874851642863,
+            "cosine_median": 0.962748892216398,
+            "relative_l2_max": 0.5278881834905369,
+            "raw_absolute_error_max": 0.07349877572363006
+          }
+        },
+        "all_192": {
+          "initial_block_model": {
+            "count": 192,
+            "cosine_min": 0.8066677319050495,
+            "cosine_mean": 0.9496871214384472,
+            "cosine_p01": 0.8449479009300533,
+            "cosine_median": 0.9561046197107919,
+            "relative_l2_max": 0.6218235571204274,
+            "raw_absolute_error_max": 0.0813516025421636
+          },
+          "distilled_model": {
+            "count": 192,
+            "cosine_min": 0.8391905812622713,
+            "cosine_mean": 0.9571773923771804,
+            "cosine_p01": 0.8618900141741105,
+            "cosine_median": 0.9630540006026665,
+            "relative_l2_max": 0.5671144835705199,
+            "raw_absolute_error_max": 0.08772219862084657
+          }
+        }
+      }
+    }
+  ]
+}

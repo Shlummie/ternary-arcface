@@ -1,0 +1,27 @@
+{
+  "installed_module": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-smoke-b55080bb\\installed\\ternary_arcface\\hub.py",
+  "max_absolute_errors": {
+    "raw": 0.0,
+    "flip": 0.0,
+    "single": 0.0
+  },
+  "example_bitwise_equal": true,
+  "shape": [
+    4,
+    512
+  ],
+  "status": "verified",
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "evaluated_research_model_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 263,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "release_manifest_sha256": "07d045cbd157b7f57b97d39c22e3ddf92565d7236432921729ef7683485032b7",
+  "fresh_wheel_install": true,
+  "reused_runtime_dependencies": true,
+  "public_inputs_included": false,
+  "release_file_count": 26
+}

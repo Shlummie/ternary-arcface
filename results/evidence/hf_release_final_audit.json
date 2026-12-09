@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "tests_passed": 105,
+  "public_repo": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "hub_commit": "28fc32dce805e03ac18960c11f4818b7c178034a",
+  "release_files": 26,
+  "all_downloaded_hashes_match": true,
+  "independent_wheel_and_remote_loader_match": true,
+  "original_and_ternary_models_unchanged": true
+}

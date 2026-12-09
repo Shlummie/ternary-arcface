@@ -1,0 +1,24 @@
+{
+  "artifact": "releases/huggingface/arcface-r100-ternary-v0.1.1",
+  "artifact_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "activation_precision": "split",
+  "batch_size": 32,
+  "flip_test": true,
+  "warmup_iterations": 5,
+  "timing_iterations": 20,
+  "datasets": [
+    "lfw",
+    "cfp_fp",
+    "agedb_30",
+    "calfw",
+    "cplfw"
+  ],
+  "note": "Validate packed execution of the unchanged published weights. No training, weight changes, checkpoint selection, or benchmark-driven precision selection. Accuracy uses the existing locked MXNet pixels and ten-fold protocol. Runtime statistics compare packed CUDA with the same artifact unpacked into FP32 in separate fresh processes.",
+  "unpacked_reference_sha256": {
+    "lfw": "449a4bf94547ee4a273bf05e85c71390e003ab1c551be5fa06137fdcaa078e01",
+    "cfp_fp": "f74a774aac5288aedee3fb807e2d3d72973fdc938e2630fbf7b38f06a74b8302",
+    "agedb_30": "9da5455e92afc840825046c1145d16d749dd094fbc57bfd6adf1fc1c6428d66c",
+    "calfw": "2c6b63265196956b06e9888714d5726b7062098c266123a5212402c5b32cfe1b",
+    "cplfw": "766f38f1918704ae72cd5b3a3e03869a15e10a5cb0419c3564d6abaa729aa454"
+  }
+}

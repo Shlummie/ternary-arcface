@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "runtime_benchmark": "results/evidence/packed_runtime_fast_20261001T192433_330a7f63.json",
+  "runtime_benchmark_sha256": "2783a777f6ab880569243c4e6f0d9388ef611064dbdcf1a2f565c1529c323938",
+  "source_file_sha256": {
+    "src/ternary_arcface/hub.py": "f31fd951351766cc221b4cd58ab67ada1b4be1d3de5ea601c7829b863579016c",
+    "src/ternary_arcface/runtime/model.py": "689bee9c47e7bf0833c9ce2ab69d8053ca082ddbabcd63ab966826df26da89cc",
+    "src/ternary_arcface/runtime/cuda.py": "f7b6963323d44fa5ac059640a9edb09c8661678aa96d1fc502fc112a93de46ac",
+    "src/ternary_arcface/runtime/packed.cu": "19e6f1ca3ffbd91c7f58ab38a975477fc68933c3aa7edd6a96df68a2a79373c5",
+    "src/ternary_arcface/eval/runner.py": "ad81cb57e60a0ffeece85c0d4f982aec4bf4e47a62f44fd3929df42b90c49910",
+    "src/ternary_arcface/eval/verification.py": "6a3bec51868672e1c939a4b8bc63cb46597fe61e9e5aba94d315da4e2406a803",
+    "src/ternary_arcface/data/verification.py": "8893e986f623b7305ad9002693934f77111c24cf1423450dd5ba3fb6575df95a",
+    "scripts/benchmark_packed_runtime.py": "895911e9e2a459b04f6aa80236b45c80ec2cb55e03cf8435d52f0a3c1c48dbe0",
+    "src/ternary_arcface/runtime/fast.py": "b1a14f8286072956d4e4e1e911f6e0af890bccff8ce2cac7774ed832d06698fd",
+    "src/ternary_arcface/runtime/blas.py": "64ac4164fa46fb63d288971d5e6483016447ccecd7b1be2d955a41c79de4cbb8",
+    "configs/runtime_fast.json": "cbc3c7f023d34266ac3bc33a3e21f926c0829458ae80a9419c2a7b898e7fa52d",
+    "results/evidence/packed_runtime_fast_numerical_qa.json": "bb63f5f644e46288f5ae9bdb1fbbf4d4a6677fe06d7e096bac9af82796f5f97f"
+  },
+  "evaluated_implementation_unchanged": true,
+  "numerical_qa_sha256": "bb63f5f644e46288f5ae9bdb1fbbf4d4a6677fe06d7e096bac9af82796f5f97f",
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "model_weights_changed": false,
+  "benchmarks_used_for_fitting_or_setting_selection": false,
+  "resident_model_tensor_bytes": 38376236,
+  "temporary_fp16_layer_decode": true,
+  "maximum_temporary_weight_matrix_bytes": 4718592,
+  "predeclared_maximum_runtime_accuracy_drop_percentage_points": 0.1,
+  "measured_maximum_drop_vs_unpacked_percentage_points": 0.0666666666666913,
+  "predeclared_tolerance_passed": true,
+  "accuracy": [
+    {
+      "dataset": "lfw",
+      "accuracy_percent": 99.78333333333333,
+      "published_unpacked_ternary_accuracy_percent": 99.78333333333333,
+      "drop_vs_unpacked_ternary_percentage_points": 0.0
+    },
+    {
+      "dataset": "cfp_fp",
+      "accuracy_percent": 97.51428571428573,
+      "published_unpacked_ternary_accuracy_percent": 97.51428571428573,
+      "drop_vs_unpacked_ternary_percentage_points": 0.0
+    },
+    {
+      "dataset": "agedb_30",
+      "accuracy_percent": 97.61666666666666,
+      "published_unpacked_ternary_accuracy_percent": 97.61666666666666,
+      "drop_vs_unpacked_ternary_percentage_points": 0.0
+    },
+    {
+      "dataset": "calfw",
+      "accuracy_percent": 95.74999999999999,
+      "published_unpacked_ternary_accuracy_percent": 95.74999999999999,
+      "drop_vs_unpacked_ternary_percentage_points": 0.0
+    },
+    {
+      "dataset": "cplfw",
+      "accuracy_percent": 92.01666666666665,
+      "published_unpacked_ternary_accuracy_percent": 92.08333333333334,
+      "drop_vs_unpacked_ternary_percentage_points": 0.0666666666666913
+    }
+  ],
+  "performance": {
+    "1": {
+      "fast_synchronized_latency_ms_mean": 2.5363050401210785,
+      "speedup_vs_accurate_packed": 7.498902789034394,
+      "speedup_vs_unpacked_fp32": 4.8291766097384645,
+      "peak_allocated_gpu_bytes_including_capture": 50063872,
+      "peak_reserved_gpu_bytes": 90177536,
+      "private_graph_pool_reserved_bytes": 25165824
+    },
+    "32": {
+      "fast_synchronized_latency_ms_mean": 13.650519982911646,
+      "speedup_vs_accurate_packed": 6.704754107551334,
+      "speedup_vs_unpacked_fp32": 1.9720699323813418,
+      "peak_allocated_gpu_bytes_including_capture": 209687552,
+      "peak_reserved_gpu_bytes": 266338304,
+      "private_graph_pool_reserved_bytes": 180355072
+    }
+  },
+  "test_report": "results/evidence/packed_runtime_fast_release_tests.xml",
+  "test_report_sha256": "dca1fe58af44347ef8a05d68a0e028285983c0cfef6e2c9165c4887186d7335a",
+  "tests": {
+    "tests": 124,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "independent_release_validation": "results/evidence/hf_fast_runtime_release_validation.json",
+  "independent_release_validation_sha256": "881d2fc2710d5aace70575a2be34655f43ce84a7735a16dd0c5f927fd432a047",
+  "independently_installed_backends": [
+    "unpacked",
+    "packed-cuda",
+    "packed-cuda-fast"
+  ],
+  "release_directory": "releases/huggingface/arcface-r100-ternary-v0.3.0",
+  "release_manifest_sha256": "39f3546e68196bdc7eb75d54d9f9e4b47dca11ede0d2e067300825809ef28afd",
+  "wheel_sha256": "1c1219c7b4b98ed56a9ed04c9702502def80249f8c6c0fe8a7ec5a3cf4f19d19",
+  "release_file_count": 33,
+  "release_bytes": 39890844,
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 312,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "sanitized_research_members": 60,
+  "sanitized_json_members_checked_for_numeric_preservation": 50,
+  "sanitized_runtime_numeric_values_preserved": true,
+  "release_sources_and_wheel_match_current_implementation": true,
+  "all_archived_members_match_sanitized_local_sources": true,
+  "publication_attempted": false
+}

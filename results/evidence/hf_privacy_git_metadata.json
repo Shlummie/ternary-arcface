@@ -1,0 +1,22 @@
+{
+  "status": "verified",
+  "anonymous_git_clone": true,
+  "public_commit_count": 2,
+  "personal_name_or_email_detected": false,
+  "commits": [
+    {
+      "commit": "70a64299e8ef49b5e4dc97dfef707595d2eb1353",
+      "author_name": "shlummi",
+      "author_email": "shlummi@users.noreply.huggingface.co",
+      "committer_name": "system",
+      "committer_email": "system@huggingface.co"
+    },
+    {
+      "commit": "2517496de2e90cd6a64616145a3dfe53392b392a",
+      "author_name": "shlummi",
+      "author_email": "shlummi@users.noreply.huggingface.co",
+      "committer_name": "system",
+      "committer_email": "system@huggingface.co"
+    }
+  ]
+}

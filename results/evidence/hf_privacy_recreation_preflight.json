@@ -1,0 +1,19 @@
+{
+  "status": "ready_to_recreate",
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "previous_head": "e4d38860b55782d34acafa8a84b297223b83d89e",
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "all_26_current_release_files_backed_up_and_verified": true,
+  "all_26_original_public_release_files_backed_up_and_verified": true,
+  "likes": 0,
+  "downloads": 0,
+  "discussion_count": 0,
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 263,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "release_files": 26,
+  "release_bytes": 39653206
+}

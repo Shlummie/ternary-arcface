@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "architecture": "insightface_legacy_iresnet100_ms1mv2",
+  "stage_blocks": [
+    3,
+    13,
+    30,
+    3
+  ],
+  "embedding_dimension": 512,
+  "preprocessing": {
+    "size": [
+      112,
+      112
+    ],
+    "color": "RGB",
+    "input": "raw pixel values 0..255",
+    "embedded_normalization": "(x - 127.5) / 128",
+    "batchnorm_eps": 2e-05
+  },
+  "precision": "FP32",
+  "source": {
+    "id": "insightface-ms1mv2-r100-mxnet-model-r100-ii",
+    "backbone": "R100",
+    "training_dataset_stated_by_source": "MS1MV2 / MS1M-ArcFace",
+    "serialization": "MXNet symbol JSON and NDArray .params",
+    "model_zoo_revision": "1480e705287bc5d59f923b46c260ec6e3e4150f6",
+    "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/model_zoo/README.md",
+    "source_url": "https://drive.google.com/file/d/1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2/view",
+    "google_drive_id": "1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2",
+    "alternative_first_party_link": "https://pan.baidu.com/s/1wuRTf2YIsKt76TxFufsRNA",
+    "archive": "checkpoints/original/model-r100-ii.zip",
+    "original_dir": "checkpoints/original/model-r100-ii",
+    "symbol": "model-symbol.json",
+    "parameters": "model-0000.params",
+    "converted_dir": "checkpoints/arcface_r100_fp32",
+    "license_restrictions": "InsightFace pretrained weights are for non-commercial research only. Source-code license does not license pretrained weights for commercial use.",
+    "published_reference_only_percent": {
+      "lfw": 99.77,
+      "cfp_fp": 98.27,
+      "agedb_30": 98.28,
+      "megaface": 98.47
+    },
+    "sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+    "archive_sha256": "eab0e5bcca81c070f56ffb11a1c32d7b2e574a8bb94f32590e7b48b355c13d1f",
+    "symbol_sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c"
+  },
+  "export": {
+    "mxnet_version": "1.7.0",
+    "numpy_version": "1.23.5",
+    "original_params_sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+    "symbol_sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c",
+    "npz_sha256": "7a5f8ad272be0727d6dad64833f070830ac07797fda300bc98b16bfa753c7549",
+    "array_count": 771,
+    "metadata_overrides": [
+      "MXNet 1.7 Windows wheel pins obsolete numpy<1.17 and requests<2.19; isolated reference uses numpy1.23.5/requests2.32.5. Numerical validation is mandatory."
+    ]
+  },
+  "counts": {
+    "parameter_count": 65156160,
+    "trainable_parameter_count": 65155648,
+    "buffer_elements": 69786,
+    "parameter_bytes": 260624640
+  },
+  "conversion_status": "requires_numerical_validation",
+  "files": {
+    "model.safetensors": {
+      "sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+      "size_bytes": 260988528
+    },
+    "source-symbol.json": {
+      "sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c",
+      "size_bytes": 287521
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "matplotlib": "3.8.4",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "1.22.0",
+  "candidate_count": 25,
+  "source": "results/summary.json",
+  "x": "actual serialized model.tarc bytes * 8 / parameter_count",
+  "y": "exact-checkpoint local FP32 accuracy minus candidate accuracy; no missing values inferred"
+}

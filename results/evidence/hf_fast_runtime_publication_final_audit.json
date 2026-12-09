@@ -1,0 +1,58 @@
+{
+  "status": "published_and_verified",
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "url": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "release_version": "0.3.0",
+  "hub_commit": "0298051866694af95fead4aa779a98fa246c224b",
+  "public": true,
+  "public_inventory_exactly_matches_prepared_release": true,
+  "public_release_files": 33,
+  "upload_bytes": 39890844,
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "release_manifest_sha256": "39f3546e68196bdc7eb75d54d9f9e4b47dca11ede0d2e067300825809ef28afd",
+  "all_anonymously_downloaded_file_hashes_verified": true,
+  "anonymous_public_wheel_install_verified_backends": [
+    "unpacked",
+    "packed-cuda",
+    "packed-cuda-fast"
+  ],
+  "cpu_outputs_bitwise_identical": true,
+  "accurate_packed_embedding_cosine_min": 0.9999999999178002,
+  "fast_packed_embedding_cosine_min": 0.9999997578338811,
+  "resident_model_tensor_bytes_both_cuda_backends": 38376236,
+  "known_local_identifier_or_credential_matches": 0,
+  "text_and_metadata_members_privacy_scanned": 312,
+  "extended_scan_counts": {
+    "text_or_metadata_members": 917,
+    "archive_member_names": 282,
+    "image_metadata_members": 1
+  },
+  "included_research_plot_visually_checked": true,
+  "public_profile_uses_alias_without_personal_links_or_bio": true,
+  "anonymous_git_authors_use_alias_and_noreply_email": true,
+  "public_git_commit_count": 3,
+  "old_identifying_revision_checks": 32,
+  "old_identifying_revision_http_status_counts": {
+    "404": 32
+  },
+  "evaluated_runtime_implementation_unchanged": true,
+  "runtime_benchmark_sha256": "2783a777f6ab880569243c4e6f0d9388ef611064dbdcf1a2f565c1529c323938",
+  "verification_evidence": {
+    "publication": {
+      "file": "results/evidence/hf_fast_runtime_publication.json",
+      "sha256": "74f6e5b593caa704c6029649e22ca0bc0585ad0817dbe1cb0dd68f636720ef96"
+    },
+    "privacy": {
+      "file": "results/evidence/hf_fast_runtime_public_privacy_verification.json",
+      "sha256": "b4e3e1ec6815257c8b7153db38b96662aef0d4147c77195d915b6d52e729fe0c"
+    },
+    "installation": {
+      "file": "results/evidence/hf_fast_runtime_public_download_validation.json",
+      "sha256": "024d96eeb28d4d7ac63f655122d53c05b0f8ab43fd30efbe7b6eb2f78f0179db"
+    },
+    "git_history": {
+      "file": "results/evidence/hf_fast_runtime_public_git_and_history_verification.json",
+      "sha256": "1b226fa1cda72ffef8ee1365c9c856abe5d9f4379caebf4bd3879c54a88887da"
+    }
+  }
+}

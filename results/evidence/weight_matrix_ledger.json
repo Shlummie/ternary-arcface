@@ -1,0 +1,245 @@
+{
+  "original_directory": "results\\matrix_20260930T232539_5d1d6e09",
+  "config": {
+    "description": "First weight-reconstruction ablation batch. No test-data calibration or tuning.",
+    "defaults": {
+      "method": "optimized",
+      "scale": "grouped",
+      "group_size": 128,
+      "packing": "base3"
+    },
+    "experiments": [
+      {
+        "label": "threshold_g128_all",
+        "method": "threshold"
+      },
+      {
+        "label": "optimized_g128_all"
+      },
+      {
+        "label": "optimized_g128_first",
+        "keep_first_fp16": true
+      },
+      {
+        "label": "optimized_g128_last",
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_g128_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_g32_edges",
+        "group_size": 32,
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_g64_edges",
+        "group_size": 64,
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_g256_edges",
+        "group_size": 256,
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_g128_edges_stage4",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "keep_stages": [
+          4
+        ]
+      },
+      {
+        "label": "optimized_channel_edges",
+        "scale": "per-channel",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "optimized_tensor_edges",
+        "scale": "per-tensor",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      {
+        "label": "alternating_g128_edges",
+        "method": "alternating",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "label": "optimized_g128_all",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_g128_all"
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g128_all",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g128_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_g128_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g128_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "threshold_g128_all",
+      "settings": {
+        "method": "threshold",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "threshold_g128_all"
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_threshold_g128_all",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g128_first",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_g128_first",
+        "keep_first_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g128_first",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g128_last",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_g128_last",
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g128_last",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g32_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 32,
+        "packing": "base3",
+        "label": "optimized_g32_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g32_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g64_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 64,
+        "packing": "base3",
+        "label": "optimized_g64_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g64_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g256_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 256,
+        "packing": "base3",
+        "label": "optimized_g256_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g256_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_g128_edges_stage4",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_g128_edges_stage4",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "keep_stages": [
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_g128_edges_stage4",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_channel_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "per-channel",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_channel_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_channel_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "optimized_tensor_edges",
+      "settings": {
+        "method": "optimized",
+        "scale": "per-tensor",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "optimized_tensor_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_optimized_tensor_edges",
+      "status": "evaluated"
+    },
+    {
+      "label": "alternating_g128_edges",
+      "settings": {
+        "method": "alternating",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "label": "alternating_g128_edges",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true
+      },
+      "artifact": "checkpoints\\matrix_20260930T232539_5d1d6e09_alternating_g128_edges",
+      "status": "evaluated"
+    }
+  ]
+}

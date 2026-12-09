@@ -1,0 +1,47 @@
+{
+  "revision": "1480e705287bc5d59f923b46c260ec6e3e4150f6",
+  "files": [
+    {
+      "upstream_path": "model_zoo/README.md",
+      "local_path": "docs/upstream/model_zoo.md",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/model_zoo/README.md",
+      "sha256": "b6f00e8bfc6e2354c12a4df48e13d026a816b5c70b85aacc85928b710f2c66d0"
+    },
+    {
+      "upstream_path": "recognition/_datasets_/README.md",
+      "local_path": "docs/upstream/datasets.md",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+      "sha256": "f372a49ace875aa42d202d5411b7bcd2901c1e3f15304a397d46cbc45487efc0"
+    },
+    {
+      "upstream_path": "recognition/arcface_torch/backbones/iresnet.py",
+      "local_path": "src/ternary_arcface/model/iresnet.py",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/arcface_torch/backbones/iresnet.py",
+      "sha256": "fb57d145c4c26d8e55680c24fa164541a7222ccdefa3a1716c054ff4c5859753"
+    },
+    {
+      "upstream_path": "recognition/arcface_torch/eval/verification.py",
+      "local_path": "docs/upstream/verification.py.txt",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/arcface_torch/eval/verification.py",
+      "sha256": "df7872cc5a582464c75abffa3d82ff776aa764259428c2e821dbaaf64d23123a"
+    },
+    {
+      "upstream_path": "recognition/arcface_mxnet/symbol/fresnet.py",
+      "local_path": "docs/upstream/fresnet.py.txt",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/arcface_mxnet/symbol/fresnet.py",
+      "sha256": "f6349d8da1ed144dedad63115f9d2d0bbcddcb7701546ac582b78955013663e2"
+    },
+    {
+      "upstream_path": "recognition/arcface_mxnet/symbol/symbol_utils.py",
+      "local_path": "docs/upstream/symbol_utils.py.txt",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/arcface_mxnet/symbol/symbol_utils.py",
+      "sha256": "5e8a73f95b2fc5f816560db1fa3c26d201df3c7c15e1d756e120c06e29a83211"
+    },
+    {
+      "upstream_path": "README.md",
+      "local_path": "docs/upstream/insightface_readme.md",
+      "url": "https://raw.githubusercontent.com/deepinsight/insightface/1480e705287bc5d59f923b46c260ec6e3e4150f6/README.md",
+      "sha256": "28d2d95fb23e557ab3ee808d7a8e18f070475843e70391c73c746457afa87e36"
+    }
+  ]
+}

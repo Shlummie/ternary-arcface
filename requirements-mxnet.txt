@@ -1,0 +1,6 @@
+# Isolated, CPU-only reference runner for the legacy official checkpoint.
+# MXNet uses removed NumPy aliases, so it needs this separate environment.
+mxnet==1.7.0.post2
+numpy==1.23.5
+opencv-python-headless==4.11.0.86
+Pillow==11.3.0

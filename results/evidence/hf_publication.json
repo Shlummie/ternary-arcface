@@ -1,0 +1,15 @@
+{
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "url": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "authenticated_user": "shlummi",
+  "model_card_validated": true,
+  "existing_repository": false,
+  "release_files": 26,
+  "upload_bytes": 39617432,
+  "model_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+  "status": "published_and_download_verified",
+  "hub_commit": "28fc32dce805e03ac18960c11f4818b7c178034a",
+  "public": true,
+  "downloaded_snapshot": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\.tmp\\hf-public-download\\models--shlummi--arcface-r100-ternary\\snapshots\\28fc32dce805e03ac18960c11f4818b7c178034a",
+  "all_file_hashes_verified": true
+}

@@ -1,0 +1,25 @@
+{
+  "purpose": "First-party archive training log, reference context only; not a local measurement",
+  "archive_sha256": "eab0e5bcca81c070f56ffb11a1c32d7b2e574a8bb94f32590e7b48b355c13d1f",
+  "log_sha256": "6e152989cbbcc8f254fcbbca5b99810f0d77ec8de647ece124ff01597ea91179",
+  "latest_recorded_validation": {
+    "lfw": {
+      "dataset": "lfw",
+      "training_step": 168000,
+      "accuracy_percent": 99.783,
+      "fold_std_percent": 0.269
+    },
+    "cfp_fp": {
+      "dataset": "cfp_fp",
+      "training_step": 168000,
+      "accuracy_percent": 98.271,
+      "fold_std_percent": 0.569
+    },
+    "agedb_30": {
+      "dataset": "agedb_30",
+      "training_step": 168000,
+      "accuracy_percent": 98.233,
+      "fold_std_percent": 0.716
+    }
+  }
+}

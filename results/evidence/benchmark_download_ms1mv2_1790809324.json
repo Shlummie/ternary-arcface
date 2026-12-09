@@ -1,0 +1,38 @@
+{
+  "source_url": "https://drive.google.com/file/d/1SXS4-Am3bsKSK615qbYdbA_FMVh3sAvR/view",
+  "container_dataset": "ms1mv2",
+  "source_page": "https://github.com/deepinsight/insightface/tree/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_",
+  "alignment": "Official InsightFace ms1mv2 bundle verification bins; 112x112 size/fold order must pass loader checks",
+  "container_sha256": null,
+  "note": "Full training container not fetched; each extracted bin has SHA256 and ZIP CRC verification.",
+  "container_size_bytes": 13247758075,
+  "confirmation_request": "HTTP Range bytes=-65557",
+  "status": "downloaded",
+  "network_bytes_fetched": 194151435,
+  "files": {
+    "lfw.bin": {
+      "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+      "size_bytes": 64738112,
+      "zip_crc32": "2d7d0c73",
+      "archive_member": "faces_emore/lfw.bin",
+      "expected_pairs": 6000,
+      "folds": 10
+    },
+    "cfp_fp.bin": {
+      "sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+      "size_bytes": 79602255,
+      "zip_crc32": "2650224c",
+      "archive_member": "faces_emore/cfp_fp.bin",
+      "expected_pairs": 7000,
+      "folds": 10
+    },
+    "agedb_30.bin": {
+      "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+      "size_bytes": 76525089,
+      "zip_crc32": "c5be6fc7",
+      "archive_member": "faces_emore/agedb_30.bin",
+      "expected_pairs": 6000,
+      "folds": 10
+    }
+  }
+}

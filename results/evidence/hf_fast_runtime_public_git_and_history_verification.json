@@ -1,0 +1,230 @@
+{
+  "status": "verified",
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "hub_commit": "0298051866694af95fead4aa779a98fa246c224b",
+  "anonymous_git_clone": true,
+  "public_commit_count": 3,
+  "personal_name_or_email_detected": false,
+  "commits": [
+    {
+      "commit": "0298051866694af95fead4aa779a98fa246c224b",
+      "author_name": "shlummi",
+      "author_email": "shlummi@users.noreply.huggingface.co",
+      "committer_name": "system",
+      "committer_email": "system@huggingface.co"
+    },
+    {
+      "commit": "70a64299e8ef49b5e4dc97dfef707595d2eb1353",
+      "author_name": "shlummi",
+      "author_email": "shlummi@users.noreply.huggingface.co",
+      "committer_name": "system",
+      "committer_email": "system@huggingface.co"
+    },
+    {
+      "commit": "2517496de2e90cd6a64616145a3dfe53392b392a",
+      "author_name": "shlummi",
+      "author_email": "shlummi@users.noreply.huggingface.co",
+      "committer_name": "system",
+      "committer_email": "system@huggingface.co"
+    }
+  ],
+  "removed_revision_probes": [
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/28fc32dce805e03ac18960c11f4818b7c178034a",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/28fc32dce805e03ac18960c11f4818b7c178034a",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/manifest.json",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/manifest.json",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/model.tarc",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/model.tarc",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/research-source.zip",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/28fc32dce805e03ac18960c11f4818b7c178034a/research-source.zip",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/53cb72336cb6b4bf40015d01c5c08bb19e7e8796",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/53cb72336cb6b4bf40015d01c5c08bb19e7e8796",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/manifest.json",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/manifest.json",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/model.tarc",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/model.tarc",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/research-source.zip",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/53cb72336cb6b4bf40015d01c5c08bb19e7e8796/research-source.zip",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/e4d38860b55782d34acafa8a84b297223b83d89e",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/e4d38860b55782d34acafa8a84b297223b83d89e",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/manifest.json",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/manifest.json",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/model.tarc",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/model.tarc",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/research-source.zip",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/e4d38860b55782d34acafa8a84b297223b83d89e/research-source.zip",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/f86ba8779ef7889c3cd3f0764f098059406e28a9",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/api/models/shlummi/arcface-r100-ternary/revision/f86ba8779ef7889c3cd3f0764f098059406e28a9",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/manifest.json",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/manifest.json",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/model.tarc",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/model.tarc",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/research-source.zip",
+      "fresh_request": false,
+      "http_status": 404,
+      "unavailable": true
+    },
+    {
+      "path": "/shlummi/arcface-r100-ternary/resolve/f86ba8779ef7889c3cd3f0764f098059406e28a9/research-source.zip",
+      "fresh_request": true,
+      "http_status": 404,
+      "unavailable": true
+    }
+  ],
+  "all_removed_revision_urls_unavailable": true,
+  "old_revision_probe_count": 32,
+  "http_status_counts": {
+    "404": 32
+  }
+}

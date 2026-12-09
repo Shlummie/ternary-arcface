@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "baseline_run": "results\\baseline_20260930T230715_969beac9",
+  "weights_sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+  "dataset_sha256": {
+    "lfw": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+    "cfp_fp": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+    "agedb_30": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+  },
+  "protocol": {
+    "flip_test": true,
+    "folds": 10,
+    "threshold_step": 0.01
+  },
+  "metrics_sha256": "03be8ed1c20320b55903db13b323c24591bc7a5460f0803cebe809dc3fab6051"
+}

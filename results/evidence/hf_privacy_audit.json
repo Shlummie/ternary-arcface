@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "public_known_identifier_occurrences": 0,
+  "files_and_archive_members_scanned": 264,
+  "sanitized_original_evidence_files_verified": 50,
+  "original_model_file_unchanged": true,
+  "tensor_payload_byte_identical": true,
+  "header_only_sanitization_confirmed": true,
+  "numeric_evidence_preserved": true,
+  "hub_commit": "70a64299e8ef49b5e4dc97dfef707595d2eb1353",
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "model_bytes": 38201664,
+  "public_history_cleanup_status": "verified_old_revision_urls_unavailable",
+  "all_removed_revision_urls_unavailable": true,
+  "removed_revision_probe_count": 32,
+  "final_public_commit_count": 2
+}

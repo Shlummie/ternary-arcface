@@ -1,0 +1,1165 @@
+{
+  "kind": "baseline",
+  "run_id": "baseline_20260930T230715_969beac9",
+  "settings": {
+    "checkpoint": "checkpoints/arcface_r100_fp32",
+    "benchmarks": "data/benchmarks_ms1mv2",
+    "validation_directory": "data/validation_ms1mv2",
+    "device": "cuda",
+    "precisions": [
+      "fp32",
+      "bf16"
+    ],
+    "batch_size": 32,
+    "flip_test": true,
+    "seed": 20260930,
+    "warmup_iterations": 5,
+    "timing_iterations": 20,
+    "minimum_sanity_accuracy_percent": {
+      "lfw": 99.0,
+      "cfp_fp": 97.0,
+      "agedb_30": 97.0
+    },
+    "sanity_gate_note": "These only detect obviously broken baselines. They are not success targets or locally measured accuracy. Never adjust them to admit a failed run."
+  },
+  "environment": {
+    "timestamp_utc": "2026-09-30T23:07:16.015146+00:00",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pytorch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_total_vram_bytes": 17094344704,
+    "bf16_supported": true,
+    "seed": 20260930,
+    "git_commit": null,
+    "tf32": false,
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "exceptiongroup": "1.3.1",
+      "filelock": "3.32.3",
+      "fsspec": "2026.7.0",
+      "gdown": "5.2.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "packaging": "26.3",
+      "pillow": "11.3.0",
+      "pip": "26.2.1",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0",
+      "PySocks": "1.7.1",
+      "pytest": "8.4.2",
+      "requests": "2.32.5",
+      "safetensors": "0.6.2",
+      "setuptools": "65.5.0",
+      "soupsieve": "2.10",
+      "sympy": "1.14.0",
+      "tomli": "2.4.1",
+      "torch": "2.8.0+cu128",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    }
+  },
+  "status": "verified",
+  "results": [
+    {
+      "dataset": "lfw",
+      "precision": "fp32",
+      "dataset_sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+      "accuracy_percent": 99.76666666666667,
+      "std_percent": 0.2808716591058779,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.16666666666667
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.83333333333333
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.5
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.48,
+          "accuracy_percent": 99.66666666666667
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.34,
+          "accuracy_percent": 99.5
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 20.729434800334275,
+        "network_seconds": 20.116960793733597,
+        "end_to_end_face_images_per_second": 578.886984405696,
+        "network_views_per_second": 1193.0231532526507
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1180.3745042658793,
+        "batch_latency_ms_mean": 27.110039978288114,
+        "batch_latency_ms_p95": 27.82339984551072,
+        "single_image_latency_ms_mean": 10.316419950686395,
+        "single_image_latency_ms_p95": 11.004084791056814,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 661355008
+    },
+    {
+      "dataset": "cfp_fp",
+      "precision": "fp32",
+      "dataset_sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+      "accuracy_percent": 98.22857142857143,
+      "std_percent": 0.5721424112714508,
+      "pair_count": 7000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 700,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 98.71428571428571
+        },
+        {
+          "fold": 1,
+          "test_start": 700,
+          "test_end_exclusive": 1400,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 97.28571428571429
+        },
+        {
+          "fold": 2,
+          "test_start": 1400,
+          "test_end_exclusive": 2100,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 98.42857142857143
+        },
+        {
+          "fold": 3,
+          "test_start": 2100,
+          "test_end_exclusive": 2800,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 97.85714285714285
+        },
+        {
+          "fold": 4,
+          "test_start": 2800,
+          "test_end_exclusive": 3500,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 97.57142857142857
+        },
+        {
+          "fold": 5,
+          "test_start": 3500,
+          "test_end_exclusive": 4200,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 98.57142857142858
+        },
+        {
+          "fold": 6,
+          "test_start": 4200,
+          "test_end_exclusive": 4900,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 99.14285714285714
+        },
+        {
+          "fold": 7,
+          "test_start": 4900,
+          "test_end_exclusive": 5600,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 98.85714285714286
+        },
+        {
+          "fold": 8,
+          "test_start": 5600,
+          "test_end_exclusive": 6300,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.62,
+          "accuracy_percent": 98.0
+        },
+        {
+          "fold": 9,
+          "test_start": 6300,
+          "test_end_exclusive": 7000,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.6,
+          "accuracy_percent": 97.85714285714285
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 14000,
+        "network_views": 28000,
+        "flip_test": true,
+        "wall_seconds": 24.196179499849677,
+        "network_seconds": 23.483637696597725,
+        "end_to_end_face_images_per_second": 578.6037419703791,
+        "network_views_per_second": 1192.3195359148554
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1180.3745042658793,
+        "batch_latency_ms_mean": 27.110039978288114,
+        "batch_latency_ms_p95": 27.82339984551072,
+        "single_image_latency_ms_mean": 10.316419950686395,
+        "single_image_latency_ms_p95": 11.004084791056814,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 661355008
+    },
+    {
+      "dataset": "agedb_30",
+      "precision": "fp32",
+      "dataset_sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+      "accuracy_percent": 98.23333333333333,
+      "std_percent": 0.7156970184527943,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.0
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.33333333333333
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.33333333333333
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.53,
+          "accuracy_percent": 98.0
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.5
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 98.33333333333333
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.33333333333334
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.83333333333334
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.5
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 98.16666666666667
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 20.69684199988842,
+        "network_seconds": 20.08191349543631,
+        "end_to_end_face_images_per_second": 579.7985992290367,
+        "network_views_per_second": 1195.10523762858
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1180.3745042658793,
+        "batch_latency_ms_mean": 27.110039978288114,
+        "batch_latency_ms_p95": 27.82339984551072,
+        "single_image_latency_ms_mean": 10.316419950686395,
+        "single_image_latency_ms_p95": 11.004084791056814,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 661355008
+    },
+    {
+      "dataset": "lfw",
+      "precision": "bf16",
+      "dataset_sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+      "accuracy_percent": 99.76666666666667,
+      "std_percent": 0.2808716591058779,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.16666666666667
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.83333333333333
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 99.5
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.48,
+          "accuracy_percent": 99.66666666666667
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.34,
+          "accuracy_percent": 99.5
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.36,
+          "accuracy_percent": 100.0
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 14.497164499945939,
+        "network_seconds": 13.974140502978116,
+        "end_to_end_face_images_per_second": 827.7480744627509,
+        "network_views_per_second": 1717.4580429390423
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1781.6300625191764,
+        "batch_latency_ms_mean": 17.961079953238368,
+        "batch_latency_ms_p95": 18.864284828305244,
+        "single_image_latency_ms_mean": 9.256465034559369,
+        "single_image_latency_ms_p95": 9.927740297280259,
+        "peak_allocated_vram_bytes": 689567744,
+        "peak_reserved_vram_bytes": 754974720,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "BF16 autocast with FP32 parameter storage"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 694450176,
+      "comparison_to_fp32": {
+        "count": 12000,
+        "cosine_min": 0.9998968690823195,
+        "cosine_mean": 0.9999816161472211,
+        "cosine_p01": 0.9999617239014638,
+        "cosine_median": 0.9999827335833078,
+        "relative_l2_max": 0.014361818664814525,
+        "raw_absolute_error_max": 0.002350131657712043
+      }
+    },
+    {
+      "dataset": "cfp_fp",
+      "precision": "bf16",
+      "dataset_sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+      "accuracy_percent": 98.25714285714285,
+      "std_percent": 0.5451081150953984,
+      "pair_count": 7000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 700,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 98.71428571428571
+        },
+        {
+          "fold": 1,
+          "test_start": 700,
+          "test_end_exclusive": 1400,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 97.28571428571429
+        },
+        {
+          "fold": 2,
+          "test_start": 1400,
+          "test_end_exclusive": 2100,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 98.57142857142858
+        },
+        {
+          "fold": 3,
+          "test_start": 2100,
+          "test_end_exclusive": 2800,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 97.85714285714285
+        },
+        {
+          "fold": 4,
+          "test_start": 2800,
+          "test_end_exclusive": 3500,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 97.71428571428571
+        },
+        {
+          "fold": 5,
+          "test_start": 3500,
+          "test_end_exclusive": 4200,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.59,
+          "accuracy_percent": 98.57142857142858
+        },
+        {
+          "fold": 6,
+          "test_start": 4200,
+          "test_end_exclusive": 4900,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.6,
+          "accuracy_percent": 99.14285714285714
+        },
+        {
+          "fold": 7,
+          "test_start": 4900,
+          "test_end_exclusive": 5600,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.6400000000000001,
+          "accuracy_percent": 98.71428571428571
+        },
+        {
+          "fold": 8,
+          "test_start": 5600,
+          "test_end_exclusive": 6300,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.6,
+          "accuracy_percent": 98.14285714285714
+        },
+        {
+          "fold": 9,
+          "test_start": 6300,
+          "test_end_exclusive": 7000,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 1.6,
+          "accuracy_percent": 97.85714285714285
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 14000,
+        "network_views": 28000,
+        "flip_test": true,
+        "wall_seconds": 16.900370999705046,
+        "network_seconds": 16.30919090146199,
+        "end_to_end_face_images_per_second": 828.3841816398193,
+        "network_views_per_second": 1716.8233647623822
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1781.6300625191764,
+        "batch_latency_ms_mean": 17.961079953238368,
+        "batch_latency_ms_p95": 18.864284828305244,
+        "single_image_latency_ms_mean": 9.256465034559369,
+        "single_image_latency_ms_p95": 9.927740297280259,
+        "peak_allocated_vram_bytes": 689567744,
+        "peak_reserved_vram_bytes": 754974720,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "BF16 autocast with FP32 parameter storage"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 694450176,
+      "comparison_to_fp32": {
+        "count": 14000,
+        "cosine_min": 0.9996298293282797,
+        "cosine_mean": 0.9999729453611219,
+        "cosine_p01": 0.9999263332127026,
+        "cosine_median": 0.99997704894665,
+        "relative_l2_max": 0.027209214311344106,
+        "raw_absolute_error_max": 0.0035872935673711207
+      }
+    },
+    {
+      "dataset": "agedb_30",
+      "precision": "bf16",
+      "dataset_sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+      "accuracy_percent": 98.23333333333333,
+      "std_percent": 0.7156970184527943,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.0
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.33333333333333
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 99.33333333333333
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.53,
+          "accuracy_percent": 98.0
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.5
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 98.33333333333333
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.33333333333334
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.83333333333334
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 97.5
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 1.52,
+          "accuracy_percent": 98.16666666666667
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 14.46744759986177,
+        "network_seconds": 13.959582394454628,
+        "end_to_end_face_images_per_second": 829.448312646016,
+        "network_views_per_second": 1719.2491381070165
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1781.6300625191764,
+        "batch_latency_ms_mean": 17.961079953238368,
+        "batch_latency_ms_p95": 18.864284828305244,
+        "single_image_latency_ms_mean": 9.256465034559369,
+        "single_image_latency_ms_p95": 9.927740297280259,
+        "peak_allocated_vram_bytes": 689567744,
+        "peak_reserved_vram_bytes": 754974720,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "BF16 autocast with FP32 parameter storage"
+      },
+      "parameter_count": 65156160,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 260988528,
+      "actual_weight_file_bits_per_parameter": 32.0446788761032,
+      "peak_evaluation_vram_bytes": 694450176,
+      "comparison_to_fp32": {
+        "count": 12000,
+        "cosine_min": 0.9998980145976671,
+        "cosine_mean": 0.9999803218189672,
+        "cosine_p01": 0.9999492532401432,
+        "cosine_median": 0.9999819752200965,
+        "relative_l2_max": 0.014281834779386838,
+        "raw_absolute_error_max": 0.0023566388726776813
+      }
+    }
+  ],
+  "quantization_gate_passed": true,
+  "checkpoint": {
+    "format_version": 1,
+    "architecture": "insightface_legacy_iresnet100_ms1mv2",
+    "stage_blocks": [
+      3,
+      13,
+      30,
+      3
+    ],
+    "embedding_dimension": 512,
+    "preprocessing": {
+      "size": [
+        112,
+        112
+      ],
+      "color": "RGB",
+      "input": "raw pixel values 0..255",
+      "embedded_normalization": "(x - 127.5) / 128",
+      "batchnorm_eps": 2e-05
+    },
+    "precision": "FP32",
+    "source": {
+      "id": "insightface-ms1mv2-r100-mxnet-model-r100-ii",
+      "backbone": "R100",
+      "training_dataset_stated_by_source": "MS1MV2 / MS1M-ArcFace",
+      "serialization": "MXNet symbol JSON and NDArray .params",
+      "model_zoo_revision": "1480e705287bc5d59f923b46c260ec6e3e4150f6",
+      "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/model_zoo/README.md",
+      "source_url": "https://drive.google.com/file/d/1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2/view",
+      "google_drive_id": "1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2",
+      "alternative_first_party_link": "https://pan.baidu.com/s/1wuRTf2YIsKt76TxFufsRNA",
+      "archive": "checkpoints/original/model-r100-ii.zip",
+      "original_dir": "checkpoints/original/model-r100-ii",
+      "symbol": "model-symbol.json",
+      "parameters": "model-0000.params",
+      "converted_dir": "checkpoints/arcface_r100_fp32",
+      "license_restrictions": "InsightFace pretrained weights are for non-commercial research only. Source-code license does not license pretrained weights for commercial use.",
+      "published_reference_only_percent": {
+        "lfw": 99.77,
+        "cfp_fp": 98.27,
+        "agedb_30": 98.28,
+        "megaface": 98.47
+      },
+      "sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+      "archive_sha256": "eab0e5bcca81c070f56ffb11a1c32d7b2e574a8bb94f32590e7b48b355c13d1f",
+      "symbol_sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c"
+    },
+    "export": {
+      "mxnet_version": "1.7.0",
+      "numpy_version": "1.23.5",
+      "original_params_sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+      "symbol_sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c",
+      "npz_sha256": "7a5f8ad272be0727d6dad64833f070830ac07797fda300bc98b16bfa753c7549",
+      "array_count": 771,
+      "metadata_overrides": [
+        "MXNet 1.7 Windows wheel pins obsolete numpy<1.17 and requests<2.19; isolated reference uses numpy1.23.5/requests2.32.5. Numerical validation is mandatory."
+      ]
+    },
+    "counts": {
+      "parameter_count": 65156160,
+      "trainable_parameter_count": 65155648,
+      "buffer_elements": 69786,
+      "parameter_bytes": 260624640
+    },
+    "conversion_status": "requires_numerical_validation",
+    "files": {
+      "model.safetensors": {
+        "sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+        "size_bytes": 260988528
+      },
+      "source-symbol.json": {
+        "sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c",
+        "size_bytes": 287521
+      }
+    }
+  },
+  "checkpoint_manifest_sha256": "8b024c35072eb82c1785af4f89438b19d0cc3329c4b1f919c36688edd00af397",
+  "conversion_validation_sha256": "1f34a2b2da2dad7b46df97b906c70a1014ab9d64b6133d8c722cac25f305c199",
+  "datasets": {
+    "source_url": "https://drive.google.com/file/d/1SXS4-Am3bsKSK615qbYdbA_FMVh3sAvR/view",
+    "container_dataset": "ms1mv2",
+    "source_page": "https://github.com/deepinsight/insightface/tree/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_",
+    "alignment": "Official InsightFace ms1mv2 bundle verification bins; 112x112 size/fold order must pass loader checks",
+    "container_sha256": null,
+    "note": "Full training container not fetched; each extracted bin has SHA256 and ZIP CRC verification.",
+    "container_size_bytes": 13247758075,
+    "confirmation_request": "HTTP Range bytes=-65557",
+    "status": "downloaded",
+    "network_bytes_fetched": 194151435,
+    "files": {
+      "lfw.bin": {
+        "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+        "size_bytes": 64738112,
+        "zip_crc32": "2d7d0c73",
+        "archive_member": "faces_emore/lfw.bin",
+        "expected_pairs": 6000,
+        "folds": 10,
+        "decoded_rgb": {
+          "filename": "lfw_mxnet_rgb.npy",
+          "sha256": "035f93186012cf6a5805aa32baf45eeeff0eb9a5f388a094d2c7f519f64e07c4",
+          "shape": [
+            12000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 16,
+          "opencv_mean_absolute_pixel_error": 0.39132752710459184
+        }
+      },
+      "cfp_fp.bin": {
+        "sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+        "size_bytes": 79602255,
+        "zip_crc32": "2650224c",
+        "archive_member": "faces_emore/cfp_fp.bin",
+        "expected_pairs": 7000,
+        "folds": 10,
+        "decoded_rgb": {
+          "filename": "cfp_fp_mxnet_rgb.npy",
+          "sha256": "ae8e12f207f6a134619c3b04b6b081f35a627f17d61e0b111ec81c1e0ae454b1",
+          "shape": [
+            14000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 37,
+          "opencv_mean_absolute_pixel_error": 0.4694325972576531
+        }
+      },
+      "agedb_30.bin": {
+        "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+        "size_bytes": 76525089,
+        "zip_crc32": "c5be6fc7",
+        "archive_member": "faces_emore/agedb_30.bin",
+        "expected_pairs": 6000,
+        "folds": 10,
+        "decoded_rgb": {
+          "filename": "agedb_30_mxnet_rgb.npy",
+          "sha256": "1d1a82c63ce773066f5e16252b488c11f2aeb77b31aa52d4177524a7142c560b",
+          "shape": [
+            12000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 21,
+          "opencv_mean_absolute_pixel_error": 0.15993702168367346
+        }
+      }
+    },
+    "decode_evidence": {
+      "selected_decoder": "original_mxnet",
+      "records": [
+        {
+          "dataset": "lfw",
+          "filename": "lfw_mxnet_rgb.npy",
+          "sha256": "035f93186012cf6a5805aa32baf45eeeff0eb9a5f388a094d2c7f519f64e07c4",
+          "shape": [
+            12000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 16,
+          "opencv_mean_absolute_pixel_error": 0.39132752710459184
+        },
+        {
+          "dataset": "cfp_fp",
+          "filename": "cfp_fp_mxnet_rgb.npy",
+          "sha256": "ae8e12f207f6a134619c3b04b6b081f35a627f17d61e0b111ec81c1e0ae454b1",
+          "shape": [
+            14000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 37,
+          "opencv_mean_absolute_pixel_error": 0.4694325972576531
+        },
+        {
+          "dataset": "agedb_30",
+          "filename": "agedb_30_mxnet_rgb.npy",
+          "sha256": "1d1a82c63ce773066f5e16252b488c11f2aeb77b31aa52d4177524a7142c560b",
+          "shape": [
+            12000,
+            112,
+            112,
+            3
+          ],
+          "dtype": "uint8",
+          "color": "RGB",
+          "decoder": "mxnet.image.imdecode",
+          "mxnet_version": "1.7.0",
+          "source_bin_sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30",
+          "opencv_comparison_sample_count": 16,
+          "opencv_max_pixel_error": 21,
+          "opencv_mean_absolute_pixel_error": 0.15993702168367346
+        }
+      ]
+    }
+  }
+}

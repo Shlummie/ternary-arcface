@@ -1,0 +1,18 @@
+{
+  "model_id": "insightface-ms1mv2-r100-mxnet-model-r100-ii",
+  "source_url": "https://drive.google.com/file/d/1Hc5zUfBATaXUgcU2haUNa7dcaZSw95h2/view",
+  "timestamp_utc": "2026-09-30T22:17:33.899491+00:00",
+  "status": "downloaded",
+  "archive_sha256": "eab0e5bcca81c070f56ffb11a1c32d7b2e574a8bb94f32590e7b48b355c13d1f",
+  "archive_size_bytes": 243494890,
+  "files": {
+    "model-symbol.json": {
+      "sha256": "5074cee9924f56566f5735ef2bcf5dd50e72ef53938c50af328d5b0c7df3d80c",
+      "size_bytes": 287521
+    },
+    "model-0000.params": {
+      "sha256": "931257c0b7174254fd81314706f2591cc6d1dd7299275bb8cf01c774ed0da8be",
+      "size_bytes": 260958682
+    }
+  }
+}

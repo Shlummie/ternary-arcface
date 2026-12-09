@@ -1,0 +1,3223 @@
+{
+  "kind": "ternary",
+  "run_id": "ternary_alternating_g128_edges_20260930T234141_2117457d",
+  "label": "alternating_g128_edges",
+  "status": "evaluated",
+  "results": [
+    {
+      "dataset": "lfw",
+      "precision": "fp32",
+      "accuracy_percent": 72.2,
+      "std_percent": 1.9390719429665335,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 74.0
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 71.33333333333334
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 72.33333333333334
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 70.16666666666667
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 71.66666666666667
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 75.16666666666667
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 75.0
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 70.0
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 72.83333333333334
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.07,
+          "accuracy_percent": 69.5
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "baseline_accuracy_percent": 99.76666666666667,
+      "absolute_drop_percentage_points": 27.566666666666663,
+      "relative_accuracy_retention_percent": 72.36886067490812,
+      "embedding_comparison": {
+        "count": 12000,
+        "cosine_min": -0.21187322674837633,
+        "cosine_mean": 0.033649937928978225,
+        "cosine_p01": -0.12896079302092772,
+        "cosine_median": 0.03464164845007706,
+        "relative_l2_max": 1.5568386086864472,
+        "raw_absolute_error_max": 0.287340565172632
+      },
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 52228096,
+      "ternarized_parameter_percent": 80.15833959521248,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.7251140841894754,
+      "actual_model_file_size_bytes": 37377353,
+      "actual_model_file_bits_per_parameter": 4.589264069582984,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 37377353,
+      "actual_weight_file_bits_per_parameter": 4.589264069582984,
+      "actual_artifact_directory_bytes": 37452933,
+      "actual_artifact_bits_per_parameter": 4.598543928923988,
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 21.343045599758625,
+        "network_seconds": 20.713461298961192,
+        "end_to_end_face_images_per_second": 562.244031383024,
+        "network_views_per_second": 1158.6668038529915
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1149.2614033730497,
+        "batch_latency_ms_mean": 27.843969967216253,
+        "batch_latency_ms_p95": 28.40789493639022,
+        "single_image_latency_ms_mean": 11.16441001649946,
+        "single_image_latency_ms_p95": 12.861589924432339,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "peak_evaluation_vram_bytes": 661355008
+    },
+    {
+      "dataset": "cfp_fp",
+      "precision": "fp32",
+      "accuracy_percent": 61.071428571428555,
+      "std_percent": 2.0605626336869607,
+      "pair_count": 7000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 700,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.11,
+          "accuracy_percent": 57.14285714285714
+        },
+        {
+          "fold": 1,
+          "test_start": 700,
+          "test_end_exclusive": 1400,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 61.285714285714285
+        },
+        {
+          "fold": 2,
+          "test_start": 1400,
+          "test_end_exclusive": 2100,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 61.285714285714285
+        },
+        {
+          "fold": 3,
+          "test_start": 2100,
+          "test_end_exclusive": 2800,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 58.42857142857143
+        },
+        {
+          "fold": 4,
+          "test_start": 2800,
+          "test_end_exclusive": 3500,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 61.857142857142854
+        },
+        {
+          "fold": 5,
+          "test_start": 3500,
+          "test_end_exclusive": 4200,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 61.857142857142854
+        },
+        {
+          "fold": 6,
+          "test_start": 4200,
+          "test_end_exclusive": 4900,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 60.14285714285714
+        },
+        {
+          "fold": 7,
+          "test_start": 4900,
+          "test_end_exclusive": 5600,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.11,
+          "accuracy_percent": 62.142857142857146
+        },
+        {
+          "fold": 8,
+          "test_start": 5600,
+          "test_end_exclusive": 6300,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 61.42857142857143
+        },
+        {
+          "fold": 9,
+          "test_start": 6300,
+          "test_end_exclusive": 7000,
+          "test_pairs": 700,
+          "positive_pairs": 350,
+          "threshold_squared_l2": 0.12,
+          "accuracy_percent": 65.14285714285715
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "baseline_accuracy_percent": 98.22857142857143,
+      "absolute_drop_percentage_points": 37.15714285714287,
+      "relative_accuracy_retention_percent": 62.17277486910993,
+      "embedding_comparison": {
+        "count": 14000,
+        "cosine_min": -0.1989211832618497,
+        "cosine_mean": 0.027003430165954467,
+        "cosine_p01": -0.12284450726263542,
+        "cosine_median": 0.02670552704811708,
+        "relative_l2_max": 1.548496808690189,
+        "raw_absolute_error_max": 0.2930135333585997
+      },
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 52228096,
+      "ternarized_parameter_percent": 80.15833959521248,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.7251140841894754,
+      "actual_model_file_size_bytes": 37377353,
+      "actual_model_file_bits_per_parameter": 4.589264069582984,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 37377353,
+      "actual_weight_file_bits_per_parameter": 4.589264069582984,
+      "actual_artifact_directory_bytes": 37452933,
+      "actual_artifact_bits_per_parameter": 4.598543928923988,
+      "timing": {
+        "processed_face_images": 14000,
+        "network_views": 28000,
+        "flip_test": true,
+        "wall_seconds": 25.191392099950463,
+        "network_seconds": 24.473215197212994,
+        "end_to_end_face_images_per_second": 555.7453889190797,
+        "network_views_per_second": 1144.1079471727376
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1149.2614033730497,
+        "batch_latency_ms_mean": 27.843969967216253,
+        "batch_latency_ms_p95": 28.40789493639022,
+        "single_image_latency_ms_mean": 11.16441001649946,
+        "single_image_latency_ms_p95": 12.861589924432339,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "peak_evaluation_vram_bytes": 661355008
+    },
+    {
+      "dataset": "agedb_30",
+      "precision": "fp32",
+      "accuracy_percent": 53.266666666666666,
+      "std_percent": 2.7660641914299657,
+      "pair_count": 6000,
+      "fold_count": 10,
+      "folds": [
+        {
+          "fold": 0,
+          "test_start": 0,
+          "test_end_exclusive": 600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 50.33333333333333
+        },
+        {
+          "fold": 1,
+          "test_start": 600,
+          "test_end_exclusive": 1200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 57.166666666666664
+        },
+        {
+          "fold": 2,
+          "test_start": 1200,
+          "test_end_exclusive": 1800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 54.50000000000001
+        },
+        {
+          "fold": 3,
+          "test_start": 1800,
+          "test_end_exclusive": 2400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 57.49999999999999
+        },
+        {
+          "fold": 4,
+          "test_start": 2400,
+          "test_end_exclusive": 3000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 51.16666666666667
+        },
+        {
+          "fold": 5,
+          "test_start": 3000,
+          "test_end_exclusive": 3600,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 56.166666666666664
+        },
+        {
+          "fold": 6,
+          "test_start": 3600,
+          "test_end_exclusive": 4200,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 52.666666666666664
+        },
+        {
+          "fold": 7,
+          "test_start": 4200,
+          "test_end_exclusive": 4800,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 52.166666666666664
+        },
+        {
+          "fold": 8,
+          "test_start": 4800,
+          "test_end_exclusive": 5400,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 49.166666666666664
+        },
+        {
+          "fold": 9,
+          "test_start": 5400,
+          "test_end_exclusive": 6000,
+          "test_pairs": 600,
+          "positive_pairs": 300,
+          "threshold_squared_l2": 0.09,
+          "accuracy_percent": 51.83333333333333
+        }
+      ],
+      "protocol": "InsightFace 10 contiguous folds, training-fold threshold search; no PCA",
+      "distance": "squared_l2_on_unit_embeddings",
+      "threshold_grid": {
+        "start": 0,
+        "stop_exclusive": 4,
+        "step": 0.01
+      },
+      "std_definition": "population standard deviation of fold accuracies",
+      "baseline_accuracy_percent": 98.23333333333333,
+      "absolute_drop_percentage_points": 44.96666666666667,
+      "relative_accuracy_retention_percent": 54.22463522225993,
+      "embedding_comparison": {
+        "count": 12000,
+        "cosine_min": -0.2131065478289772,
+        "cosine_mean": 0.020682140656998686,
+        "cosine_p01": -0.11827524634153551,
+        "cosine_median": 0.021170882113571453,
+        "relative_l2_max": 1.5576306030821152,
+        "raw_absolute_error_max": 0.2949739961610329
+      },
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 52228096,
+      "ternarized_parameter_percent": 80.15833959521248,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.7251140841894754,
+      "actual_model_file_size_bytes": 37377353,
+      "actual_model_file_bits_per_parameter": 4.589264069582984,
+      "embedding_dimension": 512,
+      "weight_file_size_bytes": 37377353,
+      "actual_weight_file_bits_per_parameter": 4.589264069582984,
+      "actual_artifact_directory_bytes": 37452933,
+      "actual_artifact_bits_per_parameter": 4.598543928923988,
+      "timing": {
+        "processed_face_images": 12000,
+        "network_views": 24000,
+        "flip_test": true,
+        "wall_seconds": 21.359157299622893,
+        "network_seconds": 20.728553399443626,
+        "end_to_end_face_images_per_second": 561.8199178771845,
+        "network_views_per_second": 1157.8231986340245
+      },
+      "performance": {
+        "batch_size": 32,
+        "warmup_iterations": 5,
+        "timing_iterations": 20,
+        "throughput_images_per_second": 1149.2614033730497,
+        "batch_latency_ms_mean": 27.843969967216253,
+        "batch_latency_ms_p95": 28.40789493639022,
+        "single_image_latency_ms_mean": 11.16441001649946,
+        "single_image_latency_ms_p95": 12.861589924432339,
+        "peak_allocated_vram_bytes": 656407040,
+        "peak_reserved_vram_bytes": 845152256,
+        "timing_scope": "resident GPU inputs, forward only, no decoding/H2D/D2H/flip, synchronized wall-clock",
+        "storage_precision": "FP32 parameters",
+        "compute_precision": "FP32 with TF32 disabled"
+      },
+      "peak_evaluation_vram_bytes": 661355008
+    }
+  ],
+  "environment": {
+    "timestamp_utc": "2026-09-30T23:41:41.210228+00:00",
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "pytorch": "2.8.0+cu128",
+    "cuda_build": "12.8",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "gpu_total_vram_bytes": 17094344704,
+    "bf16_supported": true,
+    "seed": 20260930,
+    "git_commit": "9024fa4cd5247380193eed246596b964a5d5021e",
+    "tf32": false,
+    "dependencies": {
+      "beautifulsoup4": "4.15.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "3.5.2",
+      "colorama": "0.4.6",
+      "exceptiongroup": "1.3.1",
+      "filelock": "3.32.3",
+      "fsspec": "2026.7.0",
+      "gdown": "5.2.0",
+      "idna": "3.20",
+      "iniconfig": "2.3.0",
+      "Jinja2": "3.1.6",
+      "MarkupSafe": "3.0.3",
+      "mpmath": "1.3.0",
+      "networkx": "3.4.2",
+      "numpy": "1.26.4",
+      "opencv-python-headless": "4.11.0.86",
+      "packaging": "26.3",
+      "pillow": "11.3.0",
+      "pip": "26.2.1",
+      "pluggy": "1.6.0",
+      "Pygments": "2.21.0",
+      "PySocks": "1.7.1",
+      "pytest": "8.4.2",
+      "requests": "2.32.5",
+      "safetensors": "0.6.2",
+      "setuptools": "65.5.0",
+      "soupsieve": "2.10",
+      "sympy": "1.14.0",
+      "tomli": "2.4.1",
+      "torch": "2.8.0+cu128",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    }
+  },
+  "settings": {
+    "group_size": 128,
+    "scale": "grouped",
+    "method": "alternating",
+    "packing": "base3",
+    "keep_first_fp16": true,
+    "keep_last_fp16": true,
+    "keep_stages": [],
+    "exclude": [],
+    "min_elements": 32,
+    "seed": 20260930,
+    "scale_storage_precision": "fp16"
+  },
+  "inference_precision": "fp32",
+  "reference_precision": "fp32",
+  "artifact": {
+    "format_version": 1,
+    "architecture": "insightface_legacy_iresnet100_ms1mv2",
+    "source": {
+      "fp32_weights_sha256": "3501ef740220db4e5ddaf965dae93e5e31202627ca89a15fc9b7071f8ed22a2b",
+      "baseline_run": "results\\baseline_20260930T230715_969beac9",
+      "baseline_metrics_sha256": "03be8ed1c20320b55903db13b323c24591bc7a5460f0803cebe809dc3fab6051",
+      "baseline_stage_git_commit": "9024fa4cd5247380193eed246596b964a5d5021e",
+      "dataset_sha256": {
+        "lfw": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593",
+        "cfp_fp": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43",
+        "agedb_30": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+      }
+    },
+    "settings": {
+      "group_size": 128,
+      "scale": "grouped",
+      "method": "alternating",
+      "packing": "base3",
+      "keep_first_fp16": true,
+      "keep_last_fp16": true,
+      "keep_stages": [],
+      "exclude": [],
+      "min_elements": 32,
+      "seed": 20260930,
+      "scale_storage_precision": "fp16"
+    },
+    "file_sha256": "67db32f9caa08bc9b7bc831ad1ec3d9f62358b9aa54797d8e59d4e12144082a0",
+    "storage": {
+      "codes_bytes": 10445660,
+      "scales_bytes": 816768,
+      "untouched_tensor_bytes": 25996624,
+      "metadata_bytes_in_model_file": 118301,
+      "alignment_bytes": 0,
+      "padding_ternary_digits": 204,
+      "high_precision_float_elements_including_buffers": 12997696,
+      "integer_buffer_elements": 154
+    },
+    "statistics": {
+      "parameter_count": 65156160,
+      "ternarized_parameter_count": 52228096,
+      "ternarized_parameter_percent": 80.15833959521248,
+      "theoretical_code_bits_per_ternary_weight": 1.6,
+      "ideal_entropy_bits_per_ternary_weight": 1.584962500721156,
+      "actual_codes_and_scales_bits_per_ternary_weight": 1.7251140841894754,
+      "actual_model_file_size_bytes": 37377353,
+      "actual_model_file_bits_per_parameter": 4.589264069582984
+    },
+    "layers": [
+      {
+        "tensor": "layer1.0.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 8,
+        "sse_trace": [
+          3.0862433910369873,
+          2.8817243576049805,
+          2.781503677368164,
+          2.728429079055786,
+          2.6847786903381348,
+          2.678704261779785,
+          2.6742424964904785,
+          2.666046619415283,
+          2.666046619415283
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 7.23211414879188e-05,
+        "mse_after_scale_rounding": 7.232115603983402e-05,
+        "relative_weight_l2_error": 0.46921244263648987,
+        "zero_codes": 31450,
+        "positive_codes": 2642,
+        "negative_codes": 2772
+      },
+      {
+        "tensor": "layer1.0.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 3,
+        "sse_trace": [
+          4.337154865264893,
+          4.336653709411621,
+          4.336651802062988,
+          4.336651802062988
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00011763921065721661,
+        "mse_after_scale_rounding": 0.00011763923248508945,
+        "relative_weight_l2_error": 0.4877077639102936,
+        "zero_codes": 22829,
+        "positive_codes": 7159,
+        "negative_codes": 6876
+      },
+      {
+        "tensor": "layer1.0.downsample.0.weight",
+        "parameters": 4096,
+        "scale_count": 64,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          1.455955147743225,
+          1.2100355625152588,
+          1.0486249923706055,
+          0.9428806304931641,
+          0.9236915111541748,
+          0.9027106761932373,
+          0.850591778755188,
+          0.850591778755188
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00020766400848515332,
+        "mse_after_scale_rounding": 0.000207664052140899,
+        "relative_weight_l2_error": 0.46738195419311523,
+        "zero_codes": 3656,
+        "positive_codes": 237,
+        "negative_codes": 203
+      },
+      {
+        "tensor": "layer1.1.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          4.0929107666015625,
+          4.027647018432617,
+          4.017098426818848,
+          4.013612270355225,
+          4.013612270355225
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00010887620010180399,
+        "mse_after_scale_rounding": 0.00010887621465371922,
+        "relative_weight_l2_error": 0.4702622592449188,
+        "zero_codes": 26957,
+        "positive_codes": 4677,
+        "negative_codes": 5230
+      },
+      {
+        "tensor": "layer1.1.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          3.094998359680176,
+          3.0936269760131836,
+          3.093583106994629,
+          3.0935773849487305,
+          3.0935773849487305
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 8.391866140300408e-05,
+        "mse_after_scale_rounding": 8.391866140300408e-05,
+        "relative_weight_l2_error": 0.4687792658805847,
+        "zero_codes": 20554,
+        "positive_codes": 8169,
+        "negative_codes": 8141
+      },
+      {
+        "tensor": "layer1.2.conv1.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 2,
+        "sse_trace": [
+          6.217416763305664,
+          6.216565132141113,
+          6.216565132141113
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00016863511700648814,
+        "mse_after_scale_rounding": 0.0001686351461103186,
+        "relative_weight_l2_error": 0.4992859363555908,
+        "zero_codes": 25723,
+        "positive_codes": 5299,
+        "negative_codes": 5842
+      },
+      {
+        "tensor": "layer1.2.conv2.weight",
+        "parameters": 36864,
+        "scale_count": 320,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          3.620044708251953,
+          3.6168792247772217,
+          3.6168370246887207,
+          3.6168293952941895,
+          3.6168293952941895
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 9.811277413973585e-05,
+        "mse_after_scale_rounding": 9.811278869165108e-05,
+        "relative_weight_l2_error": 0.4912365674972534,
+        "zero_codes": 20664,
+        "positive_codes": 8079,
+        "negative_codes": 8121
+      },
+      {
+        "tensor": "layer2.0.conv1.weight",
+        "parameters": 73728,
+        "scale_count": 640,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 3,
+        "sse_trace": [
+          8.788932800292969,
+          8.78776741027832,
+          8.786062240600586,
+          8.786062240600586
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00011916859511984512,
+        "mse_after_scale_rounding": 0.00011916862422367558,
+        "relative_weight_l2_error": 0.4824034869670868,
+        "zero_codes": 48410,
+        "positive_codes": 12443,
+        "negative_codes": 12875
+      },
+      {
+        "tensor": "layer2.0.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.707221984863281,
+          12.68118953704834,
+          12.68104362487793,
+          12.681042671203613,
+          12.681042671203613
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 8.599882858106866e-05,
+        "mse_after_scale_rounding": 8.599882858106866e-05,
+        "relative_weight_l2_error": 0.47996774315834045,
+        "zero_codes": 77325,
+        "positive_codes": 34883,
+        "negative_codes": 35248
+      },
+      {
+        "tensor": "layer2.0.downsample.0.weight",
+        "parameters": 8192,
+        "scale_count": 128,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 3,
+        "sse_trace": [
+          3.218836784362793,
+          2.9235970973968506,
+          2.8891468048095703,
+          2.8891468048095703
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00035267905332148075,
+        "mse_after_scale_rounding": 0.00035267911152914166,
+        "relative_weight_l2_error": 0.5078302621841431,
+        "zero_codes": 7591,
+        "positive_codes": 297,
+        "negative_codes": 304
+      },
+      {
+        "tensor": "layer2.1.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.235641956329346,
+          7.076908588409424,
+          7.067533016204834,
+          7.061561584472656,
+          7.060559272766113,
+          7.060559272766113
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.788248406839557e-05,
+        "mse_after_scale_rounding": 4.788248770637438e-05,
+        "relative_weight_l2_error": 0.48664289712905884,
+        "zero_codes": 99440,
+        "positive_codes": 24656,
+        "negative_codes": 23360
+      },
+      {
+        "tensor": "layer2.1.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          6.4317121505737305,
+          6.428485870361328,
+          6.428396701812744,
+          6.42838716506958,
+          6.428386211395264,
+          6.428386211395264
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.35952861153055e-05,
+        "mse_after_scale_rounding": 4.359529339126311e-05,
+        "relative_weight_l2_error": 0.46147671341896057,
+        "zero_codes": 73198,
+        "positive_codes": 37433,
+        "negative_codes": 36825
+      },
+      {
+        "tensor": "layer2.2.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 3,
+        "sse_trace": [
+          8.12789249420166,
+          8.11561393737793,
+          8.113612174987793,
+          8.113612174987793
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.502395288203843e-05,
+        "mse_after_scale_rounding": 5.5023960157996044e-05,
+        "relative_weight_l2_error": 0.49445077776908875,
+        "zero_codes": 87430,
+        "positive_codes": 30746,
+        "negative_codes": 29280
+      },
+      {
+        "tensor": "layer2.2.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.33393669128418,
+          7.333101749420166,
+          7.333026885986328,
+          7.333024024963379,
+          7.333024024963379
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.973025352228433e-05,
+        "mse_after_scale_rounding": 4.9730257160263136e-05,
+        "relative_weight_l2_error": 0.4742145836353302,
+        "zero_codes": 74054,
+        "positive_codes": 36540,
+        "negative_codes": 36862
+      },
+      {
+        "tensor": "layer2.3.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 3,
+        "sse_trace": [
+          7.886428356170654,
+          7.881657600402832,
+          7.880993843078613,
+          7.880993843078613
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.3446408855961636e-05,
+        "mse_after_scale_rounding": 5.344641976989806e-05,
+        "relative_weight_l2_error": 0.48293548822402954,
+        "zero_codes": 84385,
+        "positive_codes": 32175,
+        "negative_codes": 30896
+      },
+      {
+        "tensor": "layer2.3.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.031846046447754,
+          7.028717994689941,
+          7.027715682983398,
+          7.027712821960449,
+          7.027712821960449
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.765972698805854e-05,
+        "mse_after_scale_rounding": 4.765973426401615e-05,
+        "relative_weight_l2_error": 0.4698835015296936,
+        "zero_codes": 72976,
+        "positive_codes": 37765,
+        "negative_codes": 36715
+      },
+      {
+        "tensor": "layer2.4.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.624970436096191,
+          7.623549938201904,
+          7.622802734375,
+          7.621763229370117,
+          7.621763229370117
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.1688391977222636e-05,
+        "mse_after_scale_rounding": 5.168839925318025e-05,
+        "relative_weight_l2_error": 0.4705466330051422,
+        "zero_codes": 79974,
+        "positive_codes": 33271,
+        "negative_codes": 34211
+      },
+      {
+        "tensor": "layer2.4.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          6.791341781616211,
+          6.782147407531738,
+          6.78023624420166,
+          6.780228614807129,
+          6.780228614807129
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.598136729327962e-05,
+        "mse_after_scale_rounding": 4.5981370931258425e-05,
+        "relative_weight_l2_error": 0.459886372089386,
+        "zero_codes": 71235,
+        "positive_codes": 38180,
+        "negative_codes": 38041
+      },
+      {
+        "tensor": "layer2.5.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.29517936706543,
+          8.284646034240723,
+          8.280810356140137,
+          8.280805587768555,
+          8.280805587768555
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.615780901280232e-05,
+        "mse_after_scale_rounding": 5.615781992673874e-05,
+        "relative_weight_l2_error": 0.470325767993927,
+        "zero_codes": 78790,
+        "positive_codes": 35080,
+        "negative_codes": 33586
+      },
+      {
+        "tensor": "layer2.5.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.119668006896973,
+          7.118309020996094,
+          7.118017196655273,
+          7.117997169494629,
+          7.117997169494629
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.8272009735228494e-05,
+        "mse_after_scale_rounding": 4.82720133732073e-05,
+        "relative_weight_l2_error": 0.45950791239738464,
+        "zero_codes": 71514,
+        "positive_codes": 38029,
+        "negative_codes": 37913
+      },
+      {
+        "tensor": "layer2.6.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.9541015625,
+          8.953071594238281,
+          8.952995300292969,
+          8.952982902526855,
+          8.952982902526855
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 6.071630195947364e-05,
+        "mse_after_scale_rounding": 6.0716309235431254e-05,
+        "relative_weight_l2_error": 0.47032973170280457,
+        "zero_codes": 78644,
+        "positive_codes": 34216,
+        "negative_codes": 34596
+      },
+      {
+        "tensor": "layer2.6.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          6.890112400054932,
+          6.888879776000977,
+          6.888702869415283,
+          6.8886871337890625,
+          6.8886871337890625
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.6716901124455035e-05,
+        "mse_after_scale_rounding": 4.671690476243384e-05,
+        "relative_weight_l2_error": 0.4488691985607147,
+        "zero_codes": 70533,
+        "positive_codes": 37986,
+        "negative_codes": 38937
+      },
+      {
+        "tensor": "layer2.7.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          11.903564453125,
+          11.822273254394531,
+          11.762958526611328,
+          11.759157180786133,
+          11.736424446105957,
+          11.736424446105957
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 7.95927262515761e-05,
+        "mse_after_scale_rounding": 7.959273352753371e-05,
+        "relative_weight_l2_error": 0.5043313503265381,
+        "zero_codes": 79853,
+        "positive_codes": 34675,
+        "negative_codes": 32928
+      },
+      {
+        "tensor": "layer2.7.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          8.392316818237305,
+          8.383316993713379,
+          8.379026412963867,
+          8.37785530090332,
+          8.37785530090332,
+          8.377854347229004,
+          8.377854347229004
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.6815963034750894e-05,
+        "mse_after_scale_rounding": 5.68159666727297e-05,
+        "relative_weight_l2_error": 0.48322775959968567,
+        "zero_codes": 74927,
+        "positive_codes": 36252,
+        "negative_codes": 36277
+      },
+      {
+        "tensor": "layer2.8.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          12.225415229797363,
+          12.180763244628906,
+          12.168231010437012,
+          12.135565757751465,
+          12.116259574890137,
+          12.116259574890137
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 8.216864807764068e-05,
+        "mse_after_scale_rounding": 8.21686553535983e-05,
+        "relative_weight_l2_error": 0.5039802193641663,
+        "zero_codes": 79364,
+        "positive_codes": 34652,
+        "negative_codes": 33440
+      },
+      {
+        "tensor": "layer2.8.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.15271282196045,
+          8.14645004272461,
+          8.14636516571045,
+          8.146360397338867,
+          8.146360397338867
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.5246044212253764e-05,
+        "mse_after_scale_rounding": 5.524604785023257e-05,
+        "relative_weight_l2_error": 0.4837421178817749,
+        "zero_codes": 74141,
+        "positive_codes": 36721,
+        "negative_codes": 36594
+      },
+      {
+        "tensor": "layer2.9.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          11.094688415527344,
+          11.09238052368164,
+          11.091045379638672,
+          11.09103775024414,
+          11.09103775024414,
+          11.09103775024414
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 7.521591760450974e-05,
+        "mse_after_scale_rounding": 7.521592488046736e-05,
+        "relative_weight_l2_error": 0.4822820723056793,
+        "zero_codes": 77368,
+        "positive_codes": 34781,
+        "negative_codes": 35307
+      },
+      {
+        "tensor": "layer2.9.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.207446098327637,
+          7.206479549407959,
+          7.206398010253906,
+          7.20638370513916,
+          7.20638370513916
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.887141767540015e-05,
+        "mse_after_scale_rounding": 4.887142131337896e-05,
+        "relative_weight_l2_error": 0.463379830121994,
+        "zero_codes": 71946,
+        "positive_codes": 37504,
+        "negative_codes": 38006
+      },
+      {
+        "tensor": "layer2.10.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          11.391813278198242,
+          11.390499114990234,
+          11.390396118164062,
+          11.390386581420898,
+          11.390386581420898
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 7.72460043663159e-05,
+        "mse_after_scale_rounding": 7.724601891823113e-05,
+        "relative_weight_l2_error": 0.48124781250953674,
+        "zero_codes": 76548,
+        "positive_codes": 36089,
+        "negative_codes": 34819
+      },
+      {
+        "tensor": "layer2.10.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.174427032470703,
+          7.173479080200195,
+          7.173399925231934,
+          7.173398017883301,
+          7.173396587371826,
+          7.173396587371826
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.864771108259447e-05,
+        "mse_after_scale_rounding": 4.864771835855208e-05,
+        "relative_weight_l2_error": 0.4666259288787842,
+        "zero_codes": 72347,
+        "positive_codes": 38257,
+        "negative_codes": 36852
+      },
+      {
+        "tensor": "layer2.11.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.735013008117676,
+          12.733695030212402,
+          12.733583450317383,
+          12.733575820922852,
+          12.733575820922852
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 8.635508856968954e-05,
+        "mse_after_scale_rounding": 8.635510312160477e-05,
+        "relative_weight_l2_error": 0.49143555760383606,
+        "zero_codes": 77107,
+        "positive_codes": 35068,
+        "negative_codes": 35281
+      },
+      {
+        "tensor": "layer2.11.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.312305927276611,
+          7.311343193054199,
+          7.311260223388672,
+          7.311254978179932,
+          7.311254978179932
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.958262070431374e-05,
+        "mse_after_scale_rounding": 4.9582627980271354e-05,
+        "relative_weight_l2_error": 0.4728568494319916,
+        "zero_codes": 72571,
+        "positive_codes": 37408,
+        "negative_codes": 37477
+      },
+      {
+        "tensor": "layer2.12.conv1.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.07510757446289,
+          12.073992729187012,
+          12.073884010314941,
+          12.073877334594727,
+          12.073877334594727
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 8.188121864804998e-05,
+        "mse_after_scale_rounding": 8.188123319996521e-05,
+        "relative_weight_l2_error": 0.4853878915309906,
+        "zero_codes": 77295,
+        "positive_codes": 35603,
+        "negative_codes": 34558
+      },
+      {
+        "tensor": "layer2.12.conv2.weight",
+        "parameters": 147456,
+        "scale_count": 1152,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          6.9515700340271,
+          6.950791358947754,
+          6.950705528259277,
+          6.950693130493164,
+          6.950693130493164
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 4.7137404180830345e-05,
+        "mse_after_scale_rounding": 4.713741145678796e-05,
+        "relative_weight_l2_error": 0.47414618730545044,
+        "zero_codes": 72592,
+        "positive_codes": 37653,
+        "negative_codes": 37211
+      },
+      {
+        "tensor": "layer3.0.conv1.weight",
+        "parameters": 294912,
+        "scale_count": 2304,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          33.194007873535156,
+          33.14441680908203,
+          33.13115692138672,
+          33.12870407104492,
+          33.12870407104492
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00011233420082135126,
+        "mse_after_scale_rounding": 0.00011233421537326649,
+        "relative_weight_l2_error": 0.49201568961143494,
+        "zero_codes": 155496,
+        "positive_codes": 68764,
+        "negative_codes": 70652
+      },
+      {
+        "tensor": "layer3.0.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          34.63569641113281,
+          34.59858703613281,
+          34.59565734863281,
+          34.59561538696289,
+          34.595611572265625,
+          34.595611572265625
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 5.865412822458893e-05,
+        "mse_after_scale_rounding": 5.865413913852535e-05,
+        "relative_weight_l2_error": 0.4849271774291992,
+        "zero_codes": 302231,
+        "positive_codes": 143675,
+        "negative_codes": 143918
+      },
+      {
+        "tensor": "layer3.0.downsample.0.weight",
+        "parameters": 32768,
+        "scale_count": 256,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          5.627159595489502,
+          5.564059257507324,
+          5.521984100341797,
+          5.486790657043457,
+          5.486790657043457
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 0.00016744356253184378,
+        "mse_after_scale_rounding": 0.00016744359163567424,
+        "relative_weight_l2_error": 0.5487390160560608,
+        "zero_codes": 18816,
+        "positive_codes": 7004,
+        "negative_codes": 6948
+      },
+      {
+        "tensor": "layer3.1.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.619543075561523,
+          12.603229522705078,
+          12.59725570678711,
+          12.597254753112793,
+          12.597254753112793
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.135765134880785e-05,
+        "mse_after_scale_rounding": 2.135765134880785e-05,
+        "relative_weight_l2_error": 0.47342154383659363,
+        "zero_codes": 356210,
+        "positive_codes": 118047,
+        "negative_codes": 115567
+      },
+      {
+        "tensor": "layer3.1.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          10.842320442199707,
+          10.84066104888916,
+          10.840499877929688,
+          10.840478897094727,
+          10.84047794342041,
+          10.84047794342041
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.837917443481274e-05,
+        "mse_after_scale_rounding": 1.8379178072791547e-05,
+        "relative_weight_l2_error": 0.4485883116722107,
+        "zero_codes": 276547,
+        "positive_codes": 156969,
+        "negative_codes": 156308
+      },
+      {
+        "tensor": "layer3.2.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          10.805489540100098,
+          10.787200927734375,
+          10.783577919006348,
+          10.781505584716797,
+          10.780838012695312,
+          10.780838012695312
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.827805863285903e-05,
+        "mse_after_scale_rounding": 1.827805863285903e-05,
+        "relative_weight_l2_error": 0.482204794883728,
+        "zero_codes": 341165,
+        "positive_codes": 124089,
+        "negative_codes": 124570
+      },
+      {
+        "tensor": "layer3.2.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          8.095443725585938,
+          8.094526290893555,
+          8.094459533691406,
+          8.094454765319824,
+          8.094453811645508,
+          8.094453811645508,
+          8.094453811645508
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.372350743622519e-05,
+        "mse_after_scale_rounding": 1.3723508345719893e-05,
+        "relative_weight_l2_error": 0.46706947684288025,
+        "zero_codes": 289101,
+        "positive_codes": 150714,
+        "negative_codes": 150009
+      },
+      {
+        "tensor": "layer3.3.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          9.051995277404785,
+          8.943870544433594,
+          8.899213790893555,
+          8.880533218383789,
+          8.880133628845215,
+          8.879806518554688,
+          8.879566192626953,
+          8.879566192626953
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.5054602954478469e-05,
+        "mse_after_scale_rounding": 1.5054604773467872e-05,
+        "relative_weight_l2_error": 0.5007694363594055,
+        "zero_codes": 362098,
+        "positive_codes": 112144,
+        "negative_codes": 115582
+      },
+      {
+        "tensor": "layer3.3.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          6.533780097961426,
+          6.520414352416992,
+          6.506628036499023,
+          6.5050811767578125,
+          6.504652976989746,
+          6.503493309020996,
+          6.503493309020996
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.10261589725269e-05,
+        "mse_after_scale_rounding": 1.1026160791516304e-05,
+        "relative_weight_l2_error": 0.4816444218158722,
+        "zero_codes": 297623,
+        "positive_codes": 146403,
+        "negative_codes": 145798
+      },
+      {
+        "tensor": "layer3.4.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          10.288949966430664,
+          10.26297664642334,
+          10.25296688079834,
+          10.248466491699219,
+          10.247884750366211,
+          10.24747371673584,
+          10.24747371673584
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.7373782611684874e-05,
+        "mse_after_scale_rounding": 1.7373784430674277e-05,
+        "relative_weight_l2_error": 0.5063021779060364,
+        "zero_codes": 373970,
+        "positive_codes": 107265,
+        "negative_codes": 108589
+      },
+      {
+        "tensor": "layer3.4.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.519804000854492,
+          7.513303279876709,
+          7.5110039710998535,
+          7.510997295379639,
+          7.510997295379639
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.273430279979948e-05,
+        "mse_after_scale_rounding": 1.2734303709294181e-05,
+        "relative_weight_l2_error": 0.473501592874527,
+        "zero_codes": 294304,
+        "positive_codes": 147269,
+        "negative_codes": 148251
+      },
+      {
+        "tensor": "layer3.5.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          11.500687599182129,
+          11.488554000854492,
+          11.484146118164062,
+          11.480560302734375,
+          11.47585391998291,
+          11.47585391998291
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.9456403606454842e-05,
+        "mse_after_scale_rounding": 1.9456405425444245e-05,
+        "relative_weight_l2_error": 0.4914108216762543,
+        "zero_codes": 341223,
+        "positive_codes": 123704,
+        "negative_codes": 124897
+      },
+      {
+        "tensor": "layer3.5.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          8.999725341796875,
+          8.988381385803223,
+          8.988279342651367,
+          8.988271713256836,
+          8.98827075958252,
+          8.98827075958252
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.5238902960845735e-05,
+        "mse_after_scale_rounding": 1.5238904779835138e-05,
+        "relative_weight_l2_error": 0.4669357240200043,
+        "zero_codes": 282893,
+        "positive_codes": 153796,
+        "negative_codes": 153135
+      },
+      {
+        "tensor": "layer3.6.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.436209678649902,
+          12.413457870483398,
+          12.40787410736084,
+          12.40681266784668,
+          12.40681266784668
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1034771634731442e-05,
+        "mse_after_scale_rounding": 2.1034773453720845e-05,
+        "relative_weight_l2_error": 0.4836195707321167,
+        "zero_codes": 331175,
+        "positive_codes": 127991,
+        "negative_codes": 130658
+      },
+      {
+        "tensor": "layer3.6.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          10.136229515075684,
+          10.129944801330566,
+          10.12856674194336,
+          10.126014709472656,
+          10.126014709472656
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.7167858459288254e-05,
+        "mse_after_scale_rounding": 1.716786209726706e-05,
+        "relative_weight_l2_error": 0.4666198492050171,
+        "zero_codes": 284914,
+        "positive_codes": 153119,
+        "negative_codes": 151791
+      },
+      {
+        "tensor": "layer3.7.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          13.048663139343262,
+          13.036102294921875,
+          13.031634330749512,
+          13.03021240234375,
+          13.03021240234375
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.209169542766176e-05,
+        "mse_after_scale_rounding": 2.209169906564057e-05,
+        "relative_weight_l2_error": 0.4776824116706848,
+        "zero_codes": 322157,
+        "positive_codes": 132436,
+        "negative_codes": 135231
+      },
+      {
+        "tensor": "layer3.7.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          10.772930145263672,
+          10.771236419677734,
+          10.771123886108398,
+          10.771108627319336,
+          10.771108627319336
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.8261564036947675e-05,
+        "mse_after_scale_rounding": 1.8261567674926482e-05,
+        "relative_weight_l2_error": 0.4645540714263916,
+        "zero_codes": 282791,
+        "positive_codes": 154108,
+        "negative_codes": 152925
+      },
+      {
+        "tensor": "layer3.8.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          15.29511547088623,
+          15.272355079650879,
+          15.270018577575684,
+          15.269657135009766,
+          15.269248962402344,
+          15.269248962402344
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.588780625956133e-05,
+        "mse_after_scale_rounding": 2.5887808078550734e-05,
+        "relative_weight_l2_error": 0.48278677463531494,
+        "zero_codes": 326580,
+        "positive_codes": 131522,
+        "negative_codes": 131722
+      },
+      {
+        "tensor": "layer3.8.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          11.52980899810791,
+          11.524087905883789,
+          11.523983001708984,
+          11.523979187011719,
+          11.523979187011719
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.9537996195140295e-05,
+        "mse_after_scale_rounding": 1.9537999833119102e-05,
+        "relative_weight_l2_error": 0.47264042496681213,
+        "zero_codes": 285540,
+        "positive_codes": 153316,
+        "negative_codes": 150968
+      },
+      {
+        "tensor": "layer3.9.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          12.757991790771484,
+          12.728885650634766,
+          12.714900970458984,
+          12.711496353149414,
+          12.704708099365234,
+          12.70356559753418,
+          12.696395874023438,
+          12.696395874023438
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1525736883631907e-05,
+        "mse_after_scale_rounding": 2.152573870262131e-05,
+        "relative_weight_l2_error": 0.5044201016426086,
+        "zero_codes": 322133,
+        "positive_codes": 133636,
+        "negative_codes": 134055
+      },
+      {
+        "tensor": "layer3.9.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.612295627593994,
+          7.601156234741211,
+          7.600140571594238,
+          7.599318504333496,
+          7.599318504333496,
+          7.599318504333496
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.288404473598348e-05,
+        "mse_after_scale_rounding": 1.2884045645478182e-05,
+        "relative_weight_l2_error": 0.4836237132549286,
+        "zero_codes": 289873,
+        "positive_codes": 149790,
+        "negative_codes": 150161
+      },
+      {
+        "tensor": "layer3.10.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          12.596214294433594,
+          12.352458953857422,
+          12.251455307006836,
+          12.176027297973633,
+          12.157953262329102,
+          12.147908210754395,
+          12.140259742736816,
+          12.140259742736816
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.0582850993378088e-05,
+        "mse_after_scale_rounding": 2.058285281236749e-05,
+        "relative_weight_l2_error": 0.5374054312705994,
+        "zero_codes": 384546,
+        "positive_codes": 103167,
+        "negative_codes": 102111
+      },
+      {
+        "tensor": "layer3.10.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          6.677319526672363,
+          6.673766136169434,
+          6.671785354614258,
+          6.671782493591309,
+          6.671782493591309
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.1311480193398893e-05,
+        "mse_after_scale_rounding": 1.1311482012388296e-05,
+        "relative_weight_l2_error": 0.5221236944198608,
+        "zero_codes": 333915,
+        "positive_codes": 126810,
+        "negative_codes": 129099
+      },
+      {
+        "tensor": "layer3.11.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 8,
+        "sse_trace": [
+          10.881576538085938,
+          10.731782913208008,
+          10.669511795043945,
+          10.648988723754883,
+          10.632196426391602,
+          10.624504089355469,
+          10.619385719299316,
+          10.615586280822754,
+          10.615586280822754
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.799788878997788e-05,
+        "mse_after_scale_rounding": 1.7997890608967282e-05,
+        "relative_weight_l2_error": 0.5435149669647217,
+        "zero_codes": 423127,
+        "positive_codes": 83590,
+        "negative_codes": 83107
+      },
+      {
+        "tensor": "layer3.11.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          5.787047863006592,
+          5.7750654220581055,
+          5.773516654968262,
+          5.772188663482666,
+          5.772188186645508,
+          5.772188186645508
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 9.786289410840254e-06,
+        "mse_after_scale_rounding": 9.786289410840254e-06,
+        "relative_weight_l2_error": 0.5192124843597412,
+        "zero_codes": 326265,
+        "positive_codes": 131888,
+        "negative_codes": 131671
+      },
+      {
+        "tensor": "layer3.12.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          12.959512710571289,
+          12.92663288116455,
+          12.905572891235352,
+          12.883965492248535,
+          12.873602867126465,
+          12.873167037963867,
+          12.871888160705566,
+          12.871888160705566
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1823268980369903e-05,
+        "mse_after_scale_rounding": 2.182327261834871e-05,
+        "relative_weight_l2_error": 0.5277502536773682,
+        "zero_codes": 390891,
+        "positive_codes": 99722,
+        "negative_codes": 99211
+      },
+      {
+        "tensor": "layer3.12.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.088469505310059,
+          7.087703704833984,
+          7.087625503540039,
+          7.087618827819824,
+          7.087618827819824
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.2016497748845723e-05,
+        "mse_after_scale_rounding": 1.2016498658340424e-05,
+        "relative_weight_l2_error": 0.48523077368736267,
+        "zero_codes": 283819,
+        "positive_codes": 153250,
+        "negative_codes": 152755
+      },
+      {
+        "tensor": "layer3.13.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          14.989554405212402,
+          14.975337028503418,
+          14.959800720214844,
+          14.958819389343262,
+          14.958817481994629,
+          14.958817481994629
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.536149440857116e-05,
+        "mse_after_scale_rounding": 2.5361496227560565e-05,
+        "relative_weight_l2_error": 0.4795125126838684,
+        "zero_codes": 301678,
+        "positive_codes": 144697,
+        "negative_codes": 143449
+      },
+      {
+        "tensor": "layer3.13.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          9.89942741394043,
+          9.896171569824219,
+          9.896020889282227,
+          9.896011352539062,
+          9.896010398864746,
+          9.896010398864746,
+          9.896010398864746
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.6777903510956094e-05,
+        "mse_after_scale_rounding": 1.6777905329945497e-05,
+        "relative_weight_l2_error": 0.46160587668418884,
+        "zero_codes": 280834,
+        "positive_codes": 153183,
+        "negative_codes": 155807
+      },
+      {
+        "tensor": "layer3.14.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          16.774869918823242,
+          16.769899368286133,
+          16.766313552856445,
+          16.766300201416016,
+          16.766300201416016
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.842593858076725e-05,
+        "mse_after_scale_rounding": 2.8425940399756655e-05,
+        "relative_weight_l2_error": 0.4836106598377228,
+        "zero_codes": 312678,
+        "positive_codes": 139722,
+        "negative_codes": 137424
+      },
+      {
+        "tensor": "layer3.14.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          10.850152015686035,
+          10.848323822021484,
+          10.847667694091797,
+          10.847644805908203,
+          10.847644805908203
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.8391325284028426e-05,
+        "mse_after_scale_rounding": 1.8391328922007233e-05,
+        "relative_weight_l2_error": 0.45187658071517944,
+        "zero_codes": 277242,
+        "positive_codes": 157965,
+        "negative_codes": 154617
+      },
+      {
+        "tensor": "layer3.15.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          16.667064666748047,
+          16.66500473022461,
+          16.66485023498535,
+          16.664840698242188,
+          16.664840698242188
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.8253920390852727e-05,
+        "mse_after_scale_rounding": 2.8253924028831534e-05,
+        "relative_weight_l2_error": 0.48071354627609253,
+        "zero_codes": 304007,
+        "positive_codes": 143138,
+        "negative_codes": 142679
+      },
+      {
+        "tensor": "layer3.15.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          10.331768035888672,
+          10.33024787902832,
+          10.330114364624023,
+          10.330101013183594,
+          10.330101013183594
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.7513870261609554e-05,
+        "mse_after_scale_rounding": 1.7513872080598958e-05,
+        "relative_weight_l2_error": 0.4520144462585449,
+        "zero_codes": 278609,
+        "positive_codes": 154974,
+        "negative_codes": 156241
+      },
+      {
+        "tensor": "layer3.16.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          16.45467758178711,
+          16.44438934326172,
+          16.441465377807617,
+          16.439796447753906,
+          16.439796447753906
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.7872376449522562e-05,
+        "mse_after_scale_rounding": 2.7872376449522562e-05,
+        "relative_weight_l2_error": 0.4978305399417877,
+        "zero_codes": 311899,
+        "positive_codes": 140646,
+        "negative_codes": 137279
+      },
+      {
+        "tensor": "layer3.16.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          9.522300720214844,
+          9.520742416381836,
+          9.520655632019043,
+          9.520650863647461,
+          9.520648956298828,
+          9.520648956298828
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.6141508240252733e-05,
+        "mse_after_scale_rounding": 1.614151187823154e-05,
+        "relative_weight_l2_error": 0.47807636857032776,
+        "zero_codes": 287931,
+        "positive_codes": 150786,
+        "negative_codes": 151107
+      },
+      {
+        "tensor": "layer3.17.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          17.261959075927734,
+          17.25505828857422,
+          17.248172760009766,
+          17.243932723999023,
+          17.24393081665039,
+          17.24393081665039,
+          17.24393081665039,
+          17.24393081665039
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.923572355939541e-05,
+        "mse_after_scale_rounding": 2.923572355939541e-05,
+        "relative_weight_l2_error": 0.48493632674217224,
+        "zero_codes": 306490,
+        "positive_codes": 141147,
+        "negative_codes": 142187
+      },
+      {
+        "tensor": "layer3.17.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          9.985359191894531,
+          9.970571517944336,
+          9.97044563293457,
+          9.970428466796875,
+          9.970426559448242,
+          9.970426559448242
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.6904070434975438e-05,
+        "mse_after_scale_rounding": 1.6904074072954245e-05,
+        "relative_weight_l2_error": 0.45535269379615784,
+        "zero_codes": 281089,
+        "positive_codes": 154002,
+        "negative_codes": 154733
+      },
+      {
+        "tensor": "layer3.18.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          14.109823226928711,
+          14.08236026763916,
+          14.081732749938965,
+          14.080728530883789,
+          14.080728530883789
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.3872762540122494e-05,
+        "mse_after_scale_rounding": 2.38727661781013e-05,
+        "relative_weight_l2_error": 0.4915350079536438,
+        "zero_codes": 303399,
+        "positive_codes": 143882,
+        "negative_codes": 142543
+      },
+      {
+        "tensor": "layer3.18.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.948890686035156,
+          7.943848133087158,
+          7.943161964416504,
+          7.943150520324707,
+          7.943149566650391,
+          7.943149566650391
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.3466982636600733e-05,
+        "mse_after_scale_rounding": 1.3466985365084838e-05,
+        "relative_weight_l2_error": 0.48874402046203613,
+        "zero_codes": 288528,
+        "positive_codes": 150582,
+        "negative_codes": 150714
+      },
+      {
+        "tensor": "layer3.19.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          14.122296333312988,
+          14.106364250183105,
+          14.101364135742188,
+          14.101348876953125,
+          14.10134506225586,
+          14.10134506225586
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.390771624050103e-05,
+        "mse_after_scale_rounding": 2.390771987847984e-05,
+        "relative_weight_l2_error": 0.46097978949546814,
+        "zero_codes": 287962,
+        "positive_codes": 150097,
+        "negative_codes": 151765
+      },
+      {
+        "tensor": "layer3.19.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          9.35895824432373,
+          9.346613883972168,
+          9.34649658203125,
+          9.34648323059082,
+          9.346481323242188,
+          9.346481323242188
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.5846220776438713e-05,
+        "mse_after_scale_rounding": 1.584622441441752e-05,
+        "relative_weight_l2_error": 0.4479488730430603,
+        "zero_codes": 277878,
+        "positive_codes": 156460,
+        "negative_codes": 155486
+      },
+      {
+        "tensor": "layer3.20.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          13.705619812011719,
+          13.689842224121094,
+          13.674751281738281,
+          13.67473316192627,
+          13.674732208251953,
+          13.674732208251953
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.3184427845990285e-05,
+        "mse_after_scale_rounding": 2.3184431483969092e-05,
+        "relative_weight_l2_error": 0.46037232875823975,
+        "zero_codes": 290726,
+        "positive_codes": 149026,
+        "negative_codes": 150072
+      },
+      {
+        "tensor": "layer3.20.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          9.429006576538086,
+          9.401224136352539,
+          9.398916244506836,
+          9.39889907836914,
+          9.39889907836914
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.5935091141727753e-05,
+        "mse_after_scale_rounding": 1.593509477970656e-05,
+        "relative_weight_l2_error": 0.4493199586868286,
+        "zero_codes": 279742,
+        "positive_codes": 155619,
+        "negative_codes": 154463
+      },
+      {
+        "tensor": "layer3.21.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          12.969535827636719,
+          12.916110038757324,
+          12.908878326416016,
+          12.908863067626953,
+          12.908863067626953,
+          12.908863067626953
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1885958631173708e-05,
+        "mse_after_scale_rounding": 2.188596045016311e-05,
+        "relative_weight_l2_error": 0.4617476761341095,
+        "zero_codes": 292660,
+        "positive_codes": 148135,
+        "negative_codes": 149029
+      },
+      {
+        "tensor": "layer3.21.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.831375122070312,
+          8.80174446105957,
+          8.799432754516602,
+          8.79836368560791,
+          8.79836368560791
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.4916930922481697e-05,
+        "mse_after_scale_rounding": 1.49169327414711e-05,
+        "relative_weight_l2_error": 0.44975364208221436,
+        "zero_codes": 283986,
+        "positive_codes": 152252,
+        "negative_codes": 153586
+      },
+      {
+        "tensor": "layer3.22.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          11.927183151245117,
+          11.924724578857422,
+          11.924308776855469,
+          11.92392349243164,
+          11.92392349243164,
+          11.92392349243164
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.02160699700471e-05,
+        "mse_after_scale_rounding": 2.0216071789036505e-05,
+        "relative_weight_l2_error": 0.45691338181495667,
+        "zero_codes": 289261,
+        "positive_codes": 150873,
+        "negative_codes": 149690
+      },
+      {
+        "tensor": "layer3.22.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.576101303100586,
+          7.569920539855957,
+          7.567261695861816,
+          7.567256450653076,
+          7.567255973815918,
+          7.567255973815918
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.2829685147153214e-05,
+        "mse_after_scale_rounding": 1.2829686966142617e-05,
+        "relative_weight_l2_error": 0.4570325016975403,
+        "zero_codes": 295467,
+        "positive_codes": 147315,
+        "negative_codes": 147042
+      },
+      {
+        "tensor": "layer3.23.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          12.932388305664062,
+          12.919240951538086,
+          12.912818908691406,
+          12.906234741210938,
+          12.906234741210938
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.188150210713502e-05,
+        "mse_after_scale_rounding": 2.1881505745113827e-05,
+        "relative_weight_l2_error": 0.45561107993125916,
+        "zero_codes": 290215,
+        "positive_codes": 149768,
+        "negative_codes": 149841
+      },
+      {
+        "tensor": "layer3.23.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          9.156503677368164,
+          9.154956817626953,
+          9.15481948852539,
+          9.154802322387695,
+          9.154800415039062,
+          9.154800415039062
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.5521241948590614e-05,
+        "mse_after_scale_rounding": 1.5521243767580017e-05,
+        "relative_weight_l2_error": 0.4533226490020752,
+        "zero_codes": 282669,
+        "positive_codes": 152839,
+        "negative_codes": 154316
+      },
+      {
+        "tensor": "layer3.24.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          12.444557189941406,
+          12.44300651550293,
+          12.442854881286621,
+          12.442839622497559,
+          12.442838668823242,
+          12.442838668823242
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1095849660923705e-05,
+        "mse_after_scale_rounding": 2.1095851479913108e-05,
+        "relative_weight_l2_error": 0.4642831087112427,
+        "zero_codes": 296809,
+        "positive_codes": 147021,
+        "negative_codes": 145994
+      },
+      {
+        "tensor": "layer3.24.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          8.033304214477539,
+          8.032299041748047,
+          8.032209396362305,
+          8.032205581665039,
+          8.032201766967773,
+          8.032201766967773
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.3617963304568548e-05,
+        "mse_after_scale_rounding": 1.3617965123557951e-05,
+        "relative_weight_l2_error": 0.4482334554195404,
+        "zero_codes": 292395,
+        "positive_codes": 147819,
+        "negative_codes": 149610
+      },
+      {
+        "tensor": "layer3.25.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          12.4605712890625,
+          12.45890998840332,
+          12.458786010742188,
+          12.45877742767334,
+          12.458775520324707,
+          12.458775520324707
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.1122870748513378e-05,
+        "mse_after_scale_rounding": 2.1122872567502782e-05,
+        "relative_weight_l2_error": 0.45630550384521484,
+        "zero_codes": 292681,
+        "positive_codes": 148907,
+        "negative_codes": 148236
+      },
+      {
+        "tensor": "layer3.25.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.15431022644043,
+          8.152130126953125,
+          8.152030944824219,
+          8.152015686035156,
+          8.152015686035156
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.3821098946209531e-05,
+        "mse_after_scale_rounding": 1.3821100765198935e-05,
+        "relative_weight_l2_error": 0.44823798537254333,
+        "zero_codes": 287139,
+        "positive_codes": 152247,
+        "negative_codes": 150438
+      },
+      {
+        "tensor": "layer3.26.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          13.19151496887207,
+          13.189739227294922,
+          13.189577102661133,
+          13.189558029174805,
+          13.189558029174805
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.2361853552865796e-05,
+        "mse_after_scale_rounding": 2.2361857190844603e-05,
+        "relative_weight_l2_error": 0.45807918906211853,
+        "zero_codes": 289290,
+        "positive_codes": 150588,
+        "negative_codes": 149946
+      },
+      {
+        "tensor": "layer3.26.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.123123168945312,
+          8.113133430480957,
+          8.11279010772705,
+          8.112335205078125,
+          8.112335205078125
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.3753823623119388e-05,
+        "mse_after_scale_rounding": 1.3753827261098195e-05,
+        "relative_weight_l2_error": 0.4523994028568268,
+        "zero_codes": 292769,
+        "positive_codes": 148659,
+        "negative_codes": 148396
+      },
+      {
+        "tensor": "layer3.27.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          13.061433792114258,
+          13.059703826904297,
+          13.059535026550293,
+          13.059525489807129,
+          13.059525489807129
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.214139385614544e-05,
+        "mse_after_scale_rounding": 2.214139749412425e-05,
+        "relative_weight_l2_error": 0.46247103810310364,
+        "zero_codes": 294577,
+        "positive_codes": 147478,
+        "negative_codes": 147769
+      },
+      {
+        "tensor": "layer3.27.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          7.521888732910156,
+          7.519844055175781,
+          7.517778396606445,
+          7.515488147735596,
+          7.5154876708984375,
+          7.5154876708984375
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.274191617994802e-05,
+        "mse_after_scale_rounding": 1.2741917089442722e-05,
+        "relative_weight_l2_error": 0.45074817538261414,
+        "zero_codes": 287724,
+        "positive_codes": 150080,
+        "negative_codes": 152020
+      },
+      {
+        "tensor": "layer3.28.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          11.903327941894531,
+          11.901576042175293,
+          11.901433944702148,
+          11.901422500610352,
+          11.901420593261719,
+          11.901420593261719
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.017791848629713e-05,
+        "mse_after_scale_rounding": 2.0177922124275938e-05,
+        "relative_weight_l2_error": 0.4562673568725586,
+        "zero_codes": 289169,
+        "positive_codes": 150192,
+        "negative_codes": 150463
+      },
+      {
+        "tensor": "layer3.28.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          7.3213958740234375,
+          7.318373203277588,
+          7.317216873168945,
+          7.317214012145996,
+          7.317214012145996
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.240575875272043e-05,
+        "mse_after_scale_rounding": 1.2405759662215132e-05,
+        "relative_weight_l2_error": 0.4494509696960449,
+        "zero_codes": 302030,
+        "positive_codes": 143727,
+        "negative_codes": 144067
+      },
+      {
+        "tensor": "layer3.29.conv1.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          16.81756591796875,
+          16.813770294189453,
+          16.81354522705078,
+          16.813520431518555,
+          16.813518524169922,
+          16.813518524169922
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 2.8505992304417305e-05,
+        "mse_after_scale_rounding": 2.850599958037492e-05,
+        "relative_weight_l2_error": 0.4611576497554779,
+        "zero_codes": 292076,
+        "positive_codes": 148112,
+        "negative_codes": 149636
+      },
+      {
+        "tensor": "layer3.29.conv2.weight",
+        "parameters": 589824,
+        "scale_count": 4608,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.14726734161377,
+          8.14616584777832,
+          8.146060943603516,
+          8.146048545837402,
+          8.146048545837402
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.381098172714701e-05,
+        "mse_after_scale_rounding": 1.3810983546136413e-05,
+        "relative_weight_l2_error": 0.45797300338745117,
+        "zero_codes": 283620,
+        "positive_codes": 153447,
+        "negative_codes": 152757
+      },
+      {
+        "tensor": "layer4.0.conv1.weight",
+        "parameters": 1179648,
+        "scale_count": 9216,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          46.743717193603516,
+          46.70521926879883,
+          46.700294494628906,
+          46.69835662841797,
+          46.69377136230469,
+          46.69377136230469
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 3.9582799217896536e-05,
+        "mse_after_scale_rounding": 3.958280649385415e-05,
+        "relative_weight_l2_error": 0.48217710852622986,
+        "zero_codes": 602655,
+        "positive_codes": 289351,
+        "negative_codes": 287642
+      },
+      {
+        "tensor": "layer4.0.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          38.582313537597656,
+          38.574928283691406,
+          38.57439422607422,
+          38.574363708496094,
+          38.57435607910156,
+          38.57435607910156
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.634994441701565e-05,
+        "mse_after_scale_rounding": 1.6349946236005053e-05,
+        "relative_weight_l2_error": 0.4508277475833893,
+        "zero_codes": 1124140,
+        "positive_codes": 617459,
+        "negative_codes": 617697
+      },
+      {
+        "tensor": "layer4.0.downsample.0.weight",
+        "parameters": 131072,
+        "scale_count": 1024,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 4,
+        "sse_trace": [
+          8.448135375976562,
+          8.416202545166016,
+          8.410421371459961,
+          8.410421371459961,
+          8.410421371459961
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 6.416642281692475e-05,
+        "mse_after_scale_rounding": 6.416642281692475e-05,
+        "relative_weight_l2_error": 0.514664888381958,
+        "zero_codes": 71110,
+        "positive_codes": 30182,
+        "negative_codes": 29780
+      },
+      {
+        "tensor": "layer4.1.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          34.988365173339844,
+          34.95509719848633,
+          34.938392639160156,
+          34.93370819091797,
+          34.932334899902344,
+          34.93223571777344,
+          34.93223571777344
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.4806211765971966e-05,
+        "mse_after_scale_rounding": 1.4806214494456071e-05,
+        "relative_weight_l2_error": 0.5097949504852295,
+        "zero_codes": 1547774,
+        "positive_codes": 403740,
+        "negative_codes": 407782
+      },
+      {
+        "tensor": "layer4.1.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 5,
+        "sse_trace": [
+          23.114524841308594,
+          23.110078811645508,
+          23.109766006469727,
+          23.109745025634766,
+          23.109743118286133,
+          23.109743118286133
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 9.795186088012997e-06,
+        "mse_after_scale_rounding": 9.7951879070024e-06,
+        "relative_weight_l2_error": 0.45031288266181946,
+        "zero_codes": 1156982,
+        "positive_codes": 602360,
+        "negative_codes": 599954
+      },
+      {
+        "tensor": "layer4.2.conv1.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 7,
+        "sse_trace": [
+          39.60929870605469,
+          39.59281921386719,
+          39.58563232421875,
+          39.58342742919922,
+          39.58047866821289,
+          39.57990646362305,
+          39.579647064208984,
+          39.579647064208984
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.6776040865806863e-05,
+        "mse_after_scale_rounding": 1.6776042684796266e-05,
+        "relative_weight_l2_error": 0.5181655883789062,
+        "zero_codes": 1520098,
+        "positive_codes": 416591,
+        "negative_codes": 422607
+      },
+      {
+        "tensor": "layer4.2.conv2.weight",
+        "parameters": 2359296,
+        "scale_count": 18432,
+        "search_steps": 48,
+        "threshold_factors": [
+          0,
+          2.5
+        ],
+        "iterations": 6,
+        "sse_trace": [
+          26.64864730834961,
+          26.645248413085938,
+          26.644954681396484,
+          26.64493751525879,
+          26.644935607910156,
+          26.644935607910156,
+          26.644935607910156
+        ],
+        "method": "alternating",
+        "mse_before_scale_rounding": 1.129359588958323e-05,
+        "mse_after_scale_rounding": 1.1293598618067335e-05,
+        "relative_weight_l2_error": 0.4410007894039154,
+        "zero_codes": 1194422,
+        "positive_codes": 582268,
+        "negative_codes": 582606
+      }
+    ],
+    "inference": "Unpack to FP32; ordinary PyTorch Conv2d/Linear. No native ternary arithmetic or speedup claim."
+  },
+  "artifact_directory": "checkpoints\\matrix_20260930T232539_5d1d6e09_alternating_g128_edges",
+  "load_unpack_and_transfer_seconds": 0.9621854000724852,
+  "actual_artifact_directory_bytes": 37452933,
+  "actual_artifact_bits_per_parameter": 4.598543928923988,
+  "success_target": "not_met"
+}

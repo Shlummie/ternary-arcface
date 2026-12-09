@@ -1,0 +1,1868 @@
+{
+  "kind": "calibration_download",
+  "run_id": "calibration_download_20261001T014455_85af71f7",
+  "status": "downloaded",
+  "results": [],
+  "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+  "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+  "seed": 20260930,
+  "container_size_bytes": 2787480599,
+  "compressed_training_bytes": 2409657745,
+  "output": "data\\casia_calibration_128_64",
+  "manifest": {
+    "dataset_name": "CASIA-WebFace aligned training records, independent calibration sample",
+    "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+    "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+    "train_count": 128,
+    "heldout_count": 64,
+    "seed": 20260930,
+    "selection": {
+      "seed": 20260930,
+      "method": "Seeded uniform image-record candidate sample from the complete training index, with deterministic unique-identity/content filtering and fixed rank split",
+      "image_record_candidates": 490623,
+      "candidate_pool": 576,
+      "no_benchmark_accuracy_selection": true
+    },
+    "images": [
+      {
+        "file": "train\\record_0121349.jpg",
+        "rank": 0,
+        "record_key": 121349,
+        "record_offset": 664238008,
+        "label": 1626,
+        "encoded_sha256": "31a325b77ef59c000024b0bd0f133f3c0682a2ce7a08c6e6976b40ad865f2975",
+        "rgb_sha256": "79def5150d967f69cb88dec3d54ef16ad3890121e39b204ef746c45e2da6a5b7"
+      },
+      {
+        "file": "train\\record_0020843.jpg",
+        "rank": 1,
+        "record_key": 20843,
+        "record_offset": 113726628,
+        "label": 169,
+        "encoded_sha256": "93304fa25e2f4ffdc8e9f74d20e68532c7bdf6571ec7f2710e76c59c6a2ad44b",
+        "rgb_sha256": "26a433ef2eaacd9a3148a0adb36f4b9ca63806e190b4cf56296e35a918351676"
+      },
+      {
+        "file": "train\\record_0102820.jpg",
+        "rank": 2,
+        "record_key": 102820,
+        "record_offset": 561565144,
+        "label": 1247,
+        "encoded_sha256": "686ae3a5bcdf2da284271ad5bf14a6ee7dc949423d8c4e5134e457379359943c",
+        "rgb_sha256": "67ea8dddd4cd9c2ec7d7e9eb565f74174a596f8621b7b959373d361d15b10aa5"
+      },
+      {
+        "file": "train\\record_0189874.jpg",
+        "rank": 3,
+        "record_key": 189874,
+        "record_offset": 1043141772,
+        "label": 3024,
+        "encoded_sha256": "d2f9d3b9c7294ed1cacfa0a806feb7d4ad02acba698bfa5adf7298f2eecc323f",
+        "rgb_sha256": "4ac968360d5fa205b678dbcd9ebf1cd9d70b54702605b6a784f9aad8c0e2450a"
+      },
+      {
+        "file": "train\\record_0281805.jpg",
+        "rank": 4,
+        "record_key": 281805,
+        "record_offset": 1552145368,
+        "label": 5031,
+        "encoded_sha256": "56d169fb1257ca987eb4fea282f7aac0a635170c500a350399ac88189ef69d6d",
+        "rgb_sha256": "a92da8d0768b42412262e7d55fee154c3deb67d44c3f5719a8947a22cc235366"
+      },
+      {
+        "file": "train\\record_0460470.jpg",
+        "rank": 5,
+        "record_key": 460470,
+        "record_offset": 2554806696,
+        "label": 9553,
+        "encoded_sha256": "7bf5fd99ab73461f0289f3206a78597931219d1d2048c6d875aa33a7e24e1ee2",
+        "rgb_sha256": "6a9ddad1616b7eebb45d883a728109b6db1e5e52cea6690c54f4891742cc7624"
+      },
+      {
+        "file": "train\\record_0020413.jpg",
+        "rank": 6,
+        "record_key": 20413,
+        "record_offset": 111482428,
+        "label": 165,
+        "encoded_sha256": "e050c39d04a9b96ad203126d86e85f8432df0b17ec8c272bd08dc13784f359ed",
+        "rgb_sha256": "e9210ee1397898b8bf1abfec03554bee2d8bd88ecc7465e7ceaccf40af197c8c"
+      },
+      {
+        "file": "train\\record_0339578.jpg",
+        "rank": 7,
+        "record_key": 339578,
+        "record_offset": 1874919860,
+        "label": 6301,
+        "encoded_sha256": "a50866dc6d298fdac8218c9d7860b75bbd127404b1483052a481eeabdfa6dea8",
+        "rgb_sha256": "865380472546a6b4ceac1ce65fa9113ba1cfb80b843d946ab21c6dd887d6b469"
+      },
+      {
+        "file": "train\\record_0035145.jpg",
+        "rank": 8,
+        "record_key": 35145,
+        "record_offset": 191590332,
+        "label": 308,
+        "encoded_sha256": "d13f5748c3e936e34f50cf1ef67a3bf741c7fdae3d1d62c16dda2681c3b49234",
+        "rgb_sha256": "1e2cbe9db1318043681b238962284b9794c0713ae92a47d1d8c9ed51810caeac"
+      },
+      {
+        "file": "train\\record_0231915.jpg",
+        "rank": 9,
+        "record_key": 231915,
+        "record_offset": 1276099220,
+        "label": 3954,
+        "encoded_sha256": "f53ae8f2da4ea0280b7f864b30568887528474eda6dc8876c5775e22a2f94351",
+        "rgb_sha256": "e0869909c501dfbde3f9b72ba60f8387c12a892643e33e029b4ce489ef2d3a58"
+      },
+      {
+        "file": "train\\record_0259056.jpg",
+        "rank": 10,
+        "record_key": 259056,
+        "record_offset": 1426544728,
+        "label": 4499,
+        "encoded_sha256": "b2054d46f2c84c7c8edc1217c8b192cfd80bf9d3a6ec4e75e38660519ddcd84d",
+        "rgb_sha256": "d34e42aeb20d6c9a7aa7aa3f50878185a0cd1e4394ecd2346a674c9bb1efc0af"
+      },
+      {
+        "file": "train\\record_0021919.jpg",
+        "rank": 11,
+        "record_key": 21919,
+        "record_offset": 119711208,
+        "label": 176,
+        "encoded_sha256": "cf62dbf8fdfcffc56c579616c9536c6d4c86c5168c4a4df98589821edcf82f47",
+        "rgb_sha256": "d57357d3c28c0d2e4a5f8ade748767450e1f3fbce652df5b413c24278dcc1af3"
+      },
+      {
+        "file": "train\\record_0419887.jpg",
+        "rank": 12,
+        "record_key": 419887,
+        "record_offset": 2325799116,
+        "label": 8378,
+        "encoded_sha256": "989ad67764f0b7265df4b3915aa1cce1f8a61da0764d89b000838cb3f980ddf2",
+        "rgb_sha256": "653b076d0a52102cf7e516859c34a0a9eaa95af593af32b084729a33ec015f57"
+      },
+      {
+        "file": "train\\record_0404661.jpg",
+        "rank": 13,
+        "record_key": 404661,
+        "record_offset": 2239598492,
+        "label": 7945,
+        "encoded_sha256": "e055f69116640e6264c836a8f59962fa1a78621415950e8278a27de36f6dd73a",
+        "rgb_sha256": "fe75045a9f4089cd5763c96ff239ee96f436a346e4c7be5171cd67df8528ad61"
+      },
+      {
+        "file": "train\\record_0086617.jpg",
+        "rank": 14,
+        "record_key": 86617,
+        "record_offset": 472945852,
+        "label": 1047,
+        "encoded_sha256": "797289780edeb52ae6c51da86dfe4a5750c480781041f58d99c9b6926e4358ee",
+        "rgb_sha256": "4bd764a24109e779273259b9838db2aaa7ecc8d9b457db471572f5f14c9618c9"
+      },
+      {
+        "file": "train\\record_0043223.jpg",
+        "rank": 15,
+        "record_key": 43223,
+        "record_offset": 235716388,
+        "label": 421,
+        "encoded_sha256": "af10349b0bf53f4c3198bb9a0a5fb68b5ef06eb96e67a6d2be1460e70493c38a",
+        "rgb_sha256": "28b376e9f999115dac099fd77f1bbd1cc99d3e304abee0a0a4c19b3ea0ffd96c"
+      },
+      {
+        "file": "train\\record_0200425.jpg",
+        "rank": 16,
+        "record_key": 200425,
+        "record_offset": 1101912884,
+        "label": 3269,
+        "encoded_sha256": "c84f4a968aacb60de4a9460fc265773d7adc59e92ccd302ea5b0b279f801436e",
+        "rgb_sha256": "bff6ed1ca5ea779b2a71d7ef48178476ca4b2de32370c90d378e8dab08f62a4c"
+      },
+      {
+        "file": "train\\record_0252715.jpg",
+        "rank": 17,
+        "record_key": 252715,
+        "record_offset": 1391325004,
+        "label": 4372,
+        "encoded_sha256": "92f82277f31326a2dee82d1532aa27b9bb4a8b11991b25e5dfa77698d0beb860",
+        "rgb_sha256": "0a8229c35fed1af8ec94be31d45a87b42dad9cc73822fd07aca1c8c8e00733f5"
+      },
+      {
+        "file": "train\\record_0410651.jpg",
+        "rank": 18,
+        "record_key": 410651,
+        "record_offset": 2273531924,
+        "label": 8098,
+        "encoded_sha256": "baabb9c5f58dd4eed142f315d5a1ce3c64496227aa863f92229074cc7ed1ba7a",
+        "rgb_sha256": "4686d149d32fd5f60df0f31792ee9b4be729dbe47beb114f657d65de90dae3c3"
+      },
+      {
+        "file": "train\\record_0380455.jpg",
+        "rank": 19,
+        "record_key": 380455,
+        "record_offset": 2104275016,
+        "label": 7269,
+        "encoded_sha256": "f08cd58cbb60a4264608d5070eaab0177a214dc25a86b7b88f5eb3bedda5dfad",
+        "rgb_sha256": "7071fc59e22168e6c025b2ba7718639d52af7cd6d95d06edf37b53d5d9d0c45f"
+      },
+      {
+        "file": "train\\record_0003041.jpg",
+        "rank": 20,
+        "record_key": 3041,
+        "record_offset": 16407408,
+        "label": 21,
+        "encoded_sha256": "5d09f9b806fce3e1105cdd894ca676f1c4f5a01761ebfb067eb33a6d98cedaeb",
+        "rgb_sha256": "fd3e6a252afd8c66f7d237fa37a847114fe17349c9ec14c85e65e0e6097f8674"
+      },
+      {
+        "file": "train\\record_0201917.jpg",
+        "rank": 21,
+        "record_key": 201917,
+        "record_offset": 1110067804,
+        "label": 3302,
+        "encoded_sha256": "6f5e6df98c1ffe07fa1f210f73a9ce59b9788aa6723ca2889febf68cc5874317",
+        "rgb_sha256": "96dbfa2a8285519497817e2c1748b81cab38c4e65e593f84cceae6c7c7d9fabb"
+      },
+      {
+        "file": "train\\record_0300690.jpg",
+        "rank": 22,
+        "record_key": 300690,
+        "record_offset": 1657615824,
+        "label": 5446,
+        "encoded_sha256": "03dae748b5b61f0b688d0440eb8e754bc210e66a93bd28bfd5213e9289fad39e",
+        "rgb_sha256": "0a0ff8a203f1b118e438567a6c2a569234b70a786c695db19ec3427bf352087e"
+      },
+      {
+        "file": "train\\record_0031996.jpg",
+        "rank": 23,
+        "record_key": 31996,
+        "record_offset": 174319740,
+        "label": 266,
+        "encoded_sha256": "4022f91bac30a152946101a9903cc35d41545ebc357ce95edb4a371539becb14",
+        "rgb_sha256": "d83dadbe1b69e5fde749b7f4341014ff032b597a90eda4bfb2441d9f67685baa"
+      },
+      {
+        "file": "train\\record_0350796.jpg",
+        "rank": 24,
+        "record_key": 350796,
+        "record_offset": 1937326600,
+        "label": 6548,
+        "encoded_sha256": "c51232c954608d88d750fbaaa7ae61c401f03faa18ac569dac5146a77aa44382",
+        "rgb_sha256": "0443f888552d170e45d5b7d1118b766895584435821e6a2976fd07b20e2edb12"
+      },
+      {
+        "file": "train\\record_0028480.jpg",
+        "rank": 25,
+        "record_key": 28480,
+        "record_offset": 155579204,
+        "label": 237,
+        "encoded_sha256": "5b36caac05a3db26fce80ac3bbe3c66e05c629fb5d4ad4b99a14e5d31da1ae11",
+        "rgb_sha256": "38b83a4b8309644f74dfd12bfba3de0a92f3182a634698e4a2c9053d08a05d06"
+      },
+      {
+        "file": "train\\record_0148490.jpg",
+        "rank": 26,
+        "record_key": 148490,
+        "record_offset": 814274856,
+        "label": 2188,
+        "encoded_sha256": "e6302e34d817e563c1346603dbe081279ff6d4eea4874ddce01c003d86af6e07",
+        "rgb_sha256": "ac6914b1e97e6d6bfea91df31acf45643f3d2d471fc8b276df227c91c24028ec"
+      },
+      {
+        "file": "train\\record_0001129.jpg",
+        "rank": 27,
+        "record_key": 1129,
+        "record_offset": 6014296,
+        "label": 8,
+        "encoded_sha256": "a301d13171f85e03a9859ff25c44e4161046edd4a26637f114f833e66db6298f",
+        "rgb_sha256": "26aea3c48890baedb5b7e4a2e529270ca7221817ef37cbc0682de8017f4825bc"
+      },
+      {
+        "file": "train\\record_0163399.jpg",
+        "rank": 28,
+        "record_key": 163399,
+        "record_offset": 895991036,
+        "label": 2485,
+        "encoded_sha256": "d3b956cdc862890e5f11a7a67377488d12969f62901315c265cf4e3b6b1fc601",
+        "rgb_sha256": "08fc08126d6674d42b4c1f9689a135c1a6b028d3bf1b9bc35ac81a04ee6f11fc"
+      },
+      {
+        "file": "train\\record_0258792.jpg",
+        "rank": 29,
+        "record_key": 258792,
+        "record_offset": 1425053328,
+        "label": 4493,
+        "encoded_sha256": "b47fd209774ff8af3fd2afbb455ff8bedb9eedaf7733769f511348b5b167b8e6",
+        "rgb_sha256": "ae4e80a4033dbbb4c42dfd2b30118e59e6be6cf00d7b2ab4e000fce96b709928"
+      },
+      {
+        "file": "train\\record_0269476.jpg",
+        "rank": 30,
+        "record_key": 269476,
+        "record_offset": 1484197936,
+        "label": 4743,
+        "encoded_sha256": "31b56128dd7995ce0eb37906c15453e945b2c8e42ee13e44bb98ee59d5f8433c",
+        "rgb_sha256": "8175dcd407bcadebc34d8fa1f71e9fa3b7c299002ec1f3134eb5e014bef53cfa"
+      },
+      {
+        "file": "train\\record_0009173.jpg",
+        "rank": 31,
+        "record_key": 9173,
+        "record_offset": 50108756,
+        "label": 47,
+        "encoded_sha256": "aad717386d7fe93434b1509971d7f5dceab6917747add47e7316e48620e3e0a0",
+        "rgb_sha256": "3f8789ced1874f0e1d992a1504cccd2b058266a7c67058eef1a4d8f6ecc6faec"
+      },
+      {
+        "file": "train\\record_0147195.jpg",
+        "rank": 32,
+        "record_key": 147195,
+        "record_offset": 807268804,
+        "label": 2166,
+        "encoded_sha256": "ea75bdc4339ac2739f26efea1a2916411ab0ea1291845269262ac786cc890307",
+        "rgb_sha256": "83eb1457f8490a7b6b1e9a2299910b783ccd9bfed675d2693185a988bccb7052"
+      },
+      {
+        "file": "train\\record_0392461.jpg",
+        "rank": 33,
+        "record_key": 392461,
+        "record_offset": 2171647452,
+        "label": 7603,
+        "encoded_sha256": "c5ae7ebe224e53958634b579424a154a44dd81c6eb5c942c1cb227470507e525",
+        "rgb_sha256": "9e1e5fc945d9a75597b368227b0cecf25cea5c3eec73dc90a5d9c2730581e5ab"
+      },
+      {
+        "file": "train\\record_0316688.jpg",
+        "rank": 34,
+        "record_key": 316688,
+        "record_offset": 1746463196,
+        "label": 5800,
+        "encoded_sha256": "73c2510f2ced65a71f833916d463e6f288a62ef512e99a6cd04b0c086315c688",
+        "rgb_sha256": "29e6d6c67964fbf6b9ba2ce002a5da24c9df84806ca5807f5448a9c7f8f7f29a"
+      },
+      {
+        "file": "train\\record_0462320.jpg",
+        "rank": 35,
+        "record_key": 462320,
+        "record_offset": 2565260536,
+        "label": 9617,
+        "encoded_sha256": "34f47b540dc16a98854aa88b56747ddab4865476def99aba038fa71e36c01101",
+        "rgb_sha256": "959933889a1a4f59942de8217ecb6e12a04d34a9efd7aee7e062ef82c1cc69f6"
+      },
+      {
+        "file": "train\\record_0077083.jpg",
+        "rank": 36,
+        "record_key": 77083,
+        "record_offset": 421295984,
+        "label": 931,
+        "encoded_sha256": "bd80758274efe9707bd9c446eebd3964089e157859131b719d04529a8ef360bf",
+        "rgb_sha256": "ab09446b0ff57e9db97f8ec360ab34b8ef2579f7433b899a237da1df7238ab1e"
+      },
+      {
+        "file": "train\\record_0200763.jpg",
+        "rank": 37,
+        "record_key": 200763,
+        "record_offset": 1103707248,
+        "label": 3274,
+        "encoded_sha256": "65cf0facf1b926d7d7a11410a3e511b232182ebe022246a5bf3d2b98dce66854",
+        "rgb_sha256": "b743a60c2e3a9756187ec8c2571cbfe9c5c0dbb3af969b8122734805a63f1261"
+      },
+      {
+        "file": "train\\record_0230540.jpg",
+        "rank": 38,
+        "record_key": 230540,
+        "record_offset": 1268739924,
+        "label": 3932,
+        "encoded_sha256": "919f53c8456b8d45c2ea42e406f41ed2dd517ef7bb99206468b2f53a3c5efac9",
+        "rgb_sha256": "d518b4168e19e2c2dee4296378fee53e58b2e60f1f4e7e618777465d44969082"
+      },
+      {
+        "file": "train\\record_0043100.jpg",
+        "rank": 39,
+        "record_key": 43100,
+        "record_offset": 235037412,
+        "label": 417,
+        "encoded_sha256": "ed94537569a4be53bcc874ff162a4bd2a9978b0fc898e0a9cf92c9075c490fb1",
+        "rgb_sha256": "4ec69637957bcd44b18feb2901c834b4b53a9d02bdfc491895f92d2b348ab3d3"
+      },
+      {
+        "file": "train\\record_0340327.jpg",
+        "rank": 40,
+        "record_key": 340327,
+        "record_offset": 1879124760,
+        "label": 6321,
+        "encoded_sha256": "0bb11de30104be5727d3151c09d86798e49e08d1893f895505b50798b99f2cc6",
+        "rgb_sha256": "4548d3752f5e51cd6a17abe408c862abedb9713c1ce77d126a41c6d013545654"
+      },
+      {
+        "file": "train\\record_0064791.jpg",
+        "rank": 41,
+        "record_key": 64791,
+        "record_offset": 353692764,
+        "label": 736,
+        "encoded_sha256": "8e26c99029642c73487ff909f8b8a175731f79e1f5f5dc539f6b7a652c41a353",
+        "rgb_sha256": "726e6ee0a12764edad10acf1da4b68074882a062c26f86a0dbe445f6b24b7006"
+      },
+      {
+        "file": "train\\record_0267034.jpg",
+        "rank": 42,
+        "record_key": 267034,
+        "record_offset": 1470863872,
+        "label": 4697,
+        "encoded_sha256": "03575e2950f765c746155749e4627cfa27899f5eefd33801dce38e02706b27c8",
+        "rgb_sha256": "d1c841c76c46a89b648d9ad587f1067b3d548394d854a9a065b308160140e86e"
+      },
+      {
+        "file": "train\\record_0290106.jpg",
+        "rank": 43,
+        "record_key": 290106,
+        "record_offset": 1598517332,
+        "label": 5216,
+        "encoded_sha256": "10168fe71b2db5e16284e561004d6f38ce25df6452ea938738d9507013533017",
+        "rgb_sha256": "9e02cc3b7226d43bbf38a31dee3ed5f5a766e9ba032709795dc120c506bfa571"
+      },
+      {
+        "file": "train\\record_0279972.jpg",
+        "rank": 44,
+        "record_key": 279972,
+        "record_offset": 1542187400,
+        "label": 4990,
+        "encoded_sha256": "f418b04ec5de0bd41ee4502b622e552eae166d7f8614fdc94650e6ee5112954c",
+        "rgb_sha256": "c85d86fb4aa86860dfee94c8ca4b593f90339eb7f32fdb6516521571cf3d77a3"
+      },
+      {
+        "file": "train\\record_0310346.jpg",
+        "rank": 45,
+        "record_key": 310346,
+        "record_offset": 1711017188,
+        "label": 5646,
+        "encoded_sha256": "3fee1d14d1b37c597b296893dedb712a8ef47772740b6944d21dafd7c644cb3e",
+        "rgb_sha256": "46c0aed346bf2c2389fb747af889d4ca67e01c17984bf144b452f5411b4efbe8"
+      },
+      {
+        "file": "train\\record_0442890.jpg",
+        "rank": 46,
+        "record_key": 442890,
+        "record_offset": 2455468636,
+        "label": 9021,
+        "encoded_sha256": "2c9b71299a871f748c7253394800bdc54fd56bccee03074262e42a752af90291",
+        "rgb_sha256": "139fa7847c5a000c29d0b8db7f0303bc110325d29e3c6708ec092223d19033f7"
+      },
+      {
+        "file": "train\\record_0170837.jpg",
+        "rank": 47,
+        "record_key": 170837,
+        "record_offset": 937118912,
+        "label": 2640,
+        "encoded_sha256": "86c950ce20c8d6fe13fbc0f936ee157926447f7ce258f89972e3b176059464fe",
+        "rgb_sha256": "7895902252d04ed0c170280b501d215c593ce5833cc9cb0f614d6688a5c596b8"
+      },
+      {
+        "file": "train\\record_0481190.jpg",
+        "rank": 48,
+        "record_key": 481190,
+        "record_offset": 2672085116,
+        "label": 10220,
+        "encoded_sha256": "c9f07383160c7ce42f89e1216e420739a9611e5fcadf12fdbef1c96f2acd8c0f",
+        "rgb_sha256": "078ef705673642a6d7b5f748fbfa9334489ba5ca51c686ce8811e8269b5a2172"
+      },
+      {
+        "file": "train\\record_0304644.jpg",
+        "rank": 49,
+        "record_key": 304644,
+        "record_offset": 1679494876,
+        "label": 5525,
+        "encoded_sha256": "a0849da63e841519cad170234252e4a9b90eaea7d393cc4b7bec53e9412f8eda",
+        "rgb_sha256": "556c0561a81ab8d3a1f69355ca2ca713148d4029e73d53695205d9853335d8e5"
+      },
+      {
+        "file": "train\\record_0283404.jpg",
+        "rank": 50,
+        "record_key": 283404,
+        "record_offset": 1561120476,
+        "label": 5065,
+        "encoded_sha256": "18761c6a7b34b8860a623f0f44a1e503046582118932a25dab4258647d95e591",
+        "rgb_sha256": "b3bfc30c02d9542fdecc4e9e40fb7b2cc41bbe5cfa226d0d9878f939c825cc19"
+      },
+      {
+        "file": "train\\record_0385300.jpg",
+        "rank": 51,
+        "record_key": 385300,
+        "record_offset": 2131309816,
+        "label": 7392,
+        "encoded_sha256": "428fdc18a8adb9b83b4cbbae174aaac145a56bdd1383ad9aa2b78799518b0c2f",
+        "rgb_sha256": "632430ff7aeb123c7229e3ebb71210c19c9f89c0e50f3e76e4c2bac9260a94a5"
+      },
+      {
+        "file": "train\\record_0100381.jpg",
+        "rank": 52,
+        "record_key": 100381,
+        "record_offset": 548160128,
+        "label": 1226,
+        "encoded_sha256": "a923950df35bfff60b2b225bb969663dee3566717ba4e8858c25a1bee46c6553",
+        "rgb_sha256": "b180bbfaffe2b3c894c4964a83bad03d8641c99d3b05101abdc6095ec1146bae"
+      },
+      {
+        "file": "train\\record_0294675.jpg",
+        "rank": 53,
+        "record_key": 294675,
+        "record_offset": 1623676552,
+        "label": 5308,
+        "encoded_sha256": "b9c4507e74c88944fb5a7fc0686b2d1321635ab3b94f059848bb1368e8c1d27a",
+        "rgb_sha256": "245e0f5ce4aaa5de0141be5ee4db5b794e75f96fb5c2919c88e08bfd6c0ae60c"
+      },
+      {
+        "file": "train\\record_0108661.jpg",
+        "rank": 54,
+        "record_key": 108661,
+        "record_offset": 593505336,
+        "label": 1336,
+        "encoded_sha256": "b6d0504842030421a04384a5a7cd63b1cff0f3379753d8561fea7ed6756da328",
+        "rgb_sha256": "bc682516fec3123b380082740d3be06109e026de9d2ea333de7b7e7220abfd8c"
+      },
+      {
+        "file": "train\\record_0163009.jpg",
+        "rank": 55,
+        "record_key": 163009,
+        "record_offset": 893892712,
+        "label": 2479,
+        "encoded_sha256": "d28b9852b4e1563857b2f7ea7fa03e93844289a00c6251ebb09f2d4109401240",
+        "rgb_sha256": "19eb8ff9738e70651981d8c3173dce030907c1414714723dfdf81026bb9a6e8b"
+      },
+      {
+        "file": "train\\record_0383520.jpg",
+        "rank": 56,
+        "record_key": 383520,
+        "record_offset": 2121395228,
+        "label": 7352,
+        "encoded_sha256": "2f2c40cf23e60be986fc127cd4687d72438dec5294611115ae781fe5df33839e",
+        "rgb_sha256": "a9138d061e0c1b7b1beb34a58070c06809ac5359e1efa4c8d11e087f7687ca1b"
+      },
+      {
+        "file": "train\\record_0271477.jpg",
+        "rank": 57,
+        "record_key": 271477,
+        "record_offset": 1495261292,
+        "label": 4800,
+        "encoded_sha256": "1528780dbcc46f2d61931348296ca2436a6b848005c641489029c6d23735a5bc",
+        "rgb_sha256": "e4fa36c7c20528ba242c0a855d73d2ae6a6da3e8dec68904174d2de0f2eedfd4"
+      },
+      {
+        "file": "train\\record_0413549.jpg",
+        "rank": 58,
+        "record_key": 413549,
+        "record_offset": 2289899948,
+        "label": 8188,
+        "encoded_sha256": "ceb4715c8b9e560f4d542269e62d6574e07d4aac14718fc94997f524c913a26e",
+        "rgb_sha256": "a0f1c8661e302425d857a9b132310bdfd236b40323c264603696fd36c41f9516"
+      },
+      {
+        "file": "train\\record_0299230.jpg",
+        "rank": 59,
+        "record_key": 299230,
+        "record_offset": 1649267956,
+        "label": 5415,
+        "encoded_sha256": "811a2d5d9fe88e3054ce7b7c95ce3311e78baa40cb304f4a08f9b24264521e71",
+        "rgb_sha256": "4e5c6a379189dcd6a160c8f692429aa1d94af24b241dd7b1bee8336423d6cf46"
+      },
+      {
+        "file": "train\\record_0402017.jpg",
+        "rank": 60,
+        "record_key": 402017,
+        "record_offset": 2225003552,
+        "label": 7872,
+        "encoded_sha256": "471b56e40dd44d14ab0d5fad0d6ac79a08d841e6be380dee6e5ce85324546ad2",
+        "rgb_sha256": "b2833793d13b754046b8fe82d522832b5d42e5771f17bce6f6adf4cee0e0ca54"
+      },
+      {
+        "file": "train\\record_0093109.jpg",
+        "rank": 61,
+        "record_key": 93109,
+        "record_offset": 508494104,
+        "label": 1134,
+        "encoded_sha256": "ab35fca5955722d2c8b778ec1817dba1f8a999859402871bfe3cc7a315b59ed2",
+        "rgb_sha256": "1166fd89045c65eaab066c1d57a4fbadc94da1e2772a9157e39861dfa3a929cc"
+      },
+      {
+        "file": "train\\record_0287996.jpg",
+        "rank": 62,
+        "record_key": 287996,
+        "record_offset": 1586677828,
+        "label": 5166,
+        "encoded_sha256": "2d855124358b342b617ca9a6d127d4257fc25e88676b92647b0f4acf0d4b3418",
+        "rgb_sha256": "428ed37ba77f10c8d07a26ce5f3df832b2ac376fedd22afad5e91da1c5a523ad"
+      },
+      {
+        "file": "train\\record_0223477.jpg",
+        "rank": 63,
+        "record_key": 223477,
+        "record_offset": 1229774012,
+        "label": 3759,
+        "encoded_sha256": "838b858768b1215e6b5e5fd539bd3d8f5f49d5a890ab5d58b0117c5c49b42e28",
+        "rgb_sha256": "7742474776104b601b89eae983bfe382e3bc63fcab4af30de75cddd51e331d3c"
+      },
+      {
+        "file": "train\\record_0179556.jpg",
+        "rank": 64,
+        "record_key": 179556,
+        "record_offset": 985080284,
+        "label": 2794,
+        "encoded_sha256": "5455c99cbd560e3700b0c7862206dd8fea32dd3d9963e436628ac290e1c042c7",
+        "rgb_sha256": "a70958fc200c4a0b425773073ad37ee63c586a20646dca96fb915b7db827125d"
+      },
+      {
+        "file": "train\\record_0118678.jpg",
+        "rank": 65,
+        "record_key": 118678,
+        "record_offset": 649311296,
+        "label": 1561,
+        "encoded_sha256": "784a0664edb649cff81319fba3a703ca31cb9fe0d1bfa3eaa3f72c97c9318dec",
+        "rgb_sha256": "acf54252341fee76c6c9bb185843a18da731bfdbbbbd51be08741720ec9fc905"
+      },
+      {
+        "file": "train\\record_0229604.jpg",
+        "rank": 66,
+        "record_key": 229604,
+        "record_offset": 1263819476,
+        "label": 3916,
+        "encoded_sha256": "25bb7a121d84edba44f490cbe568e7b5fb1e7e6f3c18498794e0036152885cbe",
+        "rgb_sha256": "9252c0d4adf07ea0905350cd6457fc2fa33f5d8dc0454814dd4a1bf2400bd0e9"
+      },
+      {
+        "file": "train\\record_0275799.jpg",
+        "rank": 67,
+        "record_key": 275799,
+        "record_offset": 1519145740,
+        "label": 4895,
+        "encoded_sha256": "4ac1e799acbcafe729b402656f58256f09d0fe3f18459149a8b558da66ae6bde",
+        "rgb_sha256": "74fc91102406acc4eac486def7f469d7a9d897a081b48b840cc972db63b73a38"
+      },
+      {
+        "file": "train\\record_0098385.jpg",
+        "rank": 68,
+        "record_key": 98385,
+        "record_offset": 537349676,
+        "label": 1197,
+        "encoded_sha256": "29e0ec91a1114cef377dedb2b7daefe641293305f8a554c2deeea8fd74f81131",
+        "rgb_sha256": "c7efd356deff79dbda5c81e1eb4b4fa901e77f5b8fa760d5c6d43507f8bc4be3"
+      },
+      {
+        "file": "train\\record_0383776.jpg",
+        "rank": 69,
+        "record_key": 383776,
+        "record_offset": 2122900384,
+        "label": 7358,
+        "encoded_sha256": "9b2cda3178191317474df0e3c93f01af6b0fa3e59a5f3dfcaa404e85066c43e2",
+        "rgb_sha256": "2ecde15a5f749b4077872e74727519223534954c27cffbca6ba817992632dcd4"
+      },
+      {
+        "file": "train\\record_0115535.jpg",
+        "rank": 70,
+        "record_key": 115535,
+        "record_offset": 631962228,
+        "label": 1502,
+        "encoded_sha256": "fc8411427dd4a927bccd31aa9747dab88878b92e030bcabc702cc842bb72abb8",
+        "rgb_sha256": "44550339123f8dfd1835e8f35f02837fdf6e155ba613d6b01e6da399f254c5e3"
+      },
+      {
+        "file": "train\\record_0401901.jpg",
+        "rank": 71,
+        "record_key": 401901,
+        "record_offset": 2224372408,
+        "label": 7870,
+        "encoded_sha256": "c9217d0fb69fbfe0e36b6a70f3c98f5a597ae30b6aa0a6d98d01e84a9597a273",
+        "rgb_sha256": "e4591a59a514d925d659ea6a7f2fcaacb379a0c334c645be82b67849826271cf"
+      },
+      {
+        "file": "train\\record_0149280.jpg",
+        "rank": 72,
+        "record_key": 149280,
+        "record_offset": 818378116,
+        "label": 2190,
+        "encoded_sha256": "7aee6bcb090590af5c4661f4c5281cdbdc07686b999e5c3e557c24197831362d",
+        "rgb_sha256": "875d261633a1eeb2016bef1cd41f903b519c22a0ac30472ae57b2b742a3490aa"
+      },
+      {
+        "file": "train\\record_0398456.jpg",
+        "rank": 73,
+        "record_key": 398456,
+        "record_offset": 2205122752,
+        "label": 7767,
+        "encoded_sha256": "b51fac8036f775de6f3178baa0ed4ea77e5dbc314c4880beae3f5db3e293a30f",
+        "rgb_sha256": "0cb90316084e88f662e4fc5015fb5053b6b744294fa784b9209e6a8d739e19aa"
+      },
+      {
+        "file": "train\\record_0217112.jpg",
+        "rank": 74,
+        "record_key": 217112,
+        "record_offset": 1194569624,
+        "label": 3629,
+        "encoded_sha256": "c0e5ed73c508cf614d127e6fed6154e180b8fd97a925f2bb2b31e85c2b69d548",
+        "rgb_sha256": "3f92e951b3fc24cdfd35d5bd145c58a3b0fe3edd514ac4bbc2ed97786744a5a4"
+      },
+      {
+        "file": "train\\record_0281579.jpg",
+        "rank": 75,
+        "record_key": 281579,
+        "record_offset": 1550898120,
+        "label": 5026,
+        "encoded_sha256": "bdbe7fb14576b576beaee6b8af01623f80ee2634d4c2fc6445621a7faae49eb0",
+        "rgb_sha256": "ad63940a72b79df9d16f0f9dddf3ac44d63bd6c5c5cf9960804fecabb1852b3b"
+      },
+      {
+        "file": "train\\record_0267965.jpg",
+        "rank": 76,
+        "record_key": 267965,
+        "record_offset": 1476008376,
+        "label": 4715,
+        "encoded_sha256": "e0c058945fcd6cfabb9c7a128ecffd075c36a4227680de31e3d6841e6113fe7d",
+        "rgb_sha256": "d216ab28f6352e0edb24a252dc26a153ddab4894decec038b95a0990c5ac2b60"
+      },
+      {
+        "file": "train\\record_0094860.jpg",
+        "rank": 77,
+        "record_key": 94860,
+        "record_offset": 518016956,
+        "label": 1155,
+        "encoded_sha256": "7340db2e1057aae336e12b79b52449b45bd2bb42354225410fc830e9bab3dfc2",
+        "rgb_sha256": "6334c50407dfd88e85d35fd18fb738c512741ccda4f365ed0768f6aba2452213"
+      },
+      {
+        "file": "train\\record_0328967.jpg",
+        "rank": 78,
+        "record_key": 328967,
+        "record_offset": 1815077308,
+        "label": 6068,
+        "encoded_sha256": "604240e13481eb67f3c8befec3f66d447866baba45873c2f97ce69406abb6e5c",
+        "rgb_sha256": "5b7b530ecd026412060ffc8ded7678854d81073918509b2e01c87dac7dddd7bb"
+      },
+      {
+        "file": "train\\record_0228714.jpg",
+        "rank": 79,
+        "record_key": 228714,
+        "record_offset": 1258723964,
+        "label": 3886,
+        "encoded_sha256": "8d96c0d1241a292d82fcd828d26dca6fc722508b998b8b40e16cee6335137d6b",
+        "rgb_sha256": "d679a90eebc728c8e67fdd042b694755d6890f69055b851bb14939a9811d89d2"
+      },
+      {
+        "file": "train\\record_0366754.jpg",
+        "rank": 80,
+        "record_key": 366754,
+        "record_offset": 2026944736,
+        "label": 6914,
+        "encoded_sha256": "1299f63097c7831ff6be0484580d5a60b5f5d1e3a4238993b2dd4cda5845e2c5",
+        "rgb_sha256": "4ede6993fc8854159a1d60094b9164d9e70add0486d593d4d4618b74f6656fd1"
+      },
+      {
+        "file": "train\\record_0288927.jpg",
+        "rank": 81,
+        "record_key": 288927,
+        "record_offset": 1591903096,
+        "label": 5181,
+        "encoded_sha256": "234f9b2e59410b5db0c0043026bd969710aca5bc7aa72aea9182c95dab053e7c",
+        "rgb_sha256": "8950e3977ac0bbc2a8a1c17cc7be254b78d91ad819d3377d4324ad3411ca879e"
+      },
+      {
+        "file": "train\\record_0035894.jpg",
+        "rank": 82,
+        "record_key": 35894,
+        "record_offset": 195613996,
+        "label": 320,
+        "encoded_sha256": "27a64b8bcdefe2955035fe26f81d8bf4049aa0b1ac272d618b1f523ddaf5038d",
+        "rgb_sha256": "b88e272b3f8cfd698ded9799eeb336244c1d06c1321baeab6b40088eaa15d998"
+      },
+      {
+        "file": "train\\record_0462548.jpg",
+        "rank": 83,
+        "record_key": 462548,
+        "record_offset": 2566598328,
+        "label": 9621,
+        "encoded_sha256": "10b9d3889f3a38944081fb2ccbf5aa0b05b73fa171e56a88394bc7dda715abc7",
+        "rgb_sha256": "1502d2c5580d7b7efce173fc74b094485bb81200a80bf6eef9ea4c4a2f6950fd"
+      },
+      {
+        "file": "train\\record_0066234.jpg",
+        "rank": 84,
+        "record_key": 66234,
+        "record_offset": 361668672,
+        "label": 764,
+        "encoded_sha256": "c914e81f2dac2f2d4411ad32835cd22a5249e95ee39a8f9b862c14fbea5d14ff",
+        "rgb_sha256": "d81fd194634096b7b0a8298e359a6771bc28554ebb99998c377d019c539afcdb"
+      },
+      {
+        "file": "train\\record_0375535.jpg",
+        "rank": 85,
+        "record_key": 375535,
+        "record_offset": 2076413352,
+        "label": 7122,
+        "encoded_sha256": "b68ca906a259f43029f278bc583bdad4399bc235aacd0cc6c145de242830fb0b",
+        "rgb_sha256": "f0ebaa188de9856bc929abb87eee4302b94467917e6e9aeeb26aae2007f033d2"
+      },
+      {
+        "file": "train\\record_0219018.jpg",
+        "rank": 86,
+        "record_key": 219018,
+        "record_offset": 1205104616,
+        "label": 3678,
+        "encoded_sha256": "a54e1df64109e5f95c4663447bf4643673b9b9c6ffd585dd76589cb29cc8c3c9",
+        "rgb_sha256": "8a81295eed60ee8532c5c46c1aefb1cc5f48055f3fc14886a04e79aca74177e0"
+      },
+      {
+        "file": "train\\record_0339744.jpg",
+        "rank": 87,
+        "record_key": 339744,
+        "record_offset": 1875843284,
+        "label": 6303,
+        "encoded_sha256": "10ac522bceacf9da061a49ed59deeb57f2a38753a7e56c057821d56b47391318",
+        "rgb_sha256": "8709aa829fb31859784e2e0942178c6c1f572b00a97dc0e87b32448990be4c88"
+      },
+      {
+        "file": "train\\record_0274572.jpg",
+        "rank": 88,
+        "record_key": 274572,
+        "record_offset": 1512285088,
+        "label": 4867,
+        "encoded_sha256": "1c025cef34adee915f6a311ed1652b282907a50e6c4936bed364c5b581b2fea3",
+        "rgb_sha256": "c673d52028ea716a9a70312929fdd3c5460ce78c056da48949f6b1e16eb6f12b"
+      },
+      {
+        "file": "train\\record_0388446.jpg",
+        "rank": 89,
+        "record_key": 388446,
+        "record_offset": 2149178308,
+        "label": 7482,
+        "encoded_sha256": "4827bc18c104b2a0d2fda0ac1c35672f630955fe5910ddd2470f23298a01eef9",
+        "rgb_sha256": "6572c90b562de16895138a4199f671b9c16ffdae9671a1cccdd511a1df5d8d5c"
+      },
+      {
+        "file": "train\\record_0370120.jpg",
+        "rank": 90,
+        "record_key": 370120,
+        "record_offset": 2045724184,
+        "label": 7002,
+        "encoded_sha256": "c76282e089201eeaa3eeb3ed5c8264e38e5f917dfaa14a8978fce95e19b91c78",
+        "rgb_sha256": "3d5adc458f94e98bf02969ab0124ed0acbbc6f750e3cfa18c30cb4a0ec792554"
+      },
+      {
+        "file": "train\\record_0444572.jpg",
+        "rank": 91,
+        "record_key": 444572,
+        "record_offset": 2464723944,
+        "label": 9065,
+        "encoded_sha256": "17d9b24ef25fe42b8c90b069eee2d0177b60e99f38d0347f4b7413eea65de1f9",
+        "rgb_sha256": "08488b75fcfdab892934d9d278bbd344eeb815a3f341ea0f5cabdb37860ff68d"
+      },
+      {
+        "file": "train\\record_0256029.jpg",
+        "rank": 92,
+        "record_key": 256029,
+        "record_offset": 1409875892,
+        "label": 4436,
+        "encoded_sha256": "4da0832e256b90e65fda8d5bcd9f8b32f137c2af6db1765c007dc467fa6531f8",
+        "rgb_sha256": "033b6e386b5529e237935eb26651a5edbdaec0360521b61cc12b6ad9e431a9fc"
+      },
+      {
+        "file": "train\\record_0094684.jpg",
+        "rank": 93,
+        "record_key": 94684,
+        "record_offset": 517020472,
+        "label": 1154,
+        "encoded_sha256": "c987da83c45edcc7538e094d8cafaceacbc785e1f814b2ae33445d37ecfb57a5",
+        "rgb_sha256": "d932c160b841e524a57a3c53b676280903a00a94e93b82d397259965bda4848e"
+      },
+      {
+        "file": "train\\record_0426306.jpg",
+        "rank": 94,
+        "record_key": 426306,
+        "record_offset": 2362110892,
+        "label": 8556,
+        "encoded_sha256": "9c3ba4088af500ee91fc9a158c379ab67a74aefb87aea2a871c999b6d2db19f2",
+        "rgb_sha256": "09fab0ede63ff01e8567b8bbff7fd9c842b94fafa51a520d4df4d88e6fac72a3"
+      },
+      {
+        "file": "train\\record_0242372.jpg",
+        "rank": 95,
+        "record_key": 242372,
+        "record_offset": 1333518848,
+        "label": 4169,
+        "encoded_sha256": "2ac4e4d1117661ace2aeada2c2d07a474cb468ba0445bfaab29fb4038d5158a1",
+        "rgb_sha256": "dd03d33ae17746a158ec4144ea894e6d39f7eef3fff505669df993ec81a36c7c"
+      },
+      {
+        "file": "train\\record_0146498.jpg",
+        "rank": 96,
+        "record_key": 146498,
+        "record_offset": 803494940,
+        "label": 2151,
+        "encoded_sha256": "1a916d028b26cbad271e4ef5f0685859793ac43c9fde3563dcf1f63dd4efc62e",
+        "rgb_sha256": "1c9eb9a9c71d1fd18a42fac44612cd0c26f71ac65b2d9fbdecde46ebd3578978"
+      },
+      {
+        "file": "train\\record_0358348.jpg",
+        "rank": 97,
+        "record_key": 358348,
+        "record_offset": 1979526028,
+        "label": 6723,
+        "encoded_sha256": "4b13267efca50454ffa84df3943c6156f82662f6a544181eb47b84101552facd",
+        "rgb_sha256": "f8242e5865b8b45daf49605d2e3deacdd966d0516de5771167f9704432116a66"
+      },
+      {
+        "file": "train\\record_0312607.jpg",
+        "rank": 98,
+        "record_key": 312607,
+        "record_offset": 1723578320,
+        "label": 5712,
+        "encoded_sha256": "70fc676a13b334491d62b0516ac120ba481241a1496929b20e22d79dd608db25",
+        "rgb_sha256": "116bca939d0688dac4cb29b063ce305e75096b4ea58e46a1d1697d7368d450fd"
+      },
+      {
+        "file": "train\\record_0093407.jpg",
+        "rank": 99,
+        "record_key": 93407,
+        "record_offset": 510045148,
+        "label": 1142,
+        "encoded_sha256": "c4922b82bbb1fa92487257e9e843c6671792ce1e1cb2062c4223d0e0b9b8addb",
+        "rgb_sha256": "bb30b9fd5d651c63e661822dbc745890a4065c86b18ddb16228907fc398de312"
+      },
+      {
+        "file": "train\\record_0304535.jpg",
+        "rank": 100,
+        "record_key": 304535,
+        "record_offset": 1678905244,
+        "label": 5522,
+        "encoded_sha256": "a7e73b3cff06ec96d7419f98ee0035ac37660e2c54c33f4c73a401f466360c9f",
+        "rgb_sha256": "64a8bb2a1bb5a36cb495472ba629a49f173146c6ef7d3f337887003284e20cd1"
+      },
+      {
+        "file": "train\\record_0078902.jpg",
+        "rank": 101,
+        "record_key": 78902,
+        "record_offset": 431119560,
+        "label": 955,
+        "encoded_sha256": "8409ecc572b26565df2c2bbfbdb9bc62ca311658dfa830e5a88ca5b4585017d0",
+        "rgb_sha256": "161f7a4f11c8ec1837497140ba78674dd76bddfbd356f1fc68460a0800ad10e2"
+      },
+      {
+        "file": "train\\record_0146762.jpg",
+        "rank": 102,
+        "record_key": 146762,
+        "record_offset": 805020772,
+        "label": 2160,
+        "encoded_sha256": "f18eb85f150e4cd10a64eff7b2859d65b6c2264c989bec4bc5907d6dfd2775fc",
+        "rgb_sha256": "a78c444c43a8170e14ff7abecd35d0e65293c2061c1d7972d13e1515dffb9c96"
+      },
+      {
+        "file": "train\\record_0002045.jpg",
+        "rank": 103,
+        "record_key": 2045,
+        "record_offset": 10954552,
+        "label": 14,
+        "encoded_sha256": "9d631950ef906c2cece68f013c12419a30da0a0107ca9c57694f2f1c27f5d5f1",
+        "rgb_sha256": "2e8e335ef652e06b18dbfe0e30f15cc82743e4f8cc9d13adc88bf87bc57798b9"
+      },
+      {
+        "file": "train\\record_0071514.jpg",
+        "rank": 104,
+        "record_key": 71514,
+        "record_offset": 391169152,
+        "label": 858,
+        "encoded_sha256": "ee27164806772123b4f584092bfcfbf631f9a95660f733775840a887045575f9",
+        "rgb_sha256": "daa4a560e92a7f720af7159d86a1a8a1eb218350b86952d8c192cb6ad0a290c5"
+      },
+      {
+        "file": "train\\record_0452109.jpg",
+        "rank": 105,
+        "record_key": 452109,
+        "record_offset": 2507548324,
+        "label": 9277,
+        "encoded_sha256": "3f8001413a7911782bfa577d5ee86f840ca1463f56d7cc39efdc22632c47ba68",
+        "rgb_sha256": "eb79f58504db0968dc6a5dc580643c381095b5abcb24ce69a2f68ab24d87edda"
+      },
+      {
+        "file": "train\\record_0421188.jpg",
+        "rank": 106,
+        "record_key": 421188,
+        "record_offset": 2333243592,
+        "label": 8401,
+        "encoded_sha256": "91882e08613e83db4bf5e58041de7a0b8a474889e4be2e5e652797f20d979b24",
+        "rgb_sha256": "d80c957f3121a86ddfe5165c74f1d893d3a715a57c026890ec40fa1cf31ee94d"
+      },
+      {
+        "file": "train\\record_0392450.jpg",
+        "rank": 107,
+        "record_key": 392450,
+        "record_offset": 2171588240,
+        "label": 7602,
+        "encoded_sha256": "36db70c320e7dbdacba43e78f76516b20e54cfaf3df1ccb4b840e6077edc4b39",
+        "rgb_sha256": "1dca40f8fba71b92b9095c52f62a54df750c262374eed791a9e706e1c7da0d5b"
+      },
+      {
+        "file": "train\\record_0401082.jpg",
+        "rank": 108,
+        "record_key": 401082,
+        "record_offset": 2219775688,
+        "label": 7847,
+        "encoded_sha256": "6e840bd7c939e1efc4909e75ea807361d8160226affb2bb2266d5e69dda41b86",
+        "rgb_sha256": "fef3059a9fc08676fb929d6ed3c50157facf400923dc85415276e3688eb220a8"
+      },
+      {
+        "file": "train\\record_0164712.jpg",
+        "rank": 109,
+        "record_key": 164712,
+        "record_offset": 903419536,
+        "label": 2516,
+        "encoded_sha256": "4ed84b04c2bf657ab09c400e4c902bb8d114a68231ac5321c7faf675f73d57c8",
+        "rgb_sha256": "a84ab7a485a8eca61fd04f7bb8ea03a29231b9202d5953b3f796bdac780b781f"
+      },
+      {
+        "file": "train\\record_0352901.jpg",
+        "rank": 110,
+        "record_key": 352901,
+        "record_offset": 1949096560,
+        "label": 6599,
+        "encoded_sha256": "42eed2bd33baddda5a0519798605986eeb9dd8f3cc73c192364b08b1d6891a5f",
+        "rgb_sha256": "70d2c5644432a099bb8cbbc26866aaf023dd0fca6c89aeff0a2d6dd260c46af5"
+      },
+      {
+        "file": "train\\record_0367334.jpg",
+        "rank": 111,
+        "record_key": 367334,
+        "record_offset": 2030205416,
+        "label": 6934,
+        "encoded_sha256": "e518924c161e820b63678d6eec551be09d13ee74b14cd09ca42991f4c43557ff",
+        "rgb_sha256": "a507a01ad80c071f83ee120975b282ee852c77eca7489bf8c2f5b59d0de277fc"
+      },
+      {
+        "file": "train\\record_0264451.jpg",
+        "rank": 112,
+        "record_key": 264451,
+        "record_offset": 1456581956,
+        "label": 4638,
+        "encoded_sha256": "7311761d3082bac3ef5bc0da332b46a262e1e2cafc3273782bcd666f5837b385",
+        "rgb_sha256": "1da7bfb2a352e084a44c63e8db4587d8e4d3aa7d439832852e00b5a0a40faa55"
+      },
+      {
+        "file": "train\\record_0290713.jpg",
+        "rank": 113,
+        "record_key": 290713,
+        "record_offset": 1601864604,
+        "label": 5226,
+        "encoded_sha256": "1775dcafacc1a90032852f7c593116faaea5e0f8bd3c88c62f3f2d126ee53c84",
+        "rgb_sha256": "463b6acc58238f83e7ad66a8c982bfb1a4cc723670ce7802a45236e39006101e"
+      },
+      {
+        "file": "train\\record_0411299.jpg",
+        "rank": 114,
+        "record_key": 411299,
+        "record_offset": 2277184932,
+        "label": 8113,
+        "encoded_sha256": "194474e6565e2ed2d31446efa73e1568cba5b6585adc02d8ea48e6ab25925d13",
+        "rgb_sha256": "c16750972169f5d511f73baf41c23354ffe116a97c878aaa24ee6a8f74205573"
+      },
+      {
+        "file": "train\\record_0249695.jpg",
+        "rank": 115,
+        "record_key": 249695,
+        "record_offset": 1374293320,
+        "label": 4314,
+        "encoded_sha256": "5585c55e0daac7328e5646f4a2a10640afac43e5e86b20f54f17cbe4a1109956",
+        "rgb_sha256": "dc2df6624ccbb732c8353be00b5ce01089452e90a4d81ca514b81fa3952ed3f5"
+      },
+      {
+        "file": "train\\record_0397633.jpg",
+        "rank": 116,
+        "record_key": 397633,
+        "record_offset": 2200607796,
+        "label": 7755,
+        "encoded_sha256": "fcbe3c06222114b662fb90f314ecd180b84471dc4b4f178159a9ead2d6d19213",
+        "rgb_sha256": "e1b26ba27b4e80d874bc68c3424bb0befd5d66988ca20c55240638ab53d715ca"
+      },
+      {
+        "file": "train\\record_0106353.jpg",
+        "rank": 117,
+        "record_key": 106353,
+        "record_offset": 581041092,
+        "label": 1309,
+        "encoded_sha256": "ebe4d0f0e7d896b5a03370c2d1c99f8ac7fb2ae05a1032e7c7626e546235d0ce",
+        "rgb_sha256": "084eb16f60f4c60af85f4c110d05ae4b22e9c3efa753b7b953c58cb34a24240a"
+      },
+      {
+        "file": "train\\record_0291299.jpg",
+        "rank": 118,
+        "record_key": 291299,
+        "record_offset": 1605187852,
+        "label": 5237,
+        "encoded_sha256": "7243ae34b66a4ee354ade91e82ca3ececaf9353e8c66cf32a57c5a918e89c681",
+        "rgb_sha256": "5ebb80288f358130d2b199ab744b02bed46db261f50a847c255331efc249748e"
+      },
+      {
+        "file": "train\\record_0197160.jpg",
+        "rank": 119,
+        "record_key": 197160,
+        "record_offset": 1083867388,
+        "label": 3185,
+        "encoded_sha256": "6a4fef358ce81c0eec80d169ddd20fc90da80912e3ab0d5607dd9c00d9825aef",
+        "rgb_sha256": "10c10e38d417e826f9dc95bf6afb6f93522c2955140504833e63756f2e47fe0f"
+      },
+      {
+        "file": "train\\record_0139754.jpg",
+        "rank": 120,
+        "record_key": 139754,
+        "record_offset": 766150480,
+        "label": 2013,
+        "encoded_sha256": "93bd12f14e8eb123eb933480c1c5ad7f025d93686c3be2e57287998da7fc6c55",
+        "rgb_sha256": "3a93b7ac6092d173192dfffd4f2572935ce0e2dc5b50aa84c71301458e2d28a3"
+      },
+      {
+        "file": "train\\record_0461797.jpg",
+        "rank": 121,
+        "record_key": 461797,
+        "record_offset": 2562295504,
+        "label": 9598,
+        "encoded_sha256": "43030c4bb1a36dc5369d386f2d813ed1044f2db721849abef45524c6656756dd",
+        "rgb_sha256": "0a16310fc1a59738679df94b66b4e78f1795f7d8d92ebedc7b8adb2cf0e29ebe"
+      },
+      {
+        "file": "train\\record_0106500.jpg",
+        "rank": 122,
+        "record_key": 106500,
+        "record_offset": 581894156,
+        "label": 1312,
+        "encoded_sha256": "b28a756b31224007a2f8e665b128cf02835a5f1f28633356f6f8d0870c025fcb",
+        "rgb_sha256": "b8d08dbcbef32688fce61dae4d00643f957002cfe570b703662e379c20afaf49"
+      },
+      {
+        "file": "train\\record_0173381.jpg",
+        "rank": 123,
+        "record_key": 173381,
+        "record_offset": 950926328,
+        "label": 2676,
+        "encoded_sha256": "f8373f944a5b8d58c0fec1cedc904029471119b97294b32b89fe17734459f1b6",
+        "rgb_sha256": "cb7d1afb47c8e4e3134a7d720149eb82939d16de51454bbb641bd1eebaece527"
+      },
+      {
+        "file": "train\\record_0095376.jpg",
+        "rank": 124,
+        "record_key": 95376,
+        "record_offset": 520755632,
+        "label": 1163,
+        "encoded_sha256": "98369c335d1fd8ba7eb7c541213ccee859aa4330f4b8c3d2ebfa7374220355de",
+        "rgb_sha256": "1f1f44ad96f93d2180fb41322322c1d8ccef4a5a0aae75de40c65961948d84a2"
+      },
+      {
+        "file": "train\\record_0187353.jpg",
+        "rank": 125,
+        "record_key": 187353,
+        "record_offset": 1029198428,
+        "label": 2969,
+        "encoded_sha256": "e084258b0e679c5e948695054bd8aaf00658c81ef1d5702fba4b8c25fce550cf",
+        "rgb_sha256": "504753854db52a52ac98cd1bc5324b6a4caaef6cd00360bb53fe15dfcfed4154"
+      },
+      {
+        "file": "train\\record_0236488.jpg",
+        "rank": 126,
+        "record_key": 236488,
+        "record_offset": 1301002836,
+        "label": 4046,
+        "encoded_sha256": "304e415517cc79a79aa1682999722afcb1d7165ec53718d526711d5bc1039602",
+        "rgb_sha256": "22a2e5832aa9a84d089772dd4e13d7a634940064a85dff9c52b09a728f294c29"
+      },
+      {
+        "file": "train\\record_0218678.jpg",
+        "rank": 127,
+        "record_key": 218678,
+        "record_offset": 1203251928,
+        "label": 3674,
+        "encoded_sha256": "54b6ade853e4d53231dc601b205a8ee43671b3eefb2df76df06bcbe63dbcbedc",
+        "rgb_sha256": "446bdd8882231f1ba2aca0a46bd6756f6ee5131d8cac0b779c8a93904dc2311d"
+      },
+      {
+        "file": "heldout\\record_0303406.jpg",
+        "rank": 128,
+        "record_key": 303406,
+        "record_offset": 1672588096,
+        "label": 5503,
+        "encoded_sha256": "a4127d36d2ec6cbc7a932f9e0c87a00b6fbda52fd85f239a5122f22eebcc59dc",
+        "rgb_sha256": "314e51bc0cf8b1f1b10bbc20057b3ec4dc27ce691d6bb4cb5f59a027ea1449df"
+      },
+      {
+        "file": "heldout\\record_0298577.jpg",
+        "rank": 129,
+        "record_key": 298577,
+        "record_offset": 1645581064,
+        "label": 5393,
+        "encoded_sha256": "6e4b8cc085a8492892703ac16b836244d8d087213f4265a767ed74314216822e",
+        "rgb_sha256": "e28f22d24645ece5bf357705a894745982cbce92288e5597e12c9227cf76339b"
+      },
+      {
+        "file": "heldout\\record_0188559.jpg",
+        "rank": 130,
+        "record_key": 188559,
+        "record_offset": 1035923360,
+        "label": 2997,
+        "encoded_sha256": "188f640ecc83597cf03b396454aaa1bce521b60a632c3d2979ceeb24505ef5e6",
+        "rgb_sha256": "9f2fe78cce78c7058c786b78bcb9b6a0e76b543cf5fc80303e146b75d0a0b729"
+      },
+      {
+        "file": "heldout\\record_0184307.jpg",
+        "rank": 131,
+        "record_key": 184307,
+        "record_offset": 1011753528,
+        "label": 2899,
+        "encoded_sha256": "5ed809be8025e4e93030b5b63cf6f1aa2419776d8d2092bca22ef59d1c57d5b7",
+        "rgb_sha256": "568b84a4e631959c7bc73ae34b2a6a6272d1c9b8e6f5c09b01dad2feefbb8c54"
+      },
+      {
+        "file": "heldout\\record_0484260.jpg",
+        "rank": 132,
+        "record_key": 484260,
+        "record_offset": 2689589804,
+        "label": 10325,
+        "encoded_sha256": "1d1fe39a5d0b0a094f7143a8d6be8b663876301dca43358e69f552c6e6d7131d",
+        "rgb_sha256": "6512f0984aeffe61a4726a1b7650195a54c26ab393b7e9f24a7772aec23f2634"
+      },
+      {
+        "file": "heldout\\record_0339146.jpg",
+        "rank": 133,
+        "record_key": 339146,
+        "record_offset": 1872442300,
+        "label": 6288,
+        "encoded_sha256": "f9bd788cf6e88212d2f9ffb1b579f913bdf23a7e4cc5ab546dc0834049e717f9",
+        "rgb_sha256": "3a5ca2c6744071525f9b1116558ecfb0ac1336a76a685af5f63bd4e7c03cc944"
+      },
+      {
+        "file": "heldout\\record_0364093.jpg",
+        "rank": 134,
+        "record_key": 364093,
+        "record_offset": 2012093736,
+        "label": 6851,
+        "encoded_sha256": "e96e7b7db355e6027ee66052af1bb93832db4b70f27265006a9cca92c895bf7b",
+        "rgb_sha256": "aed23eda89f5120b31466ac85c181f4708597c0c75c2f1138225897e6dada853"
+      },
+      {
+        "file": "heldout\\record_0141431.jpg",
+        "rank": 135,
+        "record_key": 141431,
+        "record_offset": 775497072,
+        "label": 2040,
+        "encoded_sha256": "07a39d6a4c7beb0b16955c2108fd5de5a33185c8b991cc082173495894f857fb",
+        "rgb_sha256": "d758af0d9290876f10a60cff828126fe01894ecd3ce64a487a441acaa03c6229"
+      },
+      {
+        "file": "heldout\\record_0162210.jpg",
+        "rank": 136,
+        "record_key": 162210,
+        "record_offset": 889493780,
+        "label": 2458,
+        "encoded_sha256": "48231a519b7596aefbecb4e05af1a58b6b666c9e647785e12bc1b78e9326cd76",
+        "rgb_sha256": "0a2f9c4f659835e51ece9508a1c369960ce9f14206d6b9a97173236c7092c8f0"
+      },
+      {
+        "file": "heldout\\record_0039410.jpg",
+        "rank": 137,
+        "record_key": 39410,
+        "record_offset": 215002396,
+        "label": 377,
+        "encoded_sha256": "bb8d06d766105973d4304fda5a294439f02a6c3ac6d343007c7ed23412ef73c5",
+        "rgb_sha256": "97dd2e04440d15a8cf71adc0fdaa65dcf47389d491a367c2759d75ee18c2060a"
+      },
+      {
+        "file": "heldout\\record_0343867.jpg",
+        "rank": 138,
+        "record_key": 343867,
+        "record_offset": 1898853368,
+        "label": 6373,
+        "encoded_sha256": "b04ded7487a6b7730c4745e6804be522804696381bf86dca0ec83aa3d0b7e266",
+        "rgb_sha256": "60b67dda3e6c7c3930b0f5d209c0e39e805f258a4bce6e569e9e506c1f088618"
+      },
+      {
+        "file": "heldout\\record_0470839.jpg",
+        "rank": 139,
+        "record_key": 470839,
+        "record_offset": 2613585088,
+        "label": 9869,
+        "encoded_sha256": "0e46bebe294ba07fa20597bf6ab4a03bf3abd2e7baa77cf40980aa921f97d71d",
+        "rgb_sha256": "8bb47fd9b7c272c8bafcfc5c16d62f6b9c9f695528fd6984f223527b9ead293a"
+      },
+      {
+        "file": "heldout\\record_0066881.jpg",
+        "rank": 140,
+        "record_key": 66881,
+        "record_offset": 365303932,
+        "label": 775,
+        "encoded_sha256": "77ccb547105f64d49fc9ec7a565084edbfe29035c8def837a8e5a938e21549ed",
+        "rgb_sha256": "fd7c8e8d0325c6f03d5699774f71ca6414be207f0686c6770231e25bbc030de0"
+      },
+      {
+        "file": "heldout\\record_0031063.jpg",
+        "rank": 141,
+        "record_key": 31063,
+        "record_offset": 169306036,
+        "label": 256,
+        "encoded_sha256": "2aeb32df8bb7d4c25031c6f6123f5eac71f7af0a2cb286a9806b99887ff4d34a",
+        "rgb_sha256": "fe2d218209b157436509a6fadb05ac39b5483b2162d35a77795fb9047897c923"
+      },
+      {
+        "file": "heldout\\record_0029008.jpg",
+        "rank": 142,
+        "record_key": 29008,
+        "record_offset": 158468528,
+        "label": 240,
+        "encoded_sha256": "3468c73b79f3602f680935a3e63bfece1ccdaa5504094b89417f469eed57ca29",
+        "rgb_sha256": "9a69379c868f5ed4029a33a71e60c536a0e1ac040318de50403a26dc6329381c"
+      },
+      {
+        "file": "heldout\\record_0297020.jpg",
+        "rank": 143,
+        "record_key": 297020,
+        "record_offset": 1636872936,
+        "label": 5361,
+        "encoded_sha256": "1bf29f519ae1cbe9509e169e030f514b7afb108a02c23a3c47671b8f8c4a1945",
+        "rgb_sha256": "2ceeeaa6eb3017225e83e1e581a66b52c9a8ed7aa30bde112d318fff23cc9b9c"
+      },
+      {
+        "file": "heldout\\record_0384618.jpg",
+        "rank": 144,
+        "record_key": 384618,
+        "record_offset": 2127589024,
+        "label": 7377,
+        "encoded_sha256": "cd6c087ce3f20f0be9ec5daa427fbab0fadc0d12de21d11267c2e76ca2cc348a",
+        "rgb_sha256": "f54a29bcf568a284a34343314a6c58758cf0f0efe30fc13cea900892318d8be9"
+      },
+      {
+        "file": "heldout\\record_0489992.jpg",
+        "rank": 145,
+        "record_key": 489992,
+        "record_offset": 2721951720,
+        "label": 10549,
+        "encoded_sha256": "a840b4339bd17260a4b34a232c74bf449a7d7511da94156fe9beb1a095a9c13d",
+        "rgb_sha256": "088e67bfbb2a433a3293f208f29a2f7ca86501e70d10e70c08556734064dcf8b"
+      },
+      {
+        "file": "heldout\\record_0235531.jpg",
+        "rank": 146,
+        "record_key": 235531,
+        "record_offset": 1295726936,
+        "label": 4031,
+        "encoded_sha256": "e649a3afdd56314f0aad194404fd9584b891286915ebb648c07af7e6390d1f3c",
+        "rgb_sha256": "850abeab6f4f73bf211075d6be41fff32c7e9f18210e78d4a4e25305cedd7060"
+      },
+      {
+        "file": "heldout\\record_0085767.jpg",
+        "rank": 147,
+        "record_key": 85767,
+        "record_offset": 468314644,
+        "label": 1039,
+        "encoded_sha256": "81cb11088464baecf10bee85c78f86d8b4819300bb077e2e37b14d69c9fddc77",
+        "rgb_sha256": "b439b47e02b36ba8f976f6b661befc97b1fcc49f3311cd18d5f5772f7b1291cf"
+      },
+      {
+        "file": "heldout\\record_0341071.jpg",
+        "rank": 148,
+        "record_key": 341071,
+        "record_offset": 1883210156,
+        "label": 6329,
+        "encoded_sha256": "e83b11aef6701ca286242e6bb4a3a56e8ac05fa22fac82bda3833d6bf3139f1e",
+        "rgb_sha256": "6defc12c4abb8e0b1dec2df724d41ce8e380dc8a02826620d81ef5f7d73230c2"
+      },
+      {
+        "file": "heldout\\record_0284026.jpg",
+        "rank": 149,
+        "record_key": 284026,
+        "record_offset": 1564596604,
+        "label": 5074,
+        "encoded_sha256": "4a82d43e3f174761b746e1d66f2c37ac197184c49a4e32eedbd0d052cd2bf604",
+        "rgb_sha256": "0d63b30c259886b0f12995e8aa40039bc459455804d50e8dfc62a58999c0a4fc"
+      },
+      {
+        "file": "heldout\\record_0121788.jpg",
+        "rank": 150,
+        "record_key": 121788,
+        "record_offset": 666511100,
+        "label": 1631,
+        "encoded_sha256": "3ced076c6a963006237b7cafd25fbf26adada479c5f3f3c38d6fa6bc41f032ce",
+        "rgb_sha256": "cee6f19efc8ff25c9f203a86d4c2459f599636f495138b95ac1f030875db9202"
+      },
+      {
+        "file": "heldout\\record_0464694.jpg",
+        "rank": 151,
+        "record_key": 464694,
+        "record_offset": 2578551820,
+        "label": 9696,
+        "encoded_sha256": "2f7693c95e2ffe679cadacc9148bc5d51941a58c8a8fecc2a8a566f72ebf9640",
+        "rgb_sha256": "f99f1173c94e3e6c0b445ea4fbc840b32356658ffd039df5798b994091fb6f99"
+      },
+      {
+        "file": "heldout\\record_0395995.jpg",
+        "rank": 152,
+        "record_key": 395995,
+        "record_offset": 2191380164,
+        "label": 7704,
+        "encoded_sha256": "c0fff2a611e1b3e70757a2f2e5375b128f3def350ce97c34a78176e580ee6705",
+        "rgb_sha256": "8e141988427105379eb93609b75aa7d9203531c6db1b10e8b37bd42d0af243ee"
+      },
+      {
+        "file": "heldout\\record_0438075.jpg",
+        "rank": 153,
+        "record_key": 438075,
+        "record_offset": 2428281784,
+        "label": 8865,
+        "encoded_sha256": "f0c1ea3277f340c1be9d9c24802d6e1eb2d62149b89d5548a6d9c18d681094e7",
+        "rgb_sha256": "efa52a1ea22d883d5f058fbf0e7999064e93e8908441e7508078dc2f09b98ed3"
+      },
+      {
+        "file": "heldout\\record_0347533.jpg",
+        "rank": 154,
+        "record_key": 347533,
+        "record_offset": 1919274704,
+        "label": 6454,
+        "encoded_sha256": "9f2efb19fb65e59a3df0b58e0568d8bca1c06058bbbf0313953e82f4a205289d",
+        "rgb_sha256": "39a6013dc7380d56b8d3979d2330fabddc154e6b419f950e14f47ca0e5959fe2"
+      },
+      {
+        "file": "heldout\\record_0410800.jpg",
+        "rank": 155,
+        "record_key": 410800,
+        "record_offset": 2274381760,
+        "label": 8103,
+        "encoded_sha256": "eeb33c3a27ee977b04bb25c2157e0e43d6760cf93c2cfa8009577a71d63db70f",
+        "rgb_sha256": "aa76eefc255fc8e3946d3a6bc059ef8c2dae6a976c29703f4d57bb0c83da2fbb"
+      },
+      {
+        "file": "heldout\\record_0427472.jpg",
+        "rank": 156,
+        "record_key": 427472,
+        "record_offset": 2368712592,
+        "label": 8588,
+        "encoded_sha256": "91d9baa63feab5ad9dd9411a295617c4f16c48348b49288a409ecb87f336d02b",
+        "rgb_sha256": "13f16ce3ec2143bbf37d592ff4a4d3ea0f90fe9c2bac7203e655134c3487143d"
+      },
+      {
+        "file": "heldout\\record_0098639.jpg",
+        "rank": 157,
+        "record_key": 98639,
+        "record_offset": 538750580,
+        "label": 1200,
+        "encoded_sha256": "cbe4eaf102367279d78eec0fc40365746de797e6f8f33a726ae0595e1a9befaa",
+        "rgb_sha256": "c94c0b955799b40801258f1040948efd12cef8a0bb52cad6bfd73f4a4575e575"
+      },
+      {
+        "file": "heldout\\record_0487046.jpg",
+        "rank": 159,
+        "record_key": 487046,
+        "record_offset": 2705426808,
+        "label": 10426,
+        "encoded_sha256": "836e896d6e2a5adcf9f5524ad30798f75dd30ad01ccc11518ced900ef8a9cfbe",
+        "rgb_sha256": "10ef783de3155512a6bf13a5a78e6d65d8d518ed6689ec3a204256e0749ca7c2"
+      },
+      {
+        "file": "heldout\\record_0194874.jpg",
+        "rank": 160,
+        "record_key": 194874,
+        "record_offset": 1071101024,
+        "label": 3134,
+        "encoded_sha256": "e6cd51f7a6b63f85f3dacfb23c28ad5593731aba2d82c0645c4db76aa9d5c9fc",
+        "rgb_sha256": "50199cf57d7ef8edcbf9090853f6752ef26b6173b8673c0f3da00f98d2eee826"
+      },
+      {
+        "file": "heldout\\record_0161549.jpg",
+        "rank": 161,
+        "record_key": 161549,
+        "record_offset": 885791436,
+        "label": 2444,
+        "encoded_sha256": "0056a72a1e477de1087c0e14833b322e001a35edc10689abed4b94785acdab42",
+        "rgb_sha256": "22e5f2f1d3e45f33a9ab7e75c52650b14ebf4335273a01e8a4d71bbd8a6a4e1c"
+      },
+      {
+        "file": "heldout\\record_0457000.jpg",
+        "rank": 162,
+        "record_key": 457000,
+        "record_offset": 2535353728,
+        "label": 9446,
+        "encoded_sha256": "3f9638ad3cf2bc088ceed2618d0e825739c0afc5a1b40b7ec9f8d17bcd4bd61b",
+        "rgb_sha256": "15dec33d15fd3c4339ad493a87e450c38b320fd9cf9befed15c6a9b1108d744c"
+      },
+      {
+        "file": "heldout\\record_0050590.jpg",
+        "rank": 163,
+        "record_key": 50590,
+        "record_offset": 276131576,
+        "label": 525,
+        "encoded_sha256": "dea3ac3d737e23905bc129d77bdf49646fe043ddbde458a9b93f215ecdf51317",
+        "rgb_sha256": "238b9827d7f39c7a7d661a1aabfd33061485fb54d34022b1889638b6f8b14904"
+      },
+      {
+        "file": "heldout\\record_0350215.jpg",
+        "rank": 164,
+        "record_key": 350215,
+        "record_offset": 1934072840,
+        "label": 6524,
+        "encoded_sha256": "df84e31e089279e66be0fa04a5d8e2d9317ebc0bcb34a5f50d7b39e5c81cfb6c",
+        "rgb_sha256": "7f8291817c4d186d8152d36f69db7ccb6e5823bd40a535ab9430dc1b301e64c5"
+      },
+      {
+        "file": "heldout\\record_0096498.jpg",
+        "rank": 165,
+        "record_key": 96498,
+        "record_offset": 527075672,
+        "label": 1179,
+        "encoded_sha256": "d2071b46dde724f1da8d280173a69292b222d7fd575a8991bec0184c762f7a8b",
+        "rgb_sha256": "226b65a5b849f970e4b3f40eda66bfbee7f64bbadf94ca2512e21bdda17949e2"
+      },
+      {
+        "file": "heldout\\record_0391365.jpg",
+        "rank": 166,
+        "record_key": 391365,
+        "record_offset": 2165567360,
+        "label": 7577,
+        "encoded_sha256": "3dc55dbe16a9a4a608796e0b98d7e4c8891ab354c84108556d1537212807fec3",
+        "rgb_sha256": "4d47eaad55d1d8dcc2832456541effe119f9935581a9e0b1aadb6ef06b633f61"
+      },
+      {
+        "file": "heldout\\record_0161716.jpg",
+        "rank": 167,
+        "record_key": 161716,
+        "record_offset": 886700316,
+        "label": 2446,
+        "encoded_sha256": "e6b76ceb05fb94c8b1a000a87881112b66eff2f53c04d12b96c94d96998f2cd7",
+        "rgb_sha256": "008628e23ed012464ac5c57dae6fe7e7f39ca1b873c4080d77744fc4f8e6b6b4"
+      },
+      {
+        "file": "heldout\\record_0165323.jpg",
+        "rank": 168,
+        "record_key": 165323,
+        "record_offset": 906788012,
+        "label": 2526,
+        "encoded_sha256": "6a503aac6591f848dc5fec2d9156eeaa177e6c4a09eae176837154a55b62560e",
+        "rgb_sha256": "fc80c221c11d1374af2136d0fb989e5787fd2edb2317d4f569a1092c8de9ad68"
+      },
+      {
+        "file": "heldout\\record_0131008.jpg",
+        "rank": 169,
+        "record_key": 131008,
+        "record_offset": 717651268,
+        "label": 1822,
+        "encoded_sha256": "b47597692b9410aa8dd9a2a82ad6c3e73964ae12b06790990b8d525178de76c6",
+        "rgb_sha256": "b7ba242c33fc8ab5db79a3441ab8422edcf4963f13619d178710d49195fcdcac"
+      },
+      {
+        "file": "heldout\\record_0442082.jpg",
+        "rank": 170,
+        "record_key": 442082,
+        "record_offset": 2450987200,
+        "label": 8993,
+        "encoded_sha256": "53d7ff219b3dfb8686d42907e9ccf6c9c0d6aef0fd4ba7d88acb6c9e66b311cc",
+        "rgb_sha256": "8db757ae96e630a3fb232365b20a600bae0f29ac90078583a9e3ea7251a9df8f"
+      },
+      {
+        "file": "heldout\\record_0180260.jpg",
+        "rank": 171,
+        "record_key": 180260,
+        "record_offset": 989048952,
+        "label": 2814,
+        "encoded_sha256": "b6b87f1563054b4c12135d5ed2e9c1b109761f500c9396375beb6f2146e189a4",
+        "rgb_sha256": "ec4e8f8234cdb562f21e2548d5472745ef8a67898085fde4e2c94007faff4aaf"
+      },
+      {
+        "file": "heldout\\record_0242019.jpg",
+        "rank": 172,
+        "record_key": 242019,
+        "record_offset": 1331701824,
+        "label": 4168,
+        "encoded_sha256": "aed56f1627ffe621df9e2e84c0101be28ff17893c5552442164f8a56370485bd",
+        "rgb_sha256": "3fdecb8a3af1ee525741ec1005872dc5ef7bf9c0dd0417e56f27e59defb888de"
+      },
+      {
+        "file": "heldout\\record_0126622.jpg",
+        "rank": 173,
+        "record_key": 126622,
+        "record_offset": 693508560,
+        "label": 1739,
+        "encoded_sha256": "1ce117fd96b824a1330e4bcd8eecca27228292199198dcb513d4ff8dfd8076de",
+        "rgb_sha256": "d7157ae4969ef4019673a5e967e9f291294ede700536cbcc545c485650996a08"
+      },
+      {
+        "file": "heldout\\record_0190406.jpg",
+        "rank": 174,
+        "record_key": 190406,
+        "record_offset": 1046077664,
+        "label": 3025,
+        "encoded_sha256": "2cd84909c9bfc70fff22204764cfdbb8f46df6f55b50b9c7652440f03dda8861",
+        "rgb_sha256": "f0ced0f098272b4208400b0b9121133a5ce58dcc181d3619a51899bb3589353a"
+      },
+      {
+        "file": "heldout\\record_0466788.jpg",
+        "rank": 175,
+        "record_key": 466788,
+        "record_offset": 2590364392,
+        "label": 9757,
+        "encoded_sha256": "ec56bc2f3dcd4135e4aa4f34a9b63a981d711e28f9c25c1bacfd3a79643cd092",
+        "rgb_sha256": "25489538ac730948dff9032c3e4a8e85797dd4ef14503813b1d7f29a236c5004"
+      },
+      {
+        "file": "heldout\\record_0014731.jpg",
+        "rank": 176,
+        "record_key": 14731,
+        "record_offset": 80342264,
+        "label": 100,
+        "encoded_sha256": "1293e7b9c311e43ae9b9e193b4b4d1492f7a6ed71f1cfed888ebb5ab8c3e35e6",
+        "rgb_sha256": "f9c6724dd6ead64c6af9e99b0c9c6c3c9d958fbd069cfae11c17139060e82e9b"
+      },
+      {
+        "file": "heldout\\record_0174742.jpg",
+        "rank": 177,
+        "record_key": 174742,
+        "record_offset": 958446724,
+        "label": 2705,
+        "encoded_sha256": "b6f30270fc588cfb79781894e9ce381b914ee05deedfa5637b68c7e314298164",
+        "rgb_sha256": "d84044dfba922291c42f487aa1c5dda0541aff3b38aa03035c06a31ebd5c3140"
+      },
+      {
+        "file": "heldout\\record_0222601.jpg",
+        "rank": 178,
+        "record_key": 222601,
+        "record_offset": 1224920288,
+        "label": 3746,
+        "encoded_sha256": "49d7924da7d6809a4d8a23ac57e88700f9f60b9a1d657dea0eef757a00706b2a",
+        "rgb_sha256": "e8c317d8c4e20d0e8d28c0d8ba38425467347cf97c8fa7610853e606158cc0b7"
+      },
+      {
+        "file": "heldout\\record_0236201.jpg",
+        "rank": 179,
+        "record_key": 236201,
+        "record_offset": 1299402888,
+        "label": 4040,
+        "encoded_sha256": "f785983c9a49b24fa76aa3ed9765c76bbff4f2d8e2c67fc3ade45aae65d24d33",
+        "rgb_sha256": "300060faf2d3969664f9c5f5b55585cacd76f6e3d4ff8647dae102780fec2eed"
+      },
+      {
+        "file": "heldout\\record_0456683.jpg",
+        "rank": 180,
+        "record_key": 456683,
+        "record_offset": 2533560488,
+        "label": 9434,
+        "encoded_sha256": "5c809d8138744c5cc7fcbe4ab6eb07933fe6567c4b896a4b28ce41a9446c0163",
+        "rgb_sha256": "739ede2f0730b5fe70ace3f519223b80dd86bca79cefd826c1e659d11bd74d67"
+      },
+      {
+        "file": "heldout\\record_0279036.jpg",
+        "rank": 181,
+        "record_key": 279036,
+        "record_offset": 1537075768,
+        "label": 4970,
+        "encoded_sha256": "60f1e4eecd79495ce0e0f8995e7f0eff0e52adcbd6c87b7b8c1b307dde14fa6e",
+        "rgb_sha256": "b8f176d08ca8b45c578c545ebd8594a85fa7bb3f4a92d2f8b9cb83f0db30294b"
+      },
+      {
+        "file": "heldout\\record_0281930.jpg",
+        "rank": 183,
+        "record_key": 281930,
+        "record_offset": 1552839992,
+        "label": 5034,
+        "encoded_sha256": "bf95618be64e9da402e39ffdb29549f68e093677878360628c642a016daf73b9",
+        "rgb_sha256": "8fed781eb4889bc82641875cf22618f00e552a5afa7b8489c4eb9b3081ecfc8d"
+      },
+      {
+        "file": "heldout\\record_0054397.jpg",
+        "rank": 184,
+        "record_key": 54397,
+        "record_offset": 297029748,
+        "label": 578,
+        "encoded_sha256": "5268a6ab7d76c15beac3bc8a7e192ba328606ccca0854bc6020623e97df2be53",
+        "rgb_sha256": "511830319061f5e44750bc64fff90ae659697d836ee98731d3e7be108322207b"
+      },
+      {
+        "file": "heldout\\record_0116667.jpg",
+        "rank": 185,
+        "record_key": 116667,
+        "record_offset": 638285496,
+        "label": 1533,
+        "encoded_sha256": "80fdfd60e07e7348c80c9e9c1d23ec32ae67bae9c186a2037c283e92edeeb268",
+        "rgb_sha256": "6fced5d82c89879654af2f7c90598b4266ba2b60dc05eb0fd25d817dc076ae4c"
+      },
+      {
+        "file": "heldout\\record_0256587.jpg",
+        "rank": 186,
+        "record_key": 256587,
+        "record_offset": 1413075712,
+        "label": 4451,
+        "encoded_sha256": "40ed4dc6bde1a538a014d7a1f70f11d1d36be214bb4951b0955158b7a5492f1d",
+        "rgb_sha256": "61ae0dfd024f96187e21d26d4de4bfef194d4a34b5b52ce3378d920ac96689bd"
+      },
+      {
+        "file": "heldout\\record_0452063.jpg",
+        "rank": 187,
+        "record_key": 452063,
+        "record_offset": 2507289248,
+        "label": 9274,
+        "encoded_sha256": "aa5a69d629110d5e818658056ef65eb24b848d1da529afa85424483f831632bb",
+        "rgb_sha256": "a11510ef2d24ae4f00eb68cda1f5a8d9b7becfe0d94523f62b605f63450414db"
+      },
+      {
+        "file": "heldout\\record_0216326.jpg",
+        "rank": 189,
+        "record_key": 216326,
+        "record_offset": 1190388532,
+        "label": 3615,
+        "encoded_sha256": "aa46ee800ce88af059f95b55c3faca1d9a1d31454e456dc5f2fdfb7b2219f400",
+        "rgb_sha256": "37401e9add74306664b93d831c8dc1d520be19a9ec943f87b102f4fb5fee6b74"
+      },
+      {
+        "file": "heldout\\record_0398530.jpg",
+        "rank": 190,
+        "record_key": 398530,
+        "record_offset": 2205535032,
+        "label": 7770,
+        "encoded_sha256": "f5799bc77f9811337df074d4675bbd59df09a57b1d415957d273c02a85770f05",
+        "rgb_sha256": "5299072ede070ac0df375453f0541be4408c6731da74ff7cc6723fd42e70d0ee"
+      },
+      {
+        "file": "heldout\\record_0464451.jpg",
+        "rank": 191,
+        "record_key": 464451,
+        "record_offset": 2577211008,
+        "label": 9688,
+        "encoded_sha256": "f2b1e52a646ea0e30132baabfa7168409befcf019fd3e38c0b023093e1ad09f4",
+        "rgb_sha256": "0bb81255206c17612ff48672f9dbcc484bc92920bc4ebe851fc1998edfdf55d9"
+      },
+      {
+        "file": "heldout\\record_0444503.jpg",
+        "rank": 192,
+        "record_key": 444503,
+        "record_offset": 2464345920,
+        "label": 9064,
+        "encoded_sha256": "9254615af4f26109a6f5884cc1ac36bc6c02be8003f64135cf677837932829fa",
+        "rgb_sha256": "4d23f40f493f5c176e6aa522e2de2e0c5991cdcc7eae911088d276b9f09ab83b"
+      },
+      {
+        "file": "heldout\\record_0309071.jpg",
+        "rank": 193,
+        "record_key": 309071,
+        "record_offset": 1704076840,
+        "label": 5620,
+        "encoded_sha256": "6897a824d27733ac0fd4b077134599ff6975283ed7863ac7f929c6e728b1e0f5",
+        "rgb_sha256": "bbe5cde4a1875b815ed8634ae80b4a556181e5e614102274474854ef90e0f117"
+      },
+      {
+        "file": "heldout\\record_0066408.jpg",
+        "rank": 194,
+        "record_key": 66408,
+        "record_offset": 362618072,
+        "label": 766,
+        "encoded_sha256": "9079f2649cdee7de40db1647680c74afd03a4cb88a1df43acc7c9edf1890e82c",
+        "rgb_sha256": "1c87048a49eb75a4fdcc2e179876fb838ee13b5d08f759b5422b1685a9c28089"
+      }
+    ],
+    "rejected_candidates": [
+      {
+        "record_key": 291246,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 271631,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 165128,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 190288,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 108834,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 231728,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 216315,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 77067,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 271364,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 421088,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 190444,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 316715,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 364128,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 456677,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 283383,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 116643,
+        "rejected": "Repeated training identity or duplicate pixels"
+      },
+      {
+        "record_key": 194946,
+        "rejected": "Repeated training identity or duplicate pixels"
+      }
+    ],
+    "train_idx_sha256": "ff504de074012d93ee0a08f660dba209aacf5f8c379b7c097f85917dc2e524f9",
+    "train_rec_sha256": "55006b18e9ed4b28e11ecbe23dc8bdf6b463b47cf07abf22d2f2e291742e143d",
+    "train_rec_size_bytes": 2726043620,
+    "train_rec_zip_crc32": "237cb604",
+    "train_rec_crc_verified": true,
+    "container_size_bytes": 2787480599,
+    "network_bytes_fetched": 2443547671,
+    "benchmark_fingerprints": [
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+        "file": "lfw.bin",
+        "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+      },
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+        "file": "cfp_fp.bin",
+        "sha256": "76306c783c2ef59c8569ebdcdd2f529f450bcc3fad57c94a5fc2b91df0f10370"
+      },
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks",
+        "file": "agedb_30.bin",
+        "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+      },
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+        "file": "lfw.bin",
+        "sha256": "9b711dca71a47fc9f295a28514abe8cc4e457632a8d634264691398c99569593"
+      },
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+        "file": "cfp_fp.bin",
+        "sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43"
+      },
+      {
+        "directory": "C:\\Users\\user\\OneDrive\\Desktop\\files\\projects\\FACETERNED\\ternary-arcface\\data\\benchmarks_ms1mv2",
+        "file": "agedb_30.bin",
+        "sha256": "1af672c0ea829b95951b12628687956fe54263614b60b0ec5af9cdfdc4480b30"
+      }
+    ],
+    "benchmark_content_exclusion_passed": true,
+    "identity_disjoint_from_benchmarks": "Not proven; image/pair exclusion and calibration-vs-heldout CASIA label disjointness are enforced."
+  }
+}

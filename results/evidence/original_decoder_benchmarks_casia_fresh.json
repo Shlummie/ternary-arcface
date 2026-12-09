@@ -1,0 +1,43 @@
+{
+  "selected_decoder": "original_mxnet",
+  "records": [
+    {
+      "dataset": "calfw",
+      "filename": "calfw_mxnet_rgb.npy",
+      "sha256": "3d103f0961d9fe364a7660e0be46ab778a17bc84734a29e8d5fd5da7bf8caee8",
+      "shape": [
+        12000,
+        112,
+        112,
+        3
+      ],
+      "dtype": "uint8",
+      "color": "RGB",
+      "decoder": "mxnet.image.imdecode",
+      "mxnet_version": "1.7.0",
+      "source_bin_sha256": "f643466e875865670a91d6d836dcd0af7ac41730f279ba13de1ed5ae6546c4db",
+      "opencv_comparison_sample_count": 16,
+      "opencv_max_pixel_error": 16,
+      "opencv_mean_absolute_pixel_error": 0.4034332482993197
+    },
+    {
+      "dataset": "cplfw",
+      "filename": "cplfw_mxnet_rgb.npy",
+      "sha256": "7ac65b52d8813704f36abfc17b32d27fe4f844e90c20b95aa359e4e8ee7a7a6a",
+      "shape": [
+        12000,
+        112,
+        112,
+        3
+      ],
+      "dtype": "uint8",
+      "color": "RGB",
+      "decoder": "mxnet.image.imdecode",
+      "mxnet_version": "1.7.0",
+      "source_bin_sha256": "2d18b80537ef3dce1ba163d8829c5994d1408d4c2a84eee499bba5563d8da2fc",
+      "opencv_comparison_sample_count": 16,
+      "opencv_max_pixel_error": 13,
+      "opencv_mean_absolute_pixel_error": 0.3067253268494898
+    }
+  ]
+}

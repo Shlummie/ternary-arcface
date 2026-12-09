@@ -1,0 +1,12 @@
+{
+  "kind": "fresh_benchmark_download",
+  "run_id": "fresh_benchmark_download_20261001T033443_6f21a55f",
+  "status": "failed",
+  "results": [],
+  "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+  "source_page": "https://github.com/deepinsight/insightface/blob/1480e705287bc5d59f923b46c260ec6e3e4150f6/recognition/_datasets_/README.md",
+  "purpose": "First use of CALFW/CPLFW in this project; evaluation only, never calibration.",
+  "protocol_note": "These benchmarks share LFW identities; no identity-disjoint generalization claim.",
+  "files": {},
+  "error": "ConnectionError: HTTPSConnectionPool(host='drive.google.com', port=443): Max retries exceeded with url: /uc?export=download&id=1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l (Caused by NewConnectionError(\"HTTPSConnection(host='drive.google.com', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))"
+}

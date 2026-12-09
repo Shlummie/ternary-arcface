@@ -1,0 +1,21 @@
+{
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "url": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "authenticated_user": "shlummi",
+  "model_card_validated": true,
+  "existing_repository": true,
+  "release_files": 33,
+  "upload_bytes": 39890844,
+  "model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "privacy_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 312,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "superseded_files_removed": [
+    "ternary_arcface_inference-0.1.1-py3-none-any.whl"
+  ],
+  "history_cleanup_requested": false,
+  "status": "ready_to_publish"
+}

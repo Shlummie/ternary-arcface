@@ -1,0 +1,11 @@
+{
+  "repo_id": "shlummi/arcface-r100-ternary",
+  "url": "https://huggingface.co/shlummi/arcface-r100-ternary",
+  "authenticated_user": "shlummi",
+  "model_card_validated": true,
+  "existing_repository": false,
+  "release_files": 26,
+  "upload_bytes": 39614867,
+  "model_sha256": "13e24424f36b06c09bc4f0c42c0572fa943bc4cb47ad2073b93f12819d4e28d1",
+  "status": "ready_to_publish"
+}

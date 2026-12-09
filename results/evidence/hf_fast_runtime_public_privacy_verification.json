@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "release_version": "0.3.0",
+  "release_model_sha256": "0b78825277f92c864564ac738774473a9ab8a49d5a28c75eb504167e85c4668c",
+  "release_files": 33,
+  "ordinary_scan": {
+    "status": "passed",
+    "inspected_metadata_and_text_members": 312,
+    "packed_header_scanned": true,
+    "nested_archives_scanned": true
+  },
+  "extended_scan_counts": {
+    "text_or_metadata_members": 917,
+    "archive_member_names": 282,
+    "image_metadata_members": 1
+  },
+  "known_local_identifier_or_credential_matches": 0,
+  "public_profile_uses_alias": true,
+  "public_profile_personal_links_or_bio": false,
+  "anonymous_public_repository": true,
+  "public_main_commit": "0298051866694af95fead4aa779a98fa246c224b",
+  "public_commit_count": 3,
+  "public_commit_authors": [
+    "shlummi"
+  ],
+  "anonymous_metadata_requests": 4
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "calibration_download",
+  "run_id": "calibration_download_20261001T003234_4e6ae1b6",
+  "status": "interrupted_without_completion",
+  "source_url": "https://drive.google.com/file/d/1KxNCrXzln0lal3N4JiYl9cFOIhT78y1l/view",
+  "observed_at_utc": "2026-10-01T01:44:32.580164+00:00",
+  "note": "Tool session became unavailable and no project downloader process remained. No completed sample or captured error was saved; termination cause is unknown. Last captured progress was 258 MiB of the training member."
+}

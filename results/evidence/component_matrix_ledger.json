@@ -1,0 +1,186 @@
+{
+  "original_directory": "results\\matrix_20260930T234548_ed67d8cb",
+  "config": {
+    "description": "Bounded component isolation after the first batch. Same optimized grouped-128 quantizer and locked protocol. Each candidate ternarizes one component only, with all other eligible weights in FP16. No evaluation-set calibration.",
+    "defaults": {
+      "method": "optimized",
+      "scale": "grouped",
+      "group_size": 128,
+      "packing": "base3",
+      "keep_first_fp16": true,
+      "keep_last_fp16": true
+    },
+    "experiments": [
+      {
+        "label": "only_stage1_g128",
+        "keep_stages": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "label": "only_stage2_g128",
+        "keep_stages": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "label": "only_stage3_g128",
+        "keep_stages": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "label": "only_stage4_g128",
+        "keep_stages": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "label": "only_fc_g128",
+        "keep_stages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "keep_last_fp16": false
+      },
+      {
+        "label": "only_first_g128",
+        "keep_stages": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "keep_first_fp16": false
+      }
+    ]
+  },
+  "experiments": [
+    {
+      "label": "only_stage1_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "label": "only_stage1_g128",
+        "keep_stages": [
+          2,
+          3,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_stage1_g128",
+      "status": "evaluated"
+    },
+    {
+      "label": "only_stage2_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "label": "only_stage2_g128",
+        "keep_stages": [
+          1,
+          3,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_stage2_g128",
+      "status": "evaluated"
+    },
+    {
+      "label": "only_stage3_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "label": "only_stage3_g128",
+        "keep_stages": [
+          1,
+          2,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_stage3_g128",
+      "status": "evaluated"
+    },
+    {
+      "label": "only_stage4_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": true,
+        "label": "only_stage4_g128",
+        "keep_stages": [
+          1,
+          2,
+          3
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_stage4_g128",
+      "status": "evaluated"
+    },
+    {
+      "label": "only_fc_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": true,
+        "keep_last_fp16": false,
+        "label": "only_fc_g128",
+        "keep_stages": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_fc_g128",
+      "status": "evaluated"
+    },
+    {
+      "label": "only_first_g128",
+      "settings": {
+        "method": "optimized",
+        "scale": "grouped",
+        "group_size": 128,
+        "packing": "base3",
+        "keep_first_fp16": false,
+        "keep_last_fp16": true,
+        "label": "only_first_g128",
+        "keep_stages": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "artifact": "checkpoints\\matrix_20260930T234548_ed67d8cb_only_first_g128",
+      "status": "evaluated"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "purpose": "Diagnose original official container versions, no model tuning",
+  "labels_equal": true,
+  "sample_count": 200,
+  "raw_rgb_mean_absolute_difference": 20.842733577806122,
+  "channel_reversed_mean_absolute_difference": 39.07589976615646,
+  "exact_pixel_equal_images": 0,
+  "shape_equal": true,
+  "old_cfp_sha256": "76306c783c2ef59c8569ebdcdd2f529f450bcc3fad57c94a5fc2b91df0f10370",
+  "selected_cfp_sha256": "d47cdcfe71efe12ff34438fa2254472f144eaa6f22f8ae7e210410c885fa2e43"
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_name": "REPLACE with a separately sourced calibration dataset",
+  "source_url": "REPLACE with source URL or documented local collection origin",
+  "license": "REPLACE with applicable permissions and restrictions",
+  "split": "REPLACE with selected independent split",
+  "alignment": "REPLACE with alignment method and provenance",
+  "aligned_112_rgb": false,
+  "no_benchmark_images": false,
+  "no_benchmark_pairs": false
+}

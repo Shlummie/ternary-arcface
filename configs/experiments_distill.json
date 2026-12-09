@@ -1,0 +1,20 @@
+{
+  "description": "Fixed before first CALFW/CPLFW evaluation: compare current block model with two independent bounded embedding-distillation refinements. Fresh benchmarks never choose parameters, settings or checkpoints.",
+  "initialize_from": "checkpoints/matrix_20261001T021605_7201b6a8_block_g64_train1024",
+  "initialize_sha256": "c804e4841b9a2348a86210b0fd15428a9eda53ed5ed0e4329d0590effb2e6d63",
+  "calibration_images": "data/casia_calibration_1024_128/train",
+  "calibration_provenance": "data/casia_calibration_1024_128/train_source.json",
+  "steps": 600,
+  "batch_size": 8,
+  "learning_rate": 0.0003,
+  "audit_every": 50,
+  "selection_faces": 64,
+  "seed": 20261001,
+  "raw_mse_coefficient": 0.1,
+  "checkpoint_selection": "Mean original+flip normalized-embedding cosine loss on fixed 64 calibration faces; these are excluded from distillation minibatches but were used in earlier block fitting. No independent validation claim.",
+  "fresh_benchmarks": {"directory":"data/benchmarks_casia_fresh", "datasets":["calfw","cplfw"], "folds":10,"threshold_grid":"squared unit-L2 [0,4) step 0.01, strict <", "flip_test":true},
+  "experiments": [
+    {"label":"distill_scale_g64","train_codes":false},
+    {"label":"distill_codes_g64","train_codes":true}
+  ]
+}

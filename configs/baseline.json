@@ -1,0 +1,14 @@
+{
+  "checkpoint": "checkpoints/arcface_r100_fp32",
+  "benchmarks": "data/benchmarks_ms1mv2",
+  "validation_directory": "data/validation_ms1mv2",
+  "device": "cuda",
+  "precisions": ["fp32", "bf16"],
+  "batch_size": 32,
+  "flip_test": true,
+  "seed": 20260930,
+  "warmup_iterations": 5,
+  "timing_iterations": 20,
+  "minimum_sanity_accuracy_percent": {"lfw": 99.0, "cfp_fp": 97.0, "agedb_30": 97.0},
+  "sanity_gate_note": "These only detect obviously broken baselines. They are not success targets or locally measured accuracy. Never adjust them to admit a failed run."
+}
